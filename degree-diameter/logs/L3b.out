@@ -1,0 +1,17 @@
+16 jobs, 8 at a time, code at commit f2a3ea7
+[L3b] deg 3 diam 9: base 11 x cycle 56 = 616 vertices, seed 1: notfound best=  10
+[L3b] deg 3 diam 9: base 15 x cycle 40 = 600 vertices, seed 1: notfound best=  16
+[L3b] deg 3 diam 9: base 8 x cycle 75 = 600 vertices, seed 1: notfound best=  10
+[L3b] deg 3 diam 9: base 6 x cycle 100 = 600 vertices, seed 1: notfound best=  56
+[L3b] deg 3 diam 9: base 9 x cycle 68 = 612 vertices, seed 1: notfound best=  18
+[L3b] deg 3 diam 9: base 13 x cycle 48 = 624 vertices, seed 1: notfound best=  28
+[L3b] deg 3 diam 9: base 5 x cycle 120 = 600 vertices, seed 1: notfound best= 178
+[L3b] deg 3 diam 9: base 7 x cycle 88 = 616 vertices, seed 1: notfound best=  32
+[L3b] deg 3 diam 9: base 8 x cycle 77 = 616 vertices, seed 1: notfound best=  16
+[L3b] deg 3 diam 9: base 6 x cycle 104 = 624 vertices, seed 1: notfound best=  80
+[L3b] deg 3 diam 9: base 5 x cycle 128 = 640 vertices, seed 1: notfound best= 242
+[L3b] deg 3 diam 9: base 8 x cycle 80 = 640 vertices, seed 1: notfound best=  44
+[L3b] deg 3 diam 9: base 10 x cycle 61 = 610 vertices, seed 1: notfound best=  12
+[L3b] deg 3 diam 9: base 12 x cycle 51 = 612 vertices, seed 1: notfound best=  12
+[L3b] deg 3 diam 9: base 10 x cycle 64 = 640 vertices, seed 1: notfound best=  24
+[L3b] deg 3 diam 9: base 12 x cycle 52 = 624 vertices, seed 1: notfound best=  24

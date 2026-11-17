@@ -1,0 +1,10 @@
+# tag | degree | base | cycle | diameter | seconds | moves_per_run | seed | extra
+# Degree 3, diameter 9, past the record of 600. Steady temperature 1.5 (from the tuning runs), 10 CPU-minutes each.
+L3c | 3 | 14 | 43 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5
+L3c | 3 | 8 | 76 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5
+L3c | 3 | 10 | 61 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5
+L3c | 3 | 12 | 51 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5
+L3c | 3 | 11 | 56 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5
+L3c | 3 | 9 | 68 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5
+L3c | 3 | 16 | 38 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5
+L3c | 3 | 8 | 77 | 9 | 600 | 300000000 | 21 | -T 1.5 -E 1.5

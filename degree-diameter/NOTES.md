@@ -57,7 +57,7 @@ from the result file alone.
 - `verify/check_baselines.sh`: **milestone 1.** Both checkers are run on nine record graphs that
   other people found (downloaded by `data/fetch_baselines.sh`, checksums in `data/baselines.sha256`).
 
-Milestone 1 result (2026-11-17 08:15): all nine reproduce the published numbers in both checkers.
+Milestone 1 result (2026-11-17 08:12): all nine reproduce the published numbers in both checkers.
 
 | published record | degree | diameter | order | C | Python |
 |---|---|---|---|---|---|
@@ -124,7 +124,7 @@ Why this family is good to climb in:
 - An evaluation can stop early: draw the acceptance threshold first, then quit as soon as the
   partial score exceeds it. The sources are kept sorted worst-first so that happens soon.
 
-Calibration (2026-11-17 08:55): from a random start, seed 1, one core, **30 seconds**: a cubic graph
+Calibration (2026-11-17 08:28): from a random start, seed 1, one core, **30 seconds**: a cubic graph
 with 208 vertices and diameter 7. Both checkers pass it. That ties the current record, so the
 method is at the frontier for this kind of cell.
 
@@ -132,3 +132,59 @@ One wrong turn worth keeping: my first sanity test asked for the Petersen graph 
 with a cycle of 2 and the search "failed". The search was right. The Petersen graph has no symmetry
 of order 2 without fixed points, so it is not a lift of that shape. As 2 base vertices with a cycle
 of 5 it appears instantly.
+
+## Climbing log, 2026-11-17 (every job is a line in `logs/sweep_lift.tsv`)
+
+**L1, 08:30. Degree 3, diameter 7, 210 to 224 vertices (record 208).** 38 shapes, 150 s each.
+Nothing. Closest: 8 pairs short at 210 vertices. Shapes with a tiny cycle and a huge base were
+hopeless (scores above 100). Verdict: 208 is about where this climber tops out at diameter 7, so a
+cell someone optimised this month is not the place to win.
+
+**Tie-breaker experiment, 08:36.** Added a second term to the score (pairs at distance exactly k) so
+the climb would have a slope on plateaus. On the 208 test it was clearly worse (15 to 20 pairs short
+against 7 without it, same budget). Left in the code, off by default.
+
+**L3a, 08:39. Degree 3, diameter 9, 600 to 640 vertices (record 600, Exoo, 2008).** 18 shapes, 200 s.
+Nothing, but a clear pattern in how close each shape got:
+
+| base x cycle | vertices | pairs short |
+|---|---|---|
+| 11 x 56 | 616 | 20 |
+| 13 x 48 | 624 | 20 |
+| 15 x 40 | 600 | 22 |
+| 10 x 64 | 640 | 35 |
+| 20 x 30 | 600 | 42 |
+| 25 x 24 | 600 | 61 |
+| 30 x 20 | 600 | 84 |
+| 38 x 16 | 608 | 172 |
+
+A longer cycle with fewer base vertices is much easier to climb. And the score does not blow up
+going from 600 to 624 vertices, which suggests the 2008 record is not near the true limit.
+
+**Three upgrades, 08:41 to 08:54.**
+1. Compound moves: a quarter of the time a move changes two things at once. Single moves get
+   exhausted quickly at this speed (the whole one-move neighbourhood is tried many times a second),
+   so the climber needs a bigger step size to leave a local optimum.
+2. Reheats: go back to the best state of the run and cool again, instead of starting from nothing.
+3. A 128-bit build (`-DWIDE`) so cycles up to 128 fit in one word per base vertex.
+
+**L3b, 08:54. Same cell, long cycles, upgraded climber.** 16 shapes, 240 s.
+
+| base x cycle | vertices | pairs short |
+|---|---|---|
+| 11 x 56 | 616 | 10 |
+| 8 x 75 | 600 | 10 |
+| 10 x 61 | 610 | 12 |
+| 12 x 51 | 612 | 12 |
+| 6 x 100 | 600 | 56 |
+| 5 x 120 | 600 | 178 |
+| 5 x 128 | 640 | 242 |
+
+The sweet spot is 8 to 12 base vertices. With 5 or 6 the graph is too rigid. That fits the history:
+an earlier exhaustive sweep by someone else used 5-vertex bases and found nothing here.
+
+**Temperature tuning, 08:57 to 09:05.** Holding the temperature steady around 1.4 to 1.6 beats cooling
+to near zero: best runs were 6 pairs short at 616 vertices after 150 s. (Score 6 means three pairs
+of vertices, up to the rotation symmetry, are one step too far apart.)
+
+**L3c, 09:05.** Eight shapes from 602 to 616 vertices, steady temperature 1.5, ten CPU-minutes each.
