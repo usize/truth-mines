@@ -28,7 +28,8 @@
  *
  * Build: cc -O2 -o bin/lift lift.c -lm
  * Usage: lift -d DEG -b BASE -g CYCLE -k DIAM [-s seed] [-m moves_per_run] [-T t0] [-E t1]
- *             [-S seconds] [-o out.edges] [-q] [-R restarts]
+ *             [-S seconds] [-o out.edges] [-q] [-R restarts] [-p prob_shift_move]
+ *             [-w W]   score = W*(pairs beyond k) + (pairs at exactly k); default 0 = first count only
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -61,16 +62,21 @@ static inline double rdbl(void) { return ((double)(rnd() >> 11) + 0.5) * (1.0 / 
 
 static inline uint64_t rot(uint64_t x, int s) { return s ? (((x << s) | (x >> (g - s))) & GM) : x; }
 
-/* number of ordered pairs farther apart than k; stops early once it exceeds limit */
+/* score = W * (ordered pairs farther apart than k) + (ordered pairs at distance exactly k).
+   With W = 0 the score is just the first count. The second count is a tie-breaker that
+   rewards graphs that spread out fast, which keeps the climb moving on plateaus.
+   Stops early once the score exceeds limit. last_far holds the first count after a full run. */
+static long W = 0, last_far = 0;
 static long eval(long limit, int record) {
-    long total = 0;
+    long total = 0, far = 0;
     uint64_t R[MAXB], F[MAXB], N[MAXB];
     for (int si = 0; si < b; si++) {
         int src = order[si];
         memset(R, 0, sizeof(uint64_t) * (size_t)b); memset(F, 0, sizeof(uint64_t) * (size_t)b);
         R[src] = F[src] = 1;
-        int reached = 1;
+        int reached = 1, reached_before = 1;
         for (int t = 0; t < kdiam; t++) {
+            reached_before = reached;
             memset(N, 0, sizeof(uint64_t) * (size_t)b);
             for (int i = 0; i < b; i++) {
                 uint64_t f = F[i]; if (!f) continue;
@@ -82,13 +88,15 @@ static long eval(long limit, int record) {
                 uint64_t nw = N[j] & ~R[j]; F[j] = nw;
                 if (nw) { R[j] |= nw; any = 1; reached += __builtin_popcountll(nw); }
             }
-            if (!any) break;
+            if (!any) { reached_before = reached; break; }
         }
         long u = (long)b * g - reached;
         if (record) src_unreached[src] = u;
-        total += u;
+        far += u;
+        total += W ? W * u + (reached - reached_before) : u;
         if (total > limit) return total;
     }
+    last_far = far;
     return total;
 }
 static int cmp_order(const void *x, const void *y) {
@@ -174,6 +182,7 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "-S")) seconds = atof(argv[++i]); else if (!strcmp(argv[i], "-o")) out = argv[++i];
         else if (!strcmp(argv[i], "-q")) quiet = 1; else if (!strcmp(argv[i], "-R")) restarts = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-p")) p_volt = atof(argv[++i]);
+        else if (!strcmp(argv[i], "-w")) W = atol(argv[++i]);
         else { fprintf(stderr, "unknown option %s\n", argv[i]); return 2; }
     }
     D = d * b;
@@ -186,23 +195,23 @@ int main(int argc, char **argv) {
     long best_ever = -1, evals = 0;
     for (int run = 0; run < restarts; run++) {
         random_state();
-        long cur = eval(1L << 60, 1), best = cur;
+        long cur = eval(1L << 60, 1), far = last_far, best = far;
         qsort(order, (size_t)b, sizeof(int), cmp_order);
         double T = T0, cool = pow(T1 / T0, 1.0 / (double)moves);
-        for (long it = 0; it < moves && cur > 0; it++, T *= cool) {
+        for (long it = 0; it < moves && far > 0; it++, T *= cool) {
             Undo u;
             if (!propose(&u, p_volt)) continue;
             long slack = (long)floor(-T * log(rdbl()));           /* largest rise we would accept this time */
             long nw = eval(cur + slack, 0); evals++;
             if (nw <= cur + slack) {
-                cur = nw;
-                if (cur < best) best = cur;
+                cur = nw; far = last_far;
+                if (far < best) best = far;
                 if ((it & 0x3ff) == 0) { eval(1L << 60, 1); qsort(order, (size_t)b, sizeof(int), cmp_order); }
             } else restore(&u);
             if ((it & 0xfff) == 0 && (double)(clock() - t_begin) / CLOCKS_PER_SEC > seconds) break;
         }
         if (best_ever < 0 || best < best_ever) { best_ever = best; if (!quiet) { printf("run %d: best score %ld  (%.1fs, %ld evals)\n", run, best, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals); fflush(stdout); } }
-        if (cur == 0) {
+        if (far == 0) {
             printf("FOUND score 0: degree %d base %d cycle %d vertices %d diameter<=%d seed %llu run %d time %.1fs evals %ld\n",
                 d, b, g, b * g, kdiam, (unsigned long long)seed, run, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals);
             print_state(stdout);
