@@ -49,6 +49,8 @@ The outer loop so far, one row per step (details and exact commands are in the l
 | 11 | sweep 55 group families, longer runs on the best | 4 to 14 short, and the 4 is proved optimal for its wiring | stop guessing families |
 | 12 | measure the symmetry of the 2008 record graph itself | 10 classes of 60: a 10-vertex base over a specific group of order 60 | try my climber in that family |
 | 13 | calibration in the record's family | 3 of 8 seeds rebuild a 600-vertex record-size graph from scratch (14 s) | relatives of that group, above 600 |
+| 14 | 26 relatives of that group at 612 to 640 vertices | one of them is 2 short at 624 vertices after 300 s | put 8 seeds on it |
+| 15 | 8 seeds, 9 CPU-minutes each | **3 of 8 find a 624-vertex graph of degree 3, diameter 9. Published record: 600 (2008)** | verify three ways, rebuild from a standalone script, write it up |
 
 Dead ends worth showing, because the score killed them quickly: a tie-breaker term in the score
 (worse), loosening the symmetry of a stuck state (no change), a "rewire then re-tune two labels"
@@ -365,3 +367,42 @@ those leaves 48 older pairs one step too far. No 602 this way.
 
 **G4, 11:40.** Eight seeds on the 624-vertex lead, 9 CPU-minutes each. Then G5: every family I can
 build with 602 to 612 vertices (54 of them).
+
+Result (G4): **found.** Seed 42 after 324 CPU-seconds, then seeds 43 and 48. The other five seeds
+ended one orbit short, so even in the right family a single climb succeeds less than half the time.
+
+## 2026-11-17, 11:46: a graph with 624 vertices, degree 3, diameter 9
+
+The published record for this cell is 600 (G. Exoo, 2008). The live table still said 600 when I
+re-read it at 11:46 PST. Everything about the new graph is in `results/d3_k9_n624/README.md`.
+
+What "found" means here, in order:
+
+1. The search reported score 0 and wrote an edge list.
+2. `verify/verify` (C, plain breadth-first search from every vertex): 624 vertices, 936 edges,
+   every degree 3, diameter 9. PASS.
+3. `verify/verify.py` (separate Python implementation): the same numbers.
+4. `verify/verify_matrix.py` (written after the find, a different method with no search queue): the
+   same numbers. It also confirms the 2008 record graph, so it is not a checker that says yes to
+   everything.
+5. `results/d3_k9_n624/construct.py` rebuilds the graph from a 20-line description (a group law and
+   20 links) using none of the search code. Its output has the same 936 edges as the search's file
+   and passes all three checkers.
+6. Two more seeds produced two more 624-vertex graphs in the same family.
+
+It is still a *claim* until the record keeper checks it. Nothing has been sent to anyone.
+
+The chain that led here, for the video. None of these steps was planned at the start; each came
+from what the previous measurement said:
+
+- The yardstick first (verifier, nine baselines).
+- A fast inner loop (one machine word per base vertex), calibrated on a record it could tie.
+- A number for "how close" that kept improving as the method changed: 20, 10, 6, 4, 2.
+- An exact search that turned "stuck at 2" into "proved: this hill stops at 2".
+- A measurement of the champion (the 2008 graph has 10 classes of 60, a specific group), which
+  redirected the search to a family nobody had asked the climber to try.
+- A calibration in that family (rebuild 600 from scratch in 14 s) before trusting it.
+- Then the same climber, one size up: 13 base vertices over a relative of the champion's group.
+
+**I1, 11:49.** The same family (cyclic 2-groups inverting an odd cyclic group, and quaternion
+groups) on the other cubic cells: diameters 6, 7, 8 and 10. 82 shapes, 240 s each.
