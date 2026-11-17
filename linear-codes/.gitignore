@@ -1,0 +1,5 @@
+data/raw/
+data/bounds_q*.tsv
+results/test/
+search/bin/
+logs/*.err
