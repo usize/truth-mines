@@ -406,3 +406,16 @@ from what the previous measurement said:
 
 **I1, 11:49.** The same family (cyclic 2-groups inverting an odd cyclic group, and quaternion
 groups) on the other cubic cells: diameters 6, 7, 8 and 10. 82 shapes, 240 s each.
+Result (I1, stopped after diameters 8, 7 and 6): nothing. Closest were 8 short at 364 vertices
+(diameter 8, record 360) and 8 short at 220 vertices (diameter 7, record 208). The diameter-10
+shapes (1,260 vertices and up) were dropped: a 240 s slot is far too short for them.
+
+Facts about the 624-vertex graph worked out afterwards: its automorphism group has order exactly 48
+(`search/find_group.py`), acting with 13 classes of 48 vertices; girth 10; all three solutions found
+share one base wiring.
+
+**N1a, 12:14.** Is there anything above 624 at diameter 9? 55 shapes with 626 to 680 vertices from
+the same family of groups, 200 s each.
+
+Housekeeping for anyone re-running this: `search/summary.sh` lists every verified graph and the
+state of each sweep; `search/stop_all.sh` stops all searches (found results are already on disk).

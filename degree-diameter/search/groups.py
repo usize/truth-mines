@@ -47,10 +47,15 @@ def base_groups(order):
         out.append((o if o > 2 else 1, spec))        # action of order 2 is dihedral-like: weak
     if order % 4 == 0 and order >= 8:
         out.append((1.5, f"dic:{order // 4}"))
-    if order == 24:
-        out.append((6, "sl2:3"))
-    if order == 120:
-        out.append((6, "sl2:5"))
+    named = {24: ["sl2:3", "sym:4"], 120: ["sl2:5", "sym:5"], 60: ["alt:5"], 12: ["alt:4"], 48: ["gl2:3"],
+             27: ["he:3"], 125: ["he:5"], 6: ["sym:3"]}
+    for spec in named.get(order, []):
+        out.append((6, spec))
+    for q in (4, 8, 9, 16, 25, 27, 32, 49):          # F_q x| Z_m inside the affine group of a non-prime field
+        if order % q == 0:
+            m = order // q
+            if m >= 2 and (q - 1) % m == 0:
+                out.append((m if m > 2 else 1, f"aff:{q},{m}"))
     return out
 
 
@@ -64,6 +69,18 @@ def groups_of_order(n, limit=6):
         for s, spec in base_groups(n // c):
             if s >= 3:
                 cand[f"{spec}*cyc:{c}"] = max(cand.get(f"{spec}*cyc:{c}", 0), s - 0.5)
+    # the family that gave the 624-vertex graph: a cyclic 2-group inverting (part of) an odd cyclic group
+    k, m = 0, n
+    while m % 2 == 0:
+        m //= 2; k += 1
+    if k >= 2:
+        if m == 1:
+            cand[f"dic:{n // 4}"] = 7
+        for kk in range(2, k + 1):
+            M = n // (2 ** kk)
+            for a in range(2, M):
+                if gcd(a, M) == 1 and a * a % M == 1:
+                    cand[f"meta:{M},{2 ** kk},{a}"] = 7
     ranked = sorted(cand.items(), key=lambda kv: (-kv[1], kv[0]))
     return [spec for spec, s in ranked[:limit]]
 
