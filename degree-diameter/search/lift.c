@@ -26,7 +26,7 @@
  *
  * Output: a plain edge list. It counts only after verify/verify confirms it.
  *
- * Build: cc -O2 -o bin/lift lift.c -lm
+ * Build: cc -O2 -o bin/lift lift.c -lm      (-DWIDE: 128-bit words;  -DDIH: dihedral group)
  * Usage: lift -d DEG -b BASE -g CYCLE -k DIAM [-s seed] [-m moves_per_run] [-T t0] [-E t1]
  *             [-S seconds] [-o out.edges] [-q] [-R restarts] [-p prob_shift_move]
  *             [-w W]   score = W*(pairs beyond k) + (pairs at exactly k); default 0 = first count only
@@ -42,6 +42,8 @@
  *                      exp(-rise/t); default 0 = only accept one that is at least as good
  *             [-I file] start the first run from a saved state   [-O file] save the best state seen
  *             [-L file] append one line per climb: d b g k seed run final_score cpu_seconds
+ *   Build with -DDIH for the dihedral group of order g instead of the cyclic group
+ *   (binary "liftd"); -x dih / -x cyc just asserts which build you are running.
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -84,7 +86,40 @@ static void seed_rng(uint64_t s) {
 static inline int rint_(int n) { return (int)(rnd() % (uint64_t)n); }
 static inline double rdbl(void) { return ((double)(rnd() >> 11) + 0.5) * (1.0 / 9007199254740992.0); }
 
-static inline mask_t rot(mask_t x, int s) { return s ? (((x << s) | (x >> (g - s))) & GM) : x; }
+/* THE GROUP. By default positions live on a cycle Z_g and a pair's label s means "add s".
+   With -x dih the positions are the elements of the dihedral group of order g (g/2 rotations r^p
+   and g/2 reflections r^p f), stored as two half-words, and a label s means "multiply by s on the
+   right": s < g/2 is the rotation r^s, s >= g/2 is the reflection r^(s-g/2) f. Rotations and
+   reflections do not commute, which removes the short cycles that commuting shifts force. */
+#ifdef DIH
+#define dih 1
+#else
+#define dih 0
+#endif
+static int hn = 0;                           /* hn = g/2 when dihedral */
+static mask_t HM;                            /* low hn bits */
+static inline mask_t rot(mask_t x, int s) {
+    if (!dih) return s ? (((x << s) | (x >> (g - s))) & GM) : x;
+    mask_t A = x & HM, B = (x >> hn) & HM;
+    if (s < hn) {                            /* rotation: r^p -> r^(p+s),  r^p f -> r^(p-s) f */
+        int t = s ? hn - s : 0;
+        if (s) { A = ((A << s) | (A >> (hn - s))) & HM; B = ((B << t) | (B >> (hn - t))) & HM; }
+        return A | (B << hn);
+    } else {                                 /* reflection r^t f: r^p -> r^(p+t) f,  r^p f -> r^(p-t) */
+        int t = s - hn, u = t ? hn - t : 0;
+        mask_t A2 = t ? (((B << u) | (B >> (hn - u))) & HM) : B;
+        mask_t B2 = t ? (((A << t) | (A >> (hn - t))) & HM) : A;
+        return A2 | (B2 << hn);
+    }
+}
+static inline int ginv(int s) { if (!dih) return (g - s) % g; return s < hn ? (hn - s) % hn : s; }
+static inline int gmul(int e, int s) {       /* product e*s as an element index (used to write the edge list) */
+    if (!dih) return (e + s) % g;
+    if (e < hn) return s < hn ? (e + s) % hn : hn + (e + s - hn) % hn;
+    int p = e - hn;
+    return s < hn ? hn + ((p - s) % hn + hn) % hn : ((p - (s - hn)) % hn + hn) % hn;
+}
+static inline int random_involution(void);
 
 /* score = W * (ordered pairs farther apart than k) + (ordered pairs at distance exactly k).
    With W = 0 the score is just the first count. The second count is a tie-breaker that
@@ -128,15 +163,16 @@ static int cmp_order(const void *x, const void *y) {
     return (a < c) - (a > c);
 }
 
+static inline int random_involution(void) { if (!dih) return g / 2; return (!(hn & 1) && rint_(hn + 1) == 0) ? hn / 2 : hn + rint_(hn); }
 static void random_state(void) {
     int perm[MAXD];
     for (int i = 0; i < D; i++) perm[i] = i;
     for (int i = D - 1; i > 0; i--) { int j = rint_(i + 1); int t = perm[i]; perm[i] = perm[j]; perm[j] = t; }
     int i = 0;
-    if (D & 1) { int a = perm[0]; mate[a] = a; volt[a] = g / 2; i = 1; }
+    if (D & 1) { int a = perm[0]; mate[a] = a; volt[a] = random_involution(); i = 1; }
     for (; i + 1 < D; i += 2) {
         int a = perm[i], c = perm[i + 1], s = rint_(g);
-        mate[a] = c; mate[c] = a; volt[a] = s; volt[c] = (g - s) % g;
+        mate[a] = c; mate[c] = a; volt[a] = s; volt[c] = ginv(s);
     }
     for (int j = 0; j < b; j++) { order[j] = j; src_unreached[j] = 0; }
 }
@@ -146,7 +182,7 @@ static void write_edges(const char *path) {
     for (int a = 0; a < D; a++) {
         int i = a / d, j = mate[a] / d, s = volt[a];
         for (int x = 0; x < g; x++) {
-            long u = (long)i * g + x, v = (long)j * g + (x + s) % g;
+            long u = (long)i * g + x, v = (long)j * g + gmul(x, s);
             if (u < v) fprintf(f, "%ld %ld\n", u, v);     /* loops dropped; repeats are harmless to the checker */
         }
     }
@@ -178,7 +214,7 @@ static int read_state(const char *path) {
     fclose(f);
     for (int a = 0; a < D; a++) {
         int c = mate[a];
-        if (c < 0 || c >= D || mate[c] != a || (volt[a] + volt[c]) % g != 0) { fprintf(stderr, "state file is inconsistent at dart %d\n", a); return 0; }
+        if (c < 0 || c >= D || mate[c] != a || volt[c] != ginv(volt[a])) { fprintf(stderr, "state file is inconsistent at dart %d\n", a); return 0; }
     }
     for (int j = 0; j < b; j++) { order[j] = j; src_unreached[j] = 0; }
     return 1;
@@ -187,15 +223,16 @@ static int read_state(const char *path) {
 typedef struct { int dart[12], m[12], v[12], n; } Undo;
 static inline void save(Undo *u, int a) { u->dart[u->n] = a; u->m[u->n] = mate[a]; u->v[u->n] = volt[a]; u->n++; }
 static inline void restore(Undo *u) { for (int i = u->n - 1; i >= 0; i--) { mate[u->dart[i]] = u->m[i]; volt[u->dart[i]] = u->v[i]; } }
-static inline void join(int a, int c, int s) { mate[a] = c; mate[c] = a; volt[a] = s; volt[c] = (g - s) % g; }
-static inline void semi(int a) { mate[a] = a; volt[a] = g / 2; }
+static inline void join(int a, int c, int s) { mate[a] = c; mate[c] = a; volt[a] = s; volt[c] = ginv(s); }
+static inline void semi(int a) { mate[a] = a; volt[a] = random_involution(); }
 
 /* propose a random change; returns 0 if nothing was changed */
 static double p_double = 0.25;
 static int propose(Undo *u, double p_volt) {
     u->n = 0;
     if (rdbl() < p_volt) {                        /* change one shift (sometimes two at once) */
-        int a = rint_(D); if (mate[a] == a) return 0;
+        int a = rint_(D);
+        if (mate[a] == a) { if (!dih) return 0; int s2 = random_involution(); if (s2 == volt[a]) return 0; save(u, a); volt[a] = s2; return 1; }
         int c = mate[a], s = rint_(g); if (s == volt[a]) return 0;
         save(u, a); save(u, c); join(a, c, s);
         if (rdbl() < p_double) {
@@ -205,7 +242,7 @@ static int propose(Undo *u, double p_volt) {
         return 1;
     }
     int a = rint_(D), a2 = mate[a];
-    if (!(g & 1) && a != a2 && rdbl() < 0.02) {   /* split a pair into two semi-edges */
+    if ((dih || !(g & 1)) && a != a2 && rdbl() < 0.02) {   /* split a pair into two semi-edges */
         save(u, a); save(u, a2); semi(a); semi(a2); return 1;
     }
     int c = rint_(D); if (c == a || c == a2) return 0;
@@ -273,6 +310,7 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "-I")) init_path = argv[++i];
         else if (!strcmp(argv[i], "-O")) dump_path = argv[++i];
         else if (!strcmp(argv[i], "-L")) runlog_path = argv[++i];
+        else if (!strcmp(argv[i], "-x")) { if (strcmp(argv[++i], dih ? "dih" : "cyc")) { fprintf(stderr, "this build is for the %s group\n", dih ? "dihedral (-x dih)" : "cyclic (-x cyc)"); return 2; } }
         else if (!strcmp(argv[i], "-n")) kick_moves = atol(argv[++i]);
         else if (!strcmp(argv[i], "-h")) Trh = atof(argv[++i]);
         else if (!strcmp(argv[i], "-D")) p_double = atof(argv[++i]);
@@ -281,9 +319,11 @@ int main(int argc, char **argv) {
     D = d * b;
     if (g < 1 || g > MAXCYCLE || b > MAXB || d > 16) { fprintf(stderr, "need 1 <= g <= %d, b <= %d, d <= 16\n", MAXCYCLE, MAXB); return 2; }
     if ((D & 1) && (g & 1)) { fprintf(stderr, "d*b is odd and g is odd: no such regular graph\n"); return 2; }
+    if (dih && (g & 1)) { fprintf(stderr, "a dihedral group has even order\n"); return 2; }
     GM = g == MAXCYCLE ? ~(mask_t)0 : ((((mask_t)1) << g) - 1);
+    hn = g / 2; HM = (((mask_t)1) << hn) - 1;
     seed_rng(seed);
-    if (!quiet) printf("config: degree %d, base %d, cycle %d, vertices %d, target diameter %d, seed %llu\n", d, b, g, b * g, kdiam, (unsigned long long)seed);
+    if (!quiet) printf("config: degree %d, base %d, %s group of order %d, vertices %d, target diameter %d, seed %llu\n", d, b, dih ? "dihedral" : "cyclic", g, b * g, kdiam, (unsigned long long)seed);
     clock_t t_begin = clock();
     long best_ever = -1, evals = 0;
     static int best_mate[MAXD], best_volt[MAXD], ever_mate[MAXD], ever_volt[MAXD];
