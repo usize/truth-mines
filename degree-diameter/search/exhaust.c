@@ -46,8 +46,6 @@ static int d, b, g, kdiam, D;
 static int mate[MAXD], volt[MAXD];
 static mask_t GM;
 static int order[MAXB];
-static uint64_t rs_dummy;
-static inline int rint_(int n) { rs_dummy = rs_dummy * 6364136223846793005ull + 1442695040888963407ull; return (int)((rs_dummy >> 33) % (uint64_t)n); }
 
 #ifdef GEN
 #define MAXG MAXCYCLE
@@ -63,89 +61,7 @@ static inline mask_t rot(mask_t x, int s) {
 }
 static inline int ginv(int s) { return INVT[s]; }
 static inline int gmul(int e, int s) { return MULT[e][s]; }
-/* Build a group's multiplication table from a short description:
-     cyc:n            cyclic                       dih:n   dihedral, order 2n
-     meta:n,m,a       Z_n x| Z_m, (u,v)(u2,v2) = (u+u2, v*a^u2 + v2), needs a^m = 1 mod n
-     dic:n            dicyclic, order 4n (n=2 is the quaternion group)
-     sl2:p            2x2 matrices of determinant 1 over the integers mod p (p prime)
-     A*B              direct product of two descriptions
-   Element 0 is always the identity. */
-static int build_one(const char *spec, uint16_t (*M)[MAXG]) {
-    int n = 0, m = 0, a = 0;
-    if (sscanf(spec, "cyc:%d", &n) == 1) { for (int x = 0; x < n; x++) for (int y = 0; y < n; y++) M[x][y] = (uint16_t)((x + y) % n); return n; }
-    if (sscanf(spec, "dih:%d", &n) == 1) {
-        for (int e = 0; e < 2 * n; e++) for (int t = 0; t < 2 * n; t++) {
-            int r;
-            if (e < n) r = t < n ? (e + t) % n : n + (e + t - n) % n;
-            else { int p = e - n; r = t < n ? n + ((p - t) % n + n) % n : ((p - (t - n)) % n + n) % n; }
-            M[e][t] = (uint16_t)r;
-        }
-        return 2 * n;
-    }
-    if (sscanf(spec, "meta:%d,%d,%d", &n, &m, &a) == 3) {
-        long t = 1; int apow[MAXG]; for (int i = 0; i < m; i++) { apow[i] = (int)t; t = t * a % n; }
-        if (t != 1 % n) { fprintf(stderr, "meta:%d,%d,%d is not a group\n", n, m, a); exit(2); }
-        for (int x = 0; x < n * m; x++) for (int y = 0; y < n * m; y++) {
-            int u = x / n, v = x % n, u2 = y / n, v2 = y % n;
-            M[x][y] = (uint16_t)(((u + u2) % m) * n + (int)(((long)v * apow[u2] + v2) % n));
-        }
-        return n * m;
-    }
-    if (sscanf(spec, "dic:%d", &n) == 1) {
-        int N2 = 2 * n;
-        for (int x = 0; x < 4 * n; x++) for (int y = 0; y < 4 * n; y++) {
-            int i = x % N2, bx = x / N2, j = y % N2, by = y / N2, r;
-            if (!bx && !by) r = (i + j) % N2;
-            else if (!bx && by) r = N2 + (i + j) % N2;
-            else if (bx && !by) r = N2 + ((i - j) % N2 + N2) % N2;
-            else r = ((i - j + n) % N2 + N2) % N2;
-            M[x][y] = (uint16_t)r;
-        }
-        return 4 * n;
-    }
-    if (sscanf(spec, "sl2:%d", &n) == 1) {
-        int el[MAXG][4], cnt = 0, pp = n;
-        el[cnt][0] = 1; el[cnt][1] = 0; el[cnt][2] = 0; el[cnt][3] = 1; cnt++;
-        for (int A = 0; A < pp; A++) for (int B = 0; B < pp; B++) for (int C = 0; C < pp; C++) for (int Dd = 0; Dd < pp; Dd++) {
-            if (((A * Dd - B * C) % pp + pp) % pp != 1) continue;
-            if (A == 1 && B == 0 && C == 0 && Dd == 1) continue;
-            if (cnt >= MAXG) { fprintf(stderr, "sl2:%d is too large for this build\n", pp); exit(2); }
-            el[cnt][0] = A; el[cnt][1] = B; el[cnt][2] = C; el[cnt][3] = Dd; cnt++;
-        }
-        for (int x = 0; x < cnt; x++) for (int y = 0; y < cnt; y++) {
-            int r0 = (el[x][0] * el[y][0] + el[x][1] * el[y][2]) % pp, r1 = (el[x][0] * el[y][1] + el[x][1] * el[y][3]) % pp;
-            int r2 = (el[x][2] * el[y][0] + el[x][3] * el[y][2]) % pp, r3 = (el[x][2] * el[y][1] + el[x][3] * el[y][3]) % pp;
-            int z = -1; for (int w = 0; w < cnt; w++) if (el[w][0] == r0 && el[w][1] == r1 && el[w][2] == r2 && el[w][3] == r3) { z = w; break; }
-            M[x][y] = (uint16_t)z;
-        }
-        return cnt;
-    }
-    fprintf(stderr, "unknown group description %s\n", spec); exit(2);
-}
-static void build_group(const char *spec) {
-    char buf[256]; strncpy(buf, spec, 255); buf[255] = 0;
-    char *star = strchr(buf, '*');
-    if (star) {
-        *star = 0;
-        static uint16_t M1[MAXG][MAXG], M2[MAXG][MAXG];
-        int g1 = build_one(buf, M1), g2 = build_one(star + 1, M2);
-        if (g1 * g2 > MAXG) { fprintf(stderr, "group too large for this build\n"); exit(2); }
-        g = g1 * g2;
-        for (int x = 0; x < g; x++) for (int y = 0; y < g; y++) MULT[x][y] = (uint16_t)(M1[x / g2][y / g2] * g2 + M2[x % g2][y % g2]);
-    } else g = build_one(buf, MULT);
-    for (int x = 0; x < g; x++) if (MULT[0][x] != x || MULT[x][0] != x) { fprintf(stderr, "element 0 is not the identity\n"); exit(2); }
-    for (int x = 0; x < g; x++) { int f = -1; for (int y = 0; y < g; y++) if (MULT[x][y] == 0) { f = y; break; } if (f < 0) { fprintf(stderr, "no inverse\n"); exit(2); } INVT[x] = (uint16_t)f; }
-    for (int x = 0; x < g; x++) for (int y = 0; y < g; y++) for (int z = 0; z < g; z += 1 + g / 17) if (MULT[MULT[x][y]][z] != MULT[x][MULT[y][z]]) { fprintf(stderr, "not associative\n"); exit(2); }
-    n_invol = 0; for (int x = 1; x < g; x++) if (MULT[x][x] == 0) INVOL[n_invol++] = x;
-    n_bytes = (g + 7) / 8;
-    TAB = calloc((size_t)g * (size_t)n_bytes * 256, sizeof(mask_t));
-    for (int t = 0; t < g; t++) for (int p = 0; p < n_bytes; p++) for (int v = 0; v < 256; v++) {
-        mask_t r = 0;
-        for (int i = 0; i < 8; i++) if ((v >> i) & 1) { int e = 8 * p + i; if (e < g) r |= ((mask_t)1) << MULT[e][t]; }
-        TAB[((size_t)t * (size_t)n_bytes + (size_t)p) * 256 + (size_t)v] = r;
-    }
-}
-
+#include "groups.h"
 #else
 static inline mask_t rot(mask_t x, int s) { return s ? (((x << s) | (x >> (g - s))) & GM) : x; }
 static inline int ginv(int s) { return (g - s) % g; }
