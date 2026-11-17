@@ -444,3 +444,7 @@ record graphs (`data/fetch_more.sh`, `search/symmetry_probe.py`):
 
 **T1, 12:33.** Diameter 10, degree 3 (record 1250, from 2006): 16 shapes with 1,260 to 1,352 vertices
 from the family that worked at diameter 9, 15 CPU-minutes each.
+
+Exact confirmation for 648 (12:22 to 12:36): all 644,972,544 labelings of the best 648-vertex wiring
+tried. Best possible: 4 short. And the 624-vertex graphs cannot be grown by splitting edges: all
+936 single splits and all 437,580 pairs of splits fail, on all three graphs.
