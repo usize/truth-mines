@@ -301,7 +301,7 @@ much worse than cyclic (31 pairs short after 240 s), so it is parked.
 cell of the table: 37 cells, up to 4 shapes each just above the current record (6 to 16 base
 vertices), 150 s per shape, 147 jobs. Anything it finds is checked by the verifier on the spot.
 
-## Afternoon of the same morning: learn from the incumbent
+## Late morning: learn from the incumbent
 
 **L5, 10:14 to 10:37 (stopped two thirds through).** Cyclic lifts on every small cell: nothing past a
 record. Closest: one pair short on 42 vertices for degree 4, diameter 3 (record 41, from 1992).
