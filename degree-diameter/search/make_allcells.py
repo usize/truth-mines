@@ -46,4 +46,4 @@ for (d, k), rec in sorted(RECORDS.items()):
         if len(picked) >= per_cell:
             break
     for n, b, g in picked:
-        print(f"A{d}.{k} | {d} | {b} | {g} | {k} | {seconds} | 300000000 | {seed} | -T 1.5 -E 1.5")
+        print(f"A{d}.{k} | {d} | {b} | {g} | {k} | {seconds} | 30000000 | {seed} | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -O states/A_d{d}k{k}_b{b}g{g}_s{seed}.state -L logs/climbs_all.log")

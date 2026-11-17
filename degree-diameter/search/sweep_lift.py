@@ -38,7 +38,8 @@ def run(job, code):
     extra = job[8].split() if len(job) > 8 and job[8] else []
     safe = f"{tag}_d{d}_b{b}_g{g}_k{k}_s{seed}"
     out = os.path.join(TMP, safe + ".edges")
-    cmd = ["nice", "-n", "10", BIN, "-d", d, "-b", b, "-g", g, "-k", k, "-S", seconds, "-m", moves, "-s", seed, "-q", "-o", out] + extra
+    binary = BIN + ("w" if int(g) > 64 else "")      # cycles above 64 need the 128-bit build
+    cmd = ["nice", "-n", "10", binary, "-d", d, "-b", b, "-g", g, "-k", k, "-S", seconds, "-m", moves, "-s", seed, "-q", "-o", out] + extra
     t0 = time.time()
     p = subprocess.run(cmd, capture_output=True, text=True)
     last = [l for l in p.stdout.splitlines() if l.startswith(("FOUND", "NOTFOUND"))]
