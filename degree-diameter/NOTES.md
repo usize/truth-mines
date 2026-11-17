@@ -461,3 +461,18 @@ diameter-9 family.
 
 **T2, 12:49.** 24 shapes at 1,260 to 1,320 vertices: 10 to 18 base vertices over products of cyclic
 groups (orders 81 to 128), 10 CPU-minutes each.
+
+Result (T2, first 8 shapes): the Petersen graph over groups of order 126 to 128 is 155 to 493 short
+at 1,260 to 1,280 vertices, where order 125 succeeds in three minutes. The 2006 record is a sharp
+peak: its group fits perfectly and its neighbours do not come close. No second record today.
+
+## Where things stand at 13:00
+
+- **One result:** 624 vertices for degree 3, diameter 9 (`results/d3_k9_n624/`). Not yet submitted.
+- **Tied from scratch, as calibration:** 208 (diameter 7), 600 (diameter 9, two different groups),
+  1,250 (diameter 10), plus the older optimal graphs of degree 7 to 13 at diameter 2.
+- **Proved out of reach for a specific wiring by exhaustive search:** 616 on a cycle of 56, 610 on a
+  cycle of 61, 624 over the order-78 group, 648 over the order-72 group.
+- **Still running unattended:** the rest of T2, then `jobs/N1_all.txt` (244 shapes on higher-degree
+  cells and a few more above 624), 6 processes at low priority, about two and a half hours.
+  `search/summary.sh` shows progress and any verified finds; `search/stop_all.sh` stops everything.
