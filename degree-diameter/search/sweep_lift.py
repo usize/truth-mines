@@ -39,8 +39,11 @@ def group_order(spec):
     for part in spec.split("*"):
         kind, args = part.split(":")
         a = [int(x) for x in args.split(",")]
+        fact = lambda n: 1 if n < 2 else n * fact(n - 1)
         total *= {"cyc": lambda: a[0], "dih": lambda: 2 * a[0], "meta": lambda: a[0] * a[1],
-                  "dic": lambda: 4 * a[0], "sl2": lambda: a[0] * (a[0] * a[0] - 1)}[kind]()
+                  "dic": lambda: 4 * a[0], "sl2": lambda: a[0] * (a[0] * a[0] - 1),
+                  "gl2": lambda: (a[0] ** 2 - 1) * (a[0] ** 2 - a[0]), "aff": lambda: a[0] * a[1],
+                  "he": lambda: a[0] ** 3, "sym": lambda: fact(a[0]), "alt": lambda: fact(a[0]) // 2}[kind]()
     return total
 
 

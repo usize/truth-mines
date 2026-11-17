@@ -476,3 +476,32 @@ peak: its group fits perfectly and its neighbours do not come close. No second r
 - **Still running unattended:** the rest of T2, then `jobs/N1_all.txt` (244 shapes on higher-degree
   cells and a few more above 624), 6 processes at low priority, about two and a half hours.
   `search/summary.sh` shows progress and any verified finds; `search/stop_all.sh` stops everything.
+
+## Afternoon: the explainer, a new direction, and a second near miss
+
+**13:45.** Morgan asked for a thorough explainer "for a model to read and then to teach me with", and
+proposed the next direction herself: instead of squeezing this one cell, "identify other best in
+class or theoretical limit results to grind out and create a number of results to show that the
+general approach works". The explainer is a Claude Doc (fourteen sections: the problem, the
+yardstick, lifts, groups, the search, the exact tool, the outer loop, the graph in full, an honest
+assessment, a lesson plan with exercises, glossary, file map). Two research helpers were sent to
+survey other live record tables (neighbouring graph tables; covering designs, codes, sorting
+networks and others) for current values, keepers and how records are credited.
+
+**14:09, from the unattended sweep N1.** Degree 7, diameter 3, where the table says 176
+(Yugeswardeenoo, 2026): **3 base vertices over a group of order 60 = 180 vertices is 2 short**, in
+two different groups (`meta:15,4,14`, the dicyclic group of order 60, and `meta:15,4,4`, the very
+group behind the 2008 (3,9) record), after 200 s each. A third group of order 60 is 4 short. This is
+the same picture as row 14 of the outer-loop table, so the same response:
+
+- Exact neighbourhood search on the saved states (`exhaustg -m 2`, `-m 3`: every way of changing any
+  2 or 3 of the 8 free labels): nothing better than 2. `-m 4` (907 million candidates each) running.
+- **R1, 14:20.** 42 jobs: 8 seeds on each of the two 2-short groups, and 2 seeds on each of the
+  other 13 groups of order 60 (all of them: cyclic, abelian, A5, Z5 x A4, the dihedral kinds, the
+  seven semidirect products Z15 x| Z4), 240 s each, 4 at a time beside N1.
+- Measured the 176-vertex record graph itself: colour classes of 16, 32 and 128 vertices, so it is
+  not in the family we are searching (ours would be 3 classes of 60). The simple group finder
+  cannot finish on it.
+
+Other N1 near misses so far (all 200 s, one seed): (6,3) 16 short at 128 (table 126); (8,3) 16
+short at 256 (table 253); (6,4) 20 short at 448 (table 441); (5,4) 22 short at 256 (table 252).
