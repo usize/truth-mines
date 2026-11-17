@@ -1,1 +1,17 @@
 82 jobs, 8 at a time, code at commit c394ef9+dirty
+[I3.8] deg 3 diam 8: base 7 x group meta:13,4,12 = 364 vertices, seed 61: notfound best=  62
+[I3.8] deg 3 diam 8: base 5 x group meta:19,4,18 = 380 vertices, seed 61: notfound best= 306
+[I3.8] deg 3 diam 8: base 13 x group meta:7,4,6 = 364 vertices, seed 61: notfound best=   8
+[I3.8] deg 3 diam 8: base 23 x group dic:4 = 368 vertices, seed 61: notfound best=  48
+[I3.8] deg 3 diam 8: base 12 x group dic:8 = 384 vertices, seed 61: notfound best=  26
+[I3.8] deg 3 diam 8: base 19 x group meta:5,4,4 = 380 vertices, seed 61: notfound best=  48
+[I3.8] deg 3 diam 8: base 3 x group meta:31,4,30 = 372 vertices, seed 61: notfound best= 564
+[I3.8] deg 3 diam 8: base 4 x group meta:23,4,22 = 368 vertices, seed 61: notfound best= 178
+[I3.8] deg 3 diam 8: base 8 x group meta:12,4,5 = 384 vertices, seed 61: notfound best=  26
+[I3.8] deg 3 diam 8: base 8 x group meta:12,4,7 = 384 vertices, seed 61: notfound best=  25
+[I3.8] deg 3 diam 8: base 8 x group meta:3,16,2 = 384 vertices, seed 61: notfound best=  16
+[I3.8] deg 3 diam 8: base 8 x group meta:12,4,11 = 384 vertices, seed 61: notfound best=  24
+[I3.8] deg 3 diam 8: base 8 x group meta:6,8,5 = 384 vertices, seed 61: notfound best=  16
+[I3.8] deg 3 diam 8: base 16 x group meta:6,4,5 = 384 vertices, seed 61: notfound best=  53
+[I3.8] deg 3 diam 8: base 6 x group dic:16 = 384 vertices, seed 61: notfound best=  77
+[I3.8] deg 3 diam 8: base 16 x group meta:3,8,2 = 384 vertices, seed 61: notfound best=  46

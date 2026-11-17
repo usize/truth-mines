@@ -4,3 +4,7 @@ verify/verify
 search/bin/
 logs/*.log
 .DS_Store
+results/tmp_*
+logs/tmp/
+logs/*.done
+logs/*.out
