@@ -30,8 +30,14 @@
  * Usage: lift -d DEG -b BASE -g CYCLE -k DIAM [-s seed] [-m moves_per_run] [-T t0] [-E t1]
  *             [-S seconds] [-o out.edges] [-q] [-R restarts] [-p prob_shift_move]
  *             [-w W]   score = W*(pairs beyond k) + (pairs at exactly k); default 0 = first count only
- *             [-H n]   reheats per start: go back to the run's best state and cool again (default 0)
- *             [-h t]   reheat temperature (default 1.0)      [-D p] chance a move changes two things (default 0.25)
+ *             [-H n]   kicks: after a descent, return to the run's best state, make 1..J random
+ *                      changes, descend again; stop after n kicks in a row without progress (default 0)
+ *             [-J j]   largest kick (default 2)   [-n moves] length of a kick's descent (default 4000000)
+ *             [-h t]   starting temperature of a kick's descent (default 1.0)
+ *             [-D p]   chance a move changes two things (default 0.25)   [-P s] heartbeat every s seconds
+ *             [-B t]   basin hopping: accept a worse local optimum after a kick with probability
+ *                      exp(-rise/t); default 0 = only accept one that is at least as good
+ *             [-I file] start the first run from a saved state   [-O file] save the best state seen
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -151,6 +157,29 @@ static void print_state(FILE *f) {
     fprintf(f, "\n");
 }
 
+
+/* A state file is the whole description of a graph in this family:
+   first line "d b g", then one line per dart: "mate shift". */
+static void write_state(const char *path, const int *m, const int *v) {
+    FILE *f = fopen(path, "w"); if (!f) { perror(path); return; }
+    fprintf(f, "%d %d %d\n", d, b, g);
+    for (int a = 0; a < D; a++) fprintf(f, "%d %d\n", m[a], v[a]);
+    fclose(f);
+}
+static int read_state(const char *path) {
+    FILE *f = fopen(path, "r"); if (!f) { perror(path); return 0; }
+    int dd, bb, gg;
+    if (fscanf(f, "%d %d %d", &dd, &bb, &gg) != 3 || dd != d || bb != b || gg != g) { fprintf(stderr, "state file %s is for a different shape\n", path); fclose(f); return 0; }
+    for (int a = 0; a < D; a++) if (fscanf(f, "%d %d", &mate[a], &volt[a]) != 2) { fprintf(stderr, "state file too short\n"); fclose(f); return 0; }
+    fclose(f);
+    for (int a = 0; a < D; a++) {
+        int c = mate[a];
+        if (c < 0 || c >= D || mate[c] != a || (volt[a] + volt[c]) % g != 0) { fprintf(stderr, "state file is inconsistent at dart %d\n", a); return 0; }
+    }
+    for (int j = 0; j < b; j++) { order[j] = j; src_unreached[j] = 0; }
+    return 1;
+}
+
 typedef struct { int dart[12], m[12], v[12], n; } Undo;
 static inline void save(Undo *u, int a) { u->dart[u->n] = a; u->m[u->n] = mate[a]; u->v[u->n] = volt[a]; u->n++; }
 static inline void restore(Undo *u) { for (int i = u->n - 1; i >= 0; i--) { mate[u->dart[i]] = u->m[i]; volt[u->dart[i]] = u->v[i]; } }
@@ -194,7 +223,7 @@ static int propose(Undo *u, double p_volt) {
 }
 
 int main(int argc, char **argv) {
-    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, Trh = 1.0, seconds = 60, p_volt = 0.5; int quiet = 0, restarts = 1000000, reheats = 0;
+    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, Trh = 1.0, seconds = 60, p_volt = 0.5; const char *init_path = NULL, *dump_path = NULL; int quiet = 0, restarts = 1000000, reheats = 0, kick_size = 2; long kick_moves = 4000000; double progress = 0, next_report = 0, Tb = 0;
     d = 3; b = 13; g = 16; kdiam = 7;
     for (int i = 1; i < argc; i++) {
         if (!strcmp(argv[i], "-d")) d = atoi(argv[++i]); else if (!strcmp(argv[i], "-b")) b = atoi(argv[++i]);
@@ -205,7 +234,13 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "-q")) quiet = 1; else if (!strcmp(argv[i], "-R")) restarts = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-p")) p_volt = atof(argv[++i]);
         else if (!strcmp(argv[i], "-w")) W = atol(argv[++i]);
+        else if (!strcmp(argv[i], "-P")) { progress = atof(argv[++i]); next_report = progress; }
         else if (!strcmp(argv[i], "-H")) reheats = atoi(argv[++i]);
+        else if (!strcmp(argv[i], "-J")) kick_size = atoi(argv[++i]);
+        else if (!strcmp(argv[i], "-B")) Tb = atof(argv[++i]);
+        else if (!strcmp(argv[i], "-I")) init_path = argv[++i];
+        else if (!strcmp(argv[i], "-O")) dump_path = argv[++i];
+        else if (!strcmp(argv[i], "-n")) kick_moves = atol(argv[++i]);
         else if (!strcmp(argv[i], "-h")) Trh = atof(argv[++i]);
         else if (!strcmp(argv[i], "-D")) p_double = atof(argv[++i]);
         else { fprintf(stderr, "unknown option %s\n", argv[i]); return 2; }
@@ -218,35 +253,64 @@ int main(int argc, char **argv) {
     if (!quiet) printf("config: degree %d, base %d, cycle %d, vertices %d, target diameter %d, seed %llu\n", d, b, g, b * g, kdiam, (unsigned long long)seed);
     clock_t t_begin = clock();
     long best_ever = -1, evals = 0;
-    static int best_mate[MAXD], best_volt[MAXD];
+    static int best_mate[MAXD], best_volt[MAXD], ever_mate[MAXD], ever_volt[MAXD];
     for (int run = 0; run < restarts; run++) {
-        random_state();
+        if (run == 0 && init_path) { if (!read_state(init_path)) return 2; } else random_state();
         long cur = eval(1L << 60, 1), far = last_far, best = far;
+        if (run == 0 && init_path && !quiet) printf("loaded %s: score %ld\n", init_path, far);
         memcpy(best_mate, mate, sizeof(int) * (size_t)D); memcpy(best_volt, volt, sizeof(int) * (size_t)D);
         qsort(order, (size_t)b, sizeof(int), cmp_order);
-        int out_of_time = 0;
-        for (int cycle = 0; cycle <= reheats && far > 0 && !out_of_time; cycle++) {
+        int out_of_time = 0, stale = 0;
+        /* Cycle 0 is a descent from a random (or loaded) start. Every later cycle is a "kick":
+           take the current basin state, make a few random changes whatever they cost, and descend
+           again. The local optimum reached becomes the new basin state if it is at least as good,
+           or, with probability exp(-rise/Tb), even if it is a little worse ("basin hopping": the
+           climb is allowed to wander between nearby local optima instead of sitting in one).
+           The best state of the run is kept separately. Give up on this start after `reheats`
+           kicks in a row without a new best. */
+        static int basin_mate[MAXD], basin_volt[MAXD], cyc_mate[MAXD], cyc_volt[MAXD];
+        long basin_val = far;
+        memcpy(basin_mate, mate, sizeof(int) * (size_t)D); memcpy(basin_volt, volt, sizeof(int) * (size_t)D);
+        for (int cycle = 0; best > 0 && !out_of_time && (cycle == 0 || stale < reheats); cycle++) {
             double T = T0; long n_moves = moves;
-            if (cycle > 0) {                     /* reheat: back to the best state of this run, warm it up a little */
-                memcpy(mate, best_mate, sizeof(int) * (size_t)D); memcpy(volt, best_volt, sizeof(int) * (size_t)D);
+            if (cycle > 0) {
+                memcpy(mate, basin_mate, sizeof(int) * (size_t)D); memcpy(volt, basin_volt, sizeof(int) * (size_t)D);
+                int kicks = 1 + rint_(kick_size);
+                for (int q = 0; q < kicks; ) { Undo u; if (propose(&u, p_volt)) q++; }
                 cur = eval(1L << 60, 1); far = last_far; qsort(order, (size_t)b, sizeof(int), cmp_order);
-                T = Trh; n_moves = moves / 2;
+                T = Trh; n_moves = kick_moves;
             }
             double cool = pow(T1 / T, 1.0 / (double)n_moves);
-            for (long it = 0; it < n_moves && far > 0; it++, T *= cool) {
+            long cyc_val = far;
+            memcpy(cyc_mate, mate, sizeof(int) * (size_t)D); memcpy(cyc_volt, volt, sizeof(int) * (size_t)D);
+            for (long it = 0; it < n_moves && cyc_val > 0; it++, T *= cool) {
                 Undo u;
                 if (!propose(&u, p_volt)) continue;
                 long slack = (long)floor(-T * log(rdbl()));       /* largest rise we would accept this time */
                 long nw = eval(cur + slack, 0); evals++;
                 if (nw <= cur + slack) {
                     cur = nw; far = last_far;
-                    if (far < best) { best = far; memcpy(best_mate, mate, sizeof(int) * (size_t)D); memcpy(best_volt, volt, sizeof(int) * (size_t)D); }
+                    if (far < cyc_val) { cyc_val = far; memcpy(cyc_mate, mate, sizeof(int) * (size_t)D); memcpy(cyc_volt, volt, sizeof(int) * (size_t)D); }
                     if ((it & 0x3ff) == 0) { eval(1L << 60, 1); qsort(order, (size_t)b, sizeof(int), cmp_order); }
                 } else restore(&u);
-                if ((it & 0xfff) == 0 && (double)(clock() - t_begin) / CLOCKS_PER_SEC > seconds) { out_of_time = 1; break; }
+                if ((it & 0xfff) == 0) {
+                    double el = (double)(clock() - t_begin) / CLOCKS_PER_SEC;
+                    if (el > seconds) { out_of_time = 1; break; }
+                    if (progress > 0 && el >= next_report) {       /* a heartbeat for long runs */
+                        printf("  t=%.0fs run %d cycle %d basin %ld this-descent %ld best-this-run %ld evals %ld\n", el, run, cycle, basin_val, cyc_val, best, evals);
+                        fflush(stdout); next_report = el + progress;
+                    }
+                }
             }
+            if (cycle == 0 || cyc_val <= basin_val || (Tb > 0 && rdbl() < exp(-(double)(cyc_val - basin_val) / Tb))) {
+                basin_val = cyc_val; memcpy(basin_mate, cyc_mate, sizeof(int) * (size_t)D); memcpy(basin_volt, cyc_volt, sizeof(int) * (size_t)D);
+            }
+            if (cyc_val < best) { best = cyc_val; stale = 0; memcpy(best_mate, cyc_mate, sizeof(int) * (size_t)D); memcpy(best_volt, cyc_volt, sizeof(int) * (size_t)D); if (dump_path && best < (best_ever < 0 ? (1L << 60) : best_ever)) write_state(dump_path, best_mate, best_volt); }
+            else if (cycle > 0) stale++;
         }
-        if (best_ever < 0 || best < best_ever) { best_ever = best; if (!quiet) { printf("run %d: best score %ld  (%.1fs, %ld evals)\n", run, best, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals); fflush(stdout); } }
+        far = best;
+        if (best == 0) { memcpy(mate, best_mate, sizeof(int) * (size_t)D); memcpy(volt, best_volt, sizeof(int) * (size_t)D); }
+        if (best_ever < 0 || best < best_ever) { best_ever = best; memcpy(ever_mate, best_mate, sizeof(int) * (size_t)D); memcpy(ever_volt, best_volt, sizeof(int) * (size_t)D); if (dump_path) write_state(dump_path, ever_mate, ever_volt); if (!quiet) { printf("run %d: best score %ld  (%.1fs, %ld evals)\n", run, best, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals); fflush(stdout); } }
         if (far == 0) {
             printf("FOUND score 0: degree %d base %d cycle %d vertices %d diameter<=%d seed %llu run %d time %.1fs evals %ld\n",
                 d, b, g, b * g, kdiam, (unsigned long long)seed, run, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals);
