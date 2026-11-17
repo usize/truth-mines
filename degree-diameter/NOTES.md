@@ -342,3 +342,26 @@ of.** One measurement of the incumbent was worth more than the previous hour of 
 **G3, 11:19.** 26 relatives of that group (dicyclic and near-dicyclic groups of order 44 to 68 with
 9 to 14 base vertices, 612 to 640 vertices), plus other groups of order 60 at exactly 600 to learn
 whether it is the group or the size that makes 600 easy.
+Result (G3, 11:19 to 11:40):
+
+| base x group | vertices | result |
+|---|---|---|
+| 10 x Dic15 (order 60) | 600 | **found**, verified (a second group that ties the record) |
+| 10 x (Z5 x Dic3), (F20 x Z3), Z60, D30 | 600 | 4, 7, 3, 30 short: the group matters even at the same size |
+| 11 x eight groups of order 56 | 616 | 6 to 39 short |
+| 13 x (Z3 extended by Z16, order 48) | 624 | **2 short** in 300 s |
+| 12 x Dic13, 13 x Dic12 | 624 | 10, 12 short |
+| 9 x Dic17, 9 x F68 | 612 | 36, 19 short |
+
+Exact negative, 11:26 to 11:33: the wiring shared by the 600-vertex solutions, relabelled on a cycle
+of 61 (610 vertices): all 1,689,192,602 assignments tried, best possible is 6 short.
+
+**Top-up scanner, 11:27 (`search/topup.c`).** With 600-vertex graphs now available on demand, try to
+add vertices to them directly. In a graph where every vertex is full, the only way in is to split
+an edge; the new vertex has one free link, so split two edges and join the two new vertices. All
+404,550 pairs of edges checked exactly, in seconds, on three different 600-vertex graphs. In each,
+exactly one orbit of 60 pairs keeps both new vertices within 9 of everything, but the best of
+those leaves 48 older pairs one step too far. No 602 this way.
+
+**G4, 11:40.** Eight seeds on the 624-vertex lead, 9 CPU-minutes each. Then G5: every family I can
+build with 602 to 612 vertices (54 of them).
