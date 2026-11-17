@@ -35,9 +35,13 @@
  *             [-J j]   largest kick (default 2)   [-n moves] length of a kick's descent (default 4000000)
  *             [-h t]   starting temperature of a kick's descent (default 1.0)
  *             [-D p]   chance a move changes two things (default 0.25)   [-P s] heartbeat every s seconds
+ *             [-C n]   every n-th move is a compound step (rewire two pairs, then try all g*g shift
+ *                      combinations for the new pairs before judging); default 0 = never
+ *             [-c t]   temperature for judging compound steps (default 1.5)
  *             [-B t]   basin hopping: accept a worse local optimum after a kick with probability
  *                      exp(-rise/t); default 0 = only accept one that is at least as good
  *             [-I file] start the first run from a saved state   [-O file] save the best state seen
+ *             [-L file] append one line per climb: d b g k seed run final_score cpu_seconds
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -222,8 +226,34 @@ static int propose(Undo *u, double p_volt) {
     save(u, c); save(u, a); save(u, a2); join(c, a, rint_(g)); semi(a2); return 1;
 }
 
+/* The compound step: "rewire, re-tune, then judge".
+   A plain rewiring is judged with shifts that were tuned for the old wiring, so it nearly always
+   looks terrible, and the climber ends up frozen in whatever wiring it had after the first minute.
+   Here we swap the partners of two pairs and then try EVERY combination of shifts for the two new
+   pairs (g*g candidates, each cut short as soon as it is no better than the best so far), and only
+   then decide. Returns the new score, or -1 if the step was not taken. */
+static long compound_step(long cur, long slack, long *far_out) {
+    int a = rint_(D), a2 = mate[a]; if (a == a2) return -1;
+    int c = rint_(D); if (c == a || c == a2) return -1;
+    int c2 = mate[c]; if (c == c2) return -1;
+    Undo u; u.n = 0;
+    save(&u, a); save(&u, a2); save(&u, c); save(&u, c2);
+    long bound = cur + slack + 1, bestv = bound, bestfar = 0; int b1 = -1, b2 = -1;
+    for (int v1 = 0; v1 < g; v1++) {
+        for (int v2 = 0; v2 < g; v2++) {
+            join(a, c2, v1); join(c, a2, v2);
+            long sc = eval(bestv - 1, 0);
+            if (sc < bestv) { bestv = sc; bestfar = last_far; b1 = v1; b2 = v2; }
+        }
+    }
+    if (b1 < 0) { restore(&u); return -1; }
+    join(a, c2, b1); join(c, a2, b2);
+    *far_out = bestfar;
+    return bestv;
+}
+
 int main(int argc, char **argv) {
-    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, Trh = 1.0, seconds = 60, p_volt = 0.5; const char *init_path = NULL, *dump_path = NULL; int quiet = 0, restarts = 1000000, reheats = 0, kick_size = 2; long kick_moves = 4000000; double progress = 0, next_report = 0, Tb = 0;
+    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, Trh = 1.0, seconds = 60, p_volt = 0.5; const char *init_path = NULL, *dump_path = NULL, *runlog_path = NULL; int quiet = 0, restarts = 1000000, reheats = 0, kick_size = 2; long kick_moves = 4000000; double progress = 0, next_report = 0, Tb = 0, Tc = 1.5; long comp_every = 0, comp_tried = 0, comp_taken = 0;
     d = 3; b = 13; g = 16; kdiam = 7;
     for (int i = 1; i < argc; i++) {
         if (!strcmp(argv[i], "-d")) d = atoi(argv[++i]); else if (!strcmp(argv[i], "-b")) b = atoi(argv[++i]);
@@ -238,8 +268,11 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "-H")) reheats = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-J")) kick_size = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-B")) Tb = atof(argv[++i]);
+        else if (!strcmp(argv[i], "-C")) comp_every = atol(argv[++i]);
+        else if (!strcmp(argv[i], "-c")) Tc = atof(argv[++i]);
         else if (!strcmp(argv[i], "-I")) init_path = argv[++i];
         else if (!strcmp(argv[i], "-O")) dump_path = argv[++i];
+        else if (!strcmp(argv[i], "-L")) runlog_path = argv[++i];
         else if (!strcmp(argv[i], "-n")) kick_moves = atol(argv[++i]);
         else if (!strcmp(argv[i], "-h")) Trh = atof(argv[++i]);
         else if (!strcmp(argv[i], "-D")) p_double = atof(argv[++i]);
@@ -285,6 +318,16 @@ int main(int argc, char **argv) {
             memcpy(cyc_mate, mate, sizeof(int) * (size_t)D); memcpy(cyc_volt, volt, sizeof(int) * (size_t)D);
             for (long it = 0; it < n_moves && cyc_val > 0; it++, T *= cool) {
                 Undo u;
+                if (comp_every && it % comp_every == 0) {
+                    long fo = 0, nw = compound_step(cur, (long)floor(-Tc * log(rdbl())), &fo);
+                    evals += (long)g * g; comp_tried++;
+                    if (nw >= 0) {
+                        cur = nw; far = fo; comp_taken++;
+                        if (far < cyc_val) { cyc_val = far; memcpy(cyc_mate, mate, sizeof(int) * (size_t)D); memcpy(cyc_volt, volt, sizeof(int) * (size_t)D); }
+                        eval(1L << 60, 1); qsort(order, (size_t)b, sizeof(int), cmp_order);
+                    }
+                    continue;
+                }
                 if (!propose(&u, p_volt)) continue;
                 long slack = (long)floor(-T * log(rdbl()));       /* largest rise we would accept this time */
                 long nw = eval(cur + slack, 0); evals++;
@@ -297,7 +340,7 @@ int main(int argc, char **argv) {
                     double el = (double)(clock() - t_begin) / CLOCKS_PER_SEC;
                     if (el > seconds) { out_of_time = 1; break; }
                     if (progress > 0 && el >= next_report) {       /* a heartbeat for long runs */
-                        printf("  t=%.0fs run %d cycle %d basin %ld this-descent %ld best-this-run %ld evals %ld\n", el, run, cycle, basin_val, cyc_val, best, evals);
+                        printf("  t=%.0fs run %d cycle %d basin %ld this-descent %ld now %ld best-this-run %ld evals %ld compound %ld/%ld\n", el, run, cycle, basin_val, cyc_val, far, best, evals, comp_taken, comp_tried);
                         fflush(stdout); next_report = el + progress;
                     }
                 }
@@ -310,6 +353,10 @@ int main(int argc, char **argv) {
         }
         far = best;
         if (best == 0) { memcpy(mate, best_mate, sizeof(int) * (size_t)D); memcpy(volt, best_volt, sizeof(int) * (size_t)D); }
+        if (runlog_path) {                        /* one line per climb: where did it end? */
+            FILE *rl = fopen(runlog_path, "a");
+            if (rl) { fprintf(rl, "%d %d %d %d %llu %d %ld %.1f\n", d, b, g, kdiam, (unsigned long long)seed, run, best, (double)(clock() - t_begin) / CLOCKS_PER_SEC); fclose(rl); }
+        }
         if (best_ever < 0 || best < best_ever) { best_ever = best; memcpy(ever_mate, best_mate, sizeof(int) * (size_t)D); memcpy(ever_volt, best_volt, sizeof(int) * (size_t)D); if (dump_path) write_state(dump_path, ever_mate, ever_volt); if (!quiet) { printf("run %d: best score %ld  (%.1fs, %ld evals)\n", run, best, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals); fflush(stdout); } }
         if (far == 0) {
             printf("FOUND score 0: degree %d base %d cycle %d vertices %d diameter<=%d seed %llu run %d time %.1fs evals %ld\n",

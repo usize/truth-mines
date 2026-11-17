@@ -1,1 +1,9 @@
 8 jobs, 8 at a time, code at commit 81264f8
+[L3d] deg 3 diam 9: base 10 x cycle 61 = 610 vertices, seed 108: notfound best=   6
+[L3d] deg 3 diam 9: base 11 x cycle 56 = 616 vertices, seed 101: notfound best=   2
+[L3d] deg 3 diam 9: base 11 x cycle 56 = 616 vertices, seed 105: notfound best=   4
+[L3d] deg 3 diam 9: base 11 x cycle 56 = 616 vertices, seed 106: notfound best=   2
+[L3d] deg 3 diam 9: base 14 x cycle 43 = 602 vertices, seed 107: notfound best=  12
+[L3d] deg 3 diam 9: base 11 x cycle 56 = 616 vertices, seed 102: notfound best=   2
+[L3d] deg 3 diam 9: base 11 x cycle 56 = 616 vertices, seed 103: notfound best=   2
+[L3d] deg 3 diam 9: base 11 x cycle 56 = 616 vertices, seed 104: notfound best=   4

@@ -1,0 +1,10 @@
+# tag | degree | base | cycle | diameter | seconds | moves_per_run | seed | extra
+# Degree 3, diameter 9, 616 vertices: basin hopping, 40 CPU-minutes each, best state saved, every climb logged.
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 4000000 -J 2 -B 2 -O states/d3k9_b11g56_e111.state -L logs/climbs_d3k9.log
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 112 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 4000000 -J 2 -B 2 -O states/d3k9_b11g56_e112.state -L logs/climbs_d3k9.log
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 113 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 4000000 -J 2 -B 2 -O states/d3k9_b11g56_e113.state -L logs/climbs_d3k9.log
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 114 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 4000000 -J 2 -B 2 -O states/d3k9_b11g56_e114.state -L logs/climbs_d3k9.log
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 115 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 4000000 -J 2 -B 2 -O states/d3k9_b11g56_e115.state -L logs/climbs_d3k9.log
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 116 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 4000000 -J 2 -B 2 -O states/d3k9_b11g56_e116.state -L logs/climbs_d3k9.log
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 117 | -T 1.5 -E 1.5 -H 600 -h 1.5 -n 2000000 -J 1 -B 2 -O states/d3k9_b11g56_e117.state -L logs/climbs_d3k9.log
+L3e | 3 | 11 | 56 | 9 | 2400 | 40000000 | 118 | -T 1.5 -E 1.5 -H 600 -h 1.5 -n 2000000 -J 1 -B 2 -O states/d3k9_b11g56_e118.state -L logs/climbs_d3k9.log
