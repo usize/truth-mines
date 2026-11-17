@@ -448,3 +448,16 @@ from the family that worked at diameter 9, 15 CPU-minutes each.
 Exact confirmation for 648 (12:22 to 12:36): all 644,972,544 labelings of the best 648-vertex wiring
 tried. Best possible: 4 short. And the 624-vertex graphs cannot be grown by splitting edges: all
 936 single splits and all 437,580 pairs of splits fail, on all three graphs.
+
+Result (T1, first 8 shapes, then stopped): the diameter-9 family does not carry over. 148 to 381
+short at 1,260 to 1,320 vertices after 15 CPU-minutes each.
+
+**Calibration at diameter 10, 12:44.** Same move as at diameter 9: try the champion's own family
+first. The 1,250-vertex record is the Petersen graph (10 vertices) lifted over Z5 x Z5 x Z5. Two
+seeds, each **rebuilt a 1,250-vertex graph of diameter 10 from scratch, in 160 s and 193 s**; both
+pass the verifier, and both chose the Petersen graph as their wiring without being told to. So at
+diameter 10 the right relatives are groups with several independent directions, not the
+diameter-9 family.
+
+**T2, 12:49.** 24 shapes at 1,260 to 1,320 vertices: 10 to 18 base vertices over products of cyclic
+groups (orders 81 to 128), 10 CPU-minutes each.

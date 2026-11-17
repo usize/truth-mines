@@ -1,0 +1,27 @@
+# tag | degree | base | group | diameter | seconds | moves_per_run | seed | extra
+# Degree 3, diameter 10 (record 1250 = Petersen graph x Z5^3). Calibration rebuilt 1250 in 3 minutes, twice.
+# Here: products of cyclic groups (several independent directions, like Z5^3) just above 1250 vertices.
+T2 | 3 | 10 | cyc:3*cyc:3*cyc:14 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc3xcyc3xcyc14.state
+T2 | 3 | 10 | cyc:3*cyc:42 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc3xcyc42.state
+T2 | 3 | 10 | cyc:127 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc127.state
+T2 | 3 | 10 | cyc:4*cyc:4*cyc:8 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc4xcyc4xcyc8.state
+T2 | 3 | 10 | cyc:2*cyc:8*cyc:8 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc2xcyc8xcyc8.state
+T2 | 3 | 10 | cyc:2*cyc:4*cyc:4*cyc:4 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc2xcyc4xcyc4xcyc4.state
+T2 | 3 | 10 | cyc:2*cyc:2*cyc:2*cyc:2*cyc:2*cyc:2*cyc:2 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc2xcyc2xcyc2xcyc2xcyc2xcyc2xcyc2.state
+T2 | 3 | 10 | cyc:2*cyc:4*cyc:16 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc2xcyc4xcyc16.state
+T2 | 3 | 13 | cyc:10*cyc:10 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b13_cyc10xcyc10.state
+T2 | 3 | 13 | cyc:5*cyc:5*cyc:4 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b13_cyc5xcyc5xcyc4.state
+T2 | 3 | 13 | cyc:2*cyc:2*cyc:5*cyc:5 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b13_cyc2xcyc2xcyc5xcyc5.state
+T2 | 3 | 12 | cyc:3*cyc:3*cyc:3*cyc:4 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b12_cyc3xcyc3xcyc3xcyc4.state
+T2 | 3 | 12 | cyc:3*cyc:6*cyc:6 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b12_cyc3xcyc6xcyc6.state
+T2 | 3 | 12 | cyc:6*cyc:18 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b12_cyc6xcyc18.state
+T2 | 3 | 16 | cyc:3*cyc:3*cyc:3*cyc:3 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b16_cyc3xcyc3xcyc3xcyc3.state
+T2 | 3 | 16 | cyc:3*cyc:3*cyc:9 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b16_cyc3xcyc3xcyc9.state
+T2 | 3 | 16 | cyc:9*cyc:9 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b16_cyc9xcyc9.state
+T2 | 3 | 14 | cyc:3*cyc:3*cyc:10 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b14_cyc3xcyc3xcyc10.state
+T2 | 3 | 14 | cyc:3*cyc:30 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b14_cyc3xcyc30.state
+T2 | 3 | 11 | cyc:2*cyc:2*cyc:29 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b11_cyc2xcyc2xcyc29.state
+T2 | 3 | 11 | cyc:2*cyc:2*cyc:30 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b11_cyc2xcyc2xcyc30.state
+T2 | 3 | 18 | cyc:2*cyc:6*cyc:6 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b18_cyc2xcyc6xcyc6.state
+T2 | 3 | 10 | he:5 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_he5.state
+T2 | 3 | 10 | cyc:5*cyc:25 | 10 | 600 | 60000000 | 121 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T2_d3k10_b10_cyc5xcyc25.state

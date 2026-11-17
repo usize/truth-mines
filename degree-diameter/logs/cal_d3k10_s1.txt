@@ -1,0 +1,3 @@
+FOUND score 0: degree 3 base 10 cycle 125 vertices 1250 diameter<=10 seed 1 run 0 time 160.4s evals 5396871
+  pairs (base i, base j, shift): (0,8,50) (0,9,106) (0,7,105) (1,9,70) (1,6,122) (1,2,48) (2,4,72) (2,7,74) (3,6,40) (3,7,13) (3,5,93) (4,8,55) (4,5,19) (5,9,121) (6,8,53) 
+  edge list written to results/tmp_cal_d3k10_s1.edges (unverified until verify/verify says so)
