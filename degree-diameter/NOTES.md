@@ -12,6 +12,45 @@ Checking a claimed graph is easy: count the links at each node, then do a breadt
 every node. Finding one is hard. That gap between "easy to check" and "hard to find" is what makes a
 problem good for hill-climbing.
 
+## Two loops (read this first if you are cutting the video)
+
+There are two hill-climbs in this folder, one inside the other.
+
+- **The inner loop is a program.** It changes one number in a graph description, asks "better or
+  worse?", and keeps or discards the change, a million times a second.
+- **The outer loop is the one this notebook is about.** It is Morgan's sense of the word: an agent
+  iterating on a problem. Try an approach, measure it, keep what helped, change what did not. The
+  programs are things the outer loop built and threw away along the way.
+
+What makes the outer loop possible is the same thing that makes the inner one possible: **a score
+that cannot be argued with.** Here there are two.
+
+1. *Pass or fail:* `verify/verify` reads a graph file and reports order, degree and diameter. It
+   shares no code with any search. A result exists only if it passes.
+2. *How close:* the number of vertex pairs that are still too far apart ("pairs short"). Zero means
+   a record. This is what lets a failed experiment still say something: 20 short and 2 short are
+   both failures, but they are not the same failure.
+
+The outer loop so far, one row per step (details and exact commands are in the log below):
+
+| # | approach tried | what the score said | what I did next |
+|---|---|---|---|
+| 0 | build the checker; reproduce 9 published records | 9 of 9 pass in two independent checkers | trust the yardstick |
+| 1 | diameter 2 as a covering problem | rediscovers known optima in seconds, nothing new; worked out why by hand | drop diameter 2 |
+| 2 | cyclic lifts with a bit-parallel evaluator | ties this month's record (208) from scratch in 30 s | aim it at older records |
+| 3 | same, on the 2008 record (600 vertices) | 20 short at 616 vertices | improve the climber |
+| 4 | compound moves, reheating | 10 short | tune temperature |
+| 5 | steady warm temperature | 6 short, then a flat line: logged the score over time and saw it freeze | add kicks |
+| 6 | kicks from the best state | 4 short | let it wander between optima |
+| 7 | basin hopping | 2 short (one orbit of pairs) | ask what the near misses have in common |
+| 8 | look at the near misses themselves | all eleven use one of two wirings | the question is now small: solve it exactly |
+| 9 | exhaustive search over all 4.4 billion labelings of the best wiring | proved: best possible is 2 short | this hill's summit is below the line: change the family |
+| 10 | same construction over groups that do not commute | 4 short at 624 vertices with a third of the effort | sweep all such groups with small bases |
+
+Dead ends worth showing, because the score killed them quickly: a tie-breaker term in the score
+(worse), loosening the symmetry of a stuck state (no change), a "rewire then re-tune two labels"
+step (only ever accepted no-op rewirings), dihedral groups (much worse).
+
 ## 2026-11-17, morning: choosing the target
 
 Morgan's brief: pick the candidate with the surest path to a small Wikipedia citation, hill-climb it,
