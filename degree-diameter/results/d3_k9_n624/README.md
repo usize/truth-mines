@@ -51,7 +51,7 @@ base graph (19 links and one semi-edge) with voltages in G.
 
 ## How to check it yourself
 
-From the folder above this one's parent (`degree-diameter/`):
+From `degree-diameter/` (two levels up from this file):
 
     cc -O2 -o verify/verify verify/verify.c
     ./verify/verify -f edges results/d3_k9_n624/graph_d3_k9_n624.edges -d 3 -k 9 -n 624
