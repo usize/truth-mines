@@ -1,0 +1,18 @@
+# tag | degree | base | group | diameter | seconds | moves_per_run | seed | extra
+# Degree 3, diameter 10 (record 1250, from 2006): the family that worked at diameter 9, one diameter up. 15 CPU-minutes each.
+T | 3 | 15 | meta:21,4,20 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b15_meta21.4.20.state
+T | 3 | 15 | meta:21,4,8 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b15_meta21.4.8.state
+T | 3 | 15 | meta:21,4,13 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b15_meta21.4.13.state
+T | 3 | 13 | meta:25,4,24 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b13_meta25.4.24.state
+T | 3 | 12 | meta:27,4,26 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b12_meta27.4.26.state
+T | 3 | 11 | meta:29,4,28 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b11_meta29.4.28.state
+T | 3 | 11 | meta:15,8,14 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b11_meta15.8.14.state
+T | 3 | 18 | meta:9,8,8 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b18_meta9.8.8.state
+T | 3 | 21 | meta:15,4,14 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b21_meta15.4.14.state
+T | 3 | 21 | meta:15,4,4 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b21_meta15.4.4.state
+T | 3 | 13 | meta:13,8,12 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b13_meta13.8.12.state
+T | 3 | 14 | meta:3,32,2 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b14_meta3.32.2.state
+T | 3 | 16 | meta:5,16,4 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b16_meta5.16.4.state
+T | 3 | 10 | dic:32 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b10_dic32.state
+T | 3 | 12 | meta:7,16,6 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b12_meta7.16.6.state
+T | 3 | 27 | meta:3,16,2 | 10 | 900 | 60000000 | 111 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 6000000 -J 2 -B 2 -L logs/climbs_d3k10.log -O states/T_d3k10_b27_meta3.16.2.state

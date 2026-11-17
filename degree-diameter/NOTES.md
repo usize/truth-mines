@@ -419,3 +419,28 @@ the same family of groups, 200 s each.
 
 Housekeeping for anyone re-running this: `search/summary.sh` lists every verified graph and the
 state of each sweep; `search/stop_all.sh` stops all searches (found results are already on disk).
+Result (N1a, first 16 shapes, then stopped to chase a lead): one stood out. 9 base vertices over Z9
+extended by Z8 (order 72), 648 vertices: 4 short after 200 s.
+
+**G6, 12:21.** Eight seeds on that 648-vertex shape, 10 CPU-minutes each. Result: all eight ended at
+exactly 4 short. Compare the 624 shape (3 of 8 found, the rest 2 short). Eight identical near
+misses is what a hill whose summit sits just below the line looks like, as with 616 this morning.
+So 624 stands.
+
+**What the champions are made of, 12:15.** Same measurement as for the diameter-9 record, on 13 more
+record graphs (`data/fetch_more.sh`, `search/symmetry_probe.py`):
+
+| cell | record | symmetry classes | reads as |
+|---|---|---|---|
+| (3,7) | 208 | 13 of size 16 | 13 base vertices over a cycle of 16 |
+| (3,8) | 360 | 72, 72, 216 | 5 base vertices over a group of order 72 |
+| (3,9) | 600 | 10 of size 60 | 10 base vertices over a group of order 60 |
+| (3,10) | 1250 | (a known cover of the Petersen graph) | 10 base vertices over a group of order 125 |
+| (4,7) | 1344 | 672, 672 | 2 base vertices over a group of order 672 |
+| (5,3) | 72 | one class | vertex-transitive |
+| (5,5) | 660 | six of 30, eight of 60 | a group of order 60, some vertices fixed by a symmetry |
+| (8,4) | 1100 | one class | vertex-transitive |
+| (3,6), (4,3) | 132, 41 | dozens of tiny classes | almost no symmetry: found by unstructured search |
+
+**T1, 12:33.** Diameter 10, degree 3 (record 1250, from 2006): 16 shapes with 1,260 to 1,352 vertices
+from the family that worked at diameter 9, 15 CPU-minutes each.
