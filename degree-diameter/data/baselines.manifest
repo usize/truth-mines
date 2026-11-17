@@ -1,0 +1,10 @@
+# name | path under the record keeper's adjacencies/ folder | file format | degree | diameter | order
+d16_k2_n216_rajiv.edges|adjD2/graph_d16_k2_n216.edges|edges|16|2|216
+d15_k2_n190_yuge.adj|adjD2/deg15_diam2_n190_adjlist.txt|adj|15|2|190
+d11_k2_n106_yuge.adj|adjD2/deg11_diam2_n106_adjlist.txt|adj|11|2|106
+d14_k2_n183_polarity.implicit|adjD2/G14_2.adj|implicit|14|2|183
+d13_k2_n162_mms.adj|adjD2/162_adjlist.txt|adj|13|2|162
+d12_k2_n133_polarity.implicit|adjD2/G12_2.adj|implicit|12|2|133
+d8_k3_n253_cm.implicit|adjD3/CM_253.txt|implicit|8|3|253
+d7_k3_n176_yuge.adj|adjD3/deg7_diam3_n176.txt|adj|7|3|176
+d6_k3_n126_yuge.adj|adjD3/deg6_diam3_n126.txt|adj|6|3|126

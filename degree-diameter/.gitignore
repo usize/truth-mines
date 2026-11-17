@@ -1,0 +1,6 @@
+data/baselines/
+*.o
+verify/verify
+search/bin/
+logs/*.log
+.DS_Store
