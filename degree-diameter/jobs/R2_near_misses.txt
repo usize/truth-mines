@@ -1,0 +1,24 @@
+# R2: longer runs on the nearest misses of N1 and S1 in other cells (table values: (8,3) 253, (3,7) 208, (3,8) 360, (6,3) 126).
+# tag | degree | base | group | diameter | seconds | moves_per_run | seed | extra
+R2 | 8 | 3 | cyc:85 | 3 | 240 | 30000000 | 1 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b3_cyc85_s1.state
+R2 | 8 | 3 | cyc:85 | 3 | 240 | 30000000 | 2 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b3_cyc85_s2.state
+R2 | 8 | 3 | cyc:85 | 3 | 240 | 30000000 | 3 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b3_cyc85_s3.state
+R2 | 8 | 3 | cyc:85 | 3 | 240 | 30000000 | 4 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b3_cyc85_s4.state
+R2 | 3 | 4 | meta:9,6,2 | 7 | 300 | 30000000 | 1 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k7_b4_meta9.6.2_s1.state
+R2 | 3 | 4 | meta:9,6,2 | 7 | 300 | 30000000 | 2 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k7_b4_meta9.6.2_s2.state
+R2 | 3 | 4 | meta:9,6,2 | 7 | 300 | 30000000 | 3 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k7_b4_meta9.6.2_s3.state
+R2 | 3 | 4 | meta:9,6,2 | 7 | 300 | 30000000 | 4 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k7_b4_meta9.6.2_s4.state
+R2 | 3 | 7 | meta:13,4,5 | 8 | 300 | 30000000 | 1 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k8_b7_meta13.4.5_s1.state
+R2 | 3 | 7 | meta:13,4,5 | 8 | 300 | 30000000 | 2 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k8_b7_meta13.4.5_s2.state
+R2 | 3 | 7 | meta:13,4,5 | 8 | 300 | 30000000 | 3 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k8_b7_meta13.4.5_s3.state
+R2 | 3 | 7 | meta:13,4,5 | 8 | 300 | 30000000 | 4 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k8_b7_meta13.4.5_s4.state
+R2 | 6 | 4 | meta:8,4,5 | 3 | 200 | 30000000 | 1 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d6k3_b4_meta8.4.5_s1.state
+R2 | 6 | 4 | meta:8,4,5 | 3 | 200 | 30000000 | 2 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d6k3_b4_meta8.4.5_s2.state
+R2 | 6 | 4 | meta:8,4,5 | 3 | 200 | 30000000 | 3 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d6k3_b4_meta8.4.5_s3.state
+R2 | 6 | 4 | meta:8,4,5 | 3 | 200 | 30000000 | 4 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d6k3_b4_meta8.4.5_s4.state
+R2 | 8 | 3 | cyc:86 | 3 | 240 | 30000000 | 1 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b3_cyc86_s1.state
+R2 | 8 | 3 | cyc:86 | 3 | 240 | 30000000 | 2 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b3_cyc86_s2.state
+R2 | 8 | 2 | meta:32,4,17 | 3 | 240 | 30000000 | 1 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b2_meta32.4.17_s1.state
+R2 | 8 | 2 | meta:32,4,17 | 3 | 240 | 30000000 | 2 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d8k3_b2_meta32.4.17_s2.state
+R2 | 3 | 8 | meta:9,3,4 | 7 | 300 | 30000000 | 1 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k7_b8_meta9.3.4_s1.state
+R2 | 3 | 8 | meta:9,3,4 | 7 | 300 | 30000000 | 2 | -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_R2.log -O states/R2_d3k7_b8_meta9.3.4_s2.state

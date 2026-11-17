@@ -9,15 +9,7 @@ Records are the live table values on 2026-11-17.
 import sys
 from groups import groups_of_order, base_groups
 
-RECORDS = {
-    (3, 6): 132, (3, 7): 208, (3, 8): 360, (3, 9): 600, (3, 10): 1250,
-    (4, 4): 104, (4, 5): 364, (4, 6): 760, (4, 7): 1344,
-    (5, 3): 72, (5, 4): 252, (5, 5): 660,
-    (6, 3): 126, (6, 4): 441, (6, 5): 1518,
-    (7, 3): 176, (7, 4): 684,
-    (8, 3): 253, (8, 4): 1100,
-    (9, 3): 585, (10, 3): 650, (11, 3): 715,
-}
+from make_group_jobs_records import RECORDS
 seconds, per_cell, seed = sys.argv[1], int(sys.argv[2]), sys.argv[3]
 cells = [tuple(map(int, c.split(","))) for c in sys.argv[4:]] or sorted(RECORDS)
 print("# tag | degree | base | group | diameter | seconds | moves_per_run | seed | extra")

@@ -496,7 +496,7 @@ the same picture as row 14 of the outer-loop table, so the same response:
 
 - Exact neighbourhood search on the saved states (`exhaustg -m 2`, `-m 3`: every way of changing any
   2 or 3 of the 8 free labels): nothing better than 2. `-m 4` (907 million candidates each) running.
-- **R1, 14:20.** 42 jobs: 8 seeds on each of the two 2-short groups, and 2 seeds on each of the
+- **R1, 14:11.** 42 jobs: 8 seeds on each of the two 2-short groups, and 2 seeds on each of the
   other 13 groups of order 60 (all of them: cyclic, abelian, A5, Z5 x A4, the dihedral kinds, the
   seven semidirect products Z15 x| Z4), 240 s each, 4 at a time beside N1.
 - Measured the 176-vertex record graph itself: colour classes of 16, 32 and 128 vertices, so it is
@@ -505,3 +505,51 @@ the same picture as row 14 of the outer-loop table, so the same response:
 
 Other N1 near misses so far (all 200 s, one seed): (6,3) 16 short at 128 (table 126); (8,3) 16
 short at 256 (table 253); (6,4) 20 short at 448 (table 441); (5,4) 22 short at 256 (table 252).
+
+**14:27. The unattended sweep N1 died at job 112 of 244** with `KeyError: 'aff'`: the job runner did
+not know the order of the `aff:` groups, so the first such job killed the whole sweep. (Fixed in the
+runner at 14:11 for other reasons; the running copy still had the old code.) Lesson for the video:
+a 2.5-hour unattended run needs a dry pass over its own job list first.
+
+**R1, 14:11 to 14:55: every seed stops at exactly 2.** All 8 seeds in each of the two groups ended
+2 short at 180 vertices, always with the same wiring (4, 3 and 3 links between the three base
+vertices, one semi-edge) and always missing one element and its inverse inside one class. The other
+groups of order 60: 4 to 6 short. This is the 616 story again, so the same move: stop sampling and
+ask whether an answer exists.
+
+**A sharper exact tool, `search/tri3.c` (14:40).** `exhaust.c` cannot settle this (60^8 labelings).
+But with only 3 base vertices and diameter 3 there is structure to use:
+
+- the labels on the links between two base vertices form a *set* (order does not matter), and
+  renaming inside classes 1 and 2 puts the identity into the sets A (links 0-1) and B (links 0-2);
+- what remains is A -> f(A a^-1) for a in A and f an automorphism of the group, so A needs only one
+  representative per orbit (216 instead of 32,509 for the dicyclic group);
+- from (0, identity), any walk of at most 3 steps that returns to class 0 through a 1-2 link is
+  a c b^-1 or its inverse. So for fixed A and B each candidate label c covers a known set of
+  elements, and "class 0 is covered" is a set-cover test in a few 64-bit ORs. Only survivors get
+  the full breadth-first check.
+
+Checked before use: with and without the symmetry reduction it gives the same yes/no on 12 small
+cases (solution counts in the expected ratio); and for degree 5 it finds, in a hundredth of a
+second, a **72-vertex graph of diameter 3 over the dicyclic group of order 24**, which the
+independent checker confirms. 72 is the 2001 record for (5,3), so the exact tool ties a 25-year-old
+record from scratch.
+
+**Exact negatives for (7,3) at 180 = 3 x 60** (loop-free wirings; both possible ones):
+
+| group of order 60 | (A,B) pairs tried | passed the filter | best | diameter 3 |
+|---|---|---|---|---|
+| `meta:15,4,14` (dicyclic) | 369,576 + 54,752 | 39.1 million | 2 short | none |
+| `meta:15,4,4` (the 2008 record's group) | 508,167 + 66,729 | 41.9 million | 2 short | none |
+| `meta:15,4,11` | 634,781 + 73,573 | 54.6 million | 4 short | none |
+| `cyc:5*alt:4` (one-semi-edge wiring only) | 263,494 | 71.3 million | 11 short | none |
+
+About 95 seconds each. In all four the annealer had already found the true optimum. So 180 is
+closed for these families, and the day's count of exact negatives is eight.
+
+Also exact, same tool: (5,3) at 78 = 3 x 26: none. (4,3) at 42 to 51 = 3 x (14..17), all 13 groups:
+none.
+
+**S1 (small bases over every catalogued group, 45 s each) so far:** nearest misses (8,3) 8 short at
+255 = 3 x Z85 (table 253, an old entry), (6,3) 9 short at 128. **R2** (14:50) gives those and the
+degree-3 near misses (6 short at 216 for diameter 7, 8 short at 364 for diameter 8) longer runs.
