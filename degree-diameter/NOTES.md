@@ -219,3 +219,40 @@ exp(-rise/Tb). Check: finds and verifies the 208 graph in a single run (53 s, se
 
 **L3d, 09:33.** Eight runs of 15 CPU-minutes with basin hopping: six on 11 x 56 (616 vertices), one
 on 14 x 43 (602), one on 10 x 61 (610).
+Result (L3d): four of the six 616-vertex runs ended **one orbit-pair short** (score 2). Progress
+across the morning on the same shape: 20, 10, 6, 4, 2.
+
+**The compound step, 09:34 (did not help).** Idea: a plain rewiring is judged with shifts tuned for
+the old wiring, so judge it only after trying every pair of shift values on the two new links
+(3,136 candidates). About 330 such steps a second. Result: the only ones ever accepted were the
+ones that change nothing (swapping two half-edges of the same base vertex). No real rewiring is
+acceptable even with its two shifts re-tuned.
+
+**Who are the near misses? 10:08.** `search/base_info.py` looks only at the wiring (the base graph)
+of a saved state. All eleven near-miss states for 11 x 56, from eleven different seeds, have one of
+just two wirings: simple graphs on 11 vertices, no triangles, two 4-cycles, and five or six
+5-cycles. So the climber was not failing to find good wirings. It finds the same two every time.
+That turns a huge search into a small exact question: *for this wiring, is there any choice of
+shifts that works?*
+
+**Exact answer, 10:09 to 10:13 (`search/exhaust.c`).** For one wiring most shifts are redundant
+(relabelling positions inside a base vertex changes shifts but not the graph). Fix a spanning tree,
+make its shifts zero, and 6 free shifts remain, each in 0..55. Multiplying everything by a unit
+mod 56 gives the same graph, so the first only needs the 8 divisors of 56. That is
+8 x 56^5 = 4,405,854,208 assignments. All of them tried, 8 processes, 3 min 54 s:
+
+> **No assignment has diameter 9. The best possible for this wiring is one orbit-pair short**,
+> which is exactly where the climber had stopped.
+
+For the video this is the honest shape of a hill-climb: we now *know* where the summit of this hill
+is, and it is 112 vertex pairs (out of 189,420) below the line. The climber did its job. The hill
+was the wrong height. (Deeper partial scans on other near misses agree: all ways of changing any
+4 of the 6 shifts, 147 million candidates each, no improvement.)
+
+Also tried: the same family over dihedral groups (`-DDIH`, rotations and reflections, which do not
+commute). Implementation checked against the verifier on two cases. First run at 616 vertices was
+much worse than cyclic (31 pairs short after 240 s), so it is parked.
+
+**L5, 10:14. Broad sweep.** Instead of pushing one cell, run the improved climber on every small
+cell of the table: 37 cells, up to 4 shapes each just above the current record (6 to 16 base
+vertices), 150 s per shape, 147 jobs. Anything it finds is checked by the verifier on the spot.
