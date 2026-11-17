@@ -33,13 +33,32 @@ def commit():
         return "unknown"
 
 
+def group_order(spec):
+    """Order of a group description understood by the -DGEN build of lift.c."""
+    total = 1
+    for part in spec.split("*"):
+        kind, args = part.split(":")
+        a = [int(x) for x in args.split(",")]
+        total *= {"cyc": lambda: a[0], "dih": lambda: 2 * a[0], "meta": lambda: a[0] * a[1],
+                  "dic": lambda: 4 * a[0], "sl2": lambda: a[0] * (a[0] * a[0] - 1)}[kind]()
+    return total
+
+
 def run(job, code):
     tag, d, b, g, k, seconds, moves, seed = job[:8]
     extra = job[8].split() if len(job) > 8 and job[8] else []
     safe = f"{tag}_d{d}_b{b}_g{g}_k{k}_s{seed}"
     out = os.path.join(TMP, safe + ".edges")
-    binary = BIN + ("w" if int(g) > 64 else "")      # cycles above 64 need the 128-bit build
-    cmd = ["nice", "-n", "10", binary, "-d", d, "-b", b, "-g", g, "-k", k, "-S", seconds, "-m", moves, "-s", seed, "-q", "-o", out] + extra
+    group = None
+    if ":" in g:                                      # a group description instead of a cycle length
+        group, g = g, str(group_order(g))
+        safe = f"{tag}_d{d}_b{b}_{group.replace(':', '').replace(',', '.').replace('*', 'x')}_k{k}_s{seed}"
+        out = os.path.join(TMP, safe + ".edges")
+        binary = os.path.join(HERE, "bin", "liftg" + ("w" if int(g) > 64 else ""))
+        cmd = ["nice", "-n", "10", binary, "-G", group, "-d", d, "-b", b, "-k", k, "-S", seconds, "-m", moves, "-s", seed, "-q", "-o", out] + extra
+    else:
+        binary = BIN + ("w" if int(g) > 64 else "")      # cycles above 64 need the 128-bit build
+        cmd = ["nice", "-n", "10", binary, "-d", d, "-b", b, "-g", g, "-k", k, "-S", seconds, "-m", moves, "-s", seed, "-q", "-o", out] + extra
     t0 = time.time()
     p = subprocess.run(cmd, capture_output=True, text=True)
     last = [l for l in p.stdout.splitlines() if l.startswith(("FOUND", "NOTFOUND"))]
@@ -64,11 +83,11 @@ def run(job, code):
     if "best score" in summary:
         best = summary.split("best score")[1].split(":")[0].strip()
     evals = summary.split("evals")[-1].strip() if "evals" in summary else ""
-    line = "\t".join([time.strftime("%Y-%m-%d %H:%M:%S"), code, tag, d, b, g, k, n, seed, status, best, verified, f"{time.time() - t0:.1f}", evals, " ".join(cmd[3:])])
+    line = "\t".join([time.strftime("%Y-%m-%d %H:%M:%S"), code, tag, d, b, group or g, k, n, seed, status, best, verified, f"{time.time() - t0:.1f}", evals, " ".join(cmd[3:])])
     with open(LOG, "a") as f:
         f.write(line + "\n")
     shown = f"{status:8s} best={best or '0':>4s}" if status != "found" else f"FOUND  verify={verified}"
-    print(f"[{tag}] deg {d} diam {k}: base {b} x cycle {g} = {n} vertices, seed {seed}: {shown}", flush=True)
+    print(f"[{tag}] deg {d} diam {k}: base {b} x {'group ' + group if group else 'cycle ' + g} = {n} vertices, seed {seed}: {shown}", flush=True)
 
 
 def main():

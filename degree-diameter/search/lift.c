@@ -42,6 +42,7 @@
  *                      exp(-rise/t); default 0 = only accept one that is at least as good
  *             [-I file] start the first run from a saved state   [-O file] save the best state seen
  *             [-L file] append one line per climb: d b g k seed run final_score cpu_seconds
+ *   Build with -DGEN and pass -G <group> for any small group (see build_group for the list).
  *   Build with -DDIH for the dihedral group of order g instead of the cyclic group
  *   (binary "liftd"); -x dih / -x cyc just asserts which build you are running.
  */
@@ -86,11 +87,13 @@ static void seed_rng(uint64_t s) {
 static inline int rint_(int n) { return (int)(rnd() % (uint64_t)n); }
 static inline double rdbl(void) { return ((double)(rnd() >> 11) + 0.5) * (1.0 / 9007199254740992.0); }
 
-/* THE GROUP. By default positions live on a cycle Z_g and a pair's label s means "add s".
-   With -x dih the positions are the elements of the dihedral group of order g (g/2 rotations r^p
-   and g/2 reflections r^p f), stored as two half-words, and a label s means "multiply by s on the
-   right": s < g/2 is the rotation r^s, s >= g/2 is the reflection r^(s-g/2) f. Rotations and
-   reflections do not commute, which removes the short cycles that commuting shifts force. */
+/* THE GROUP. Three builds of this file:
+     default   positions on a cycle Z_g; a pair's label s means "add s" (one bit rotation)
+     -DDIH     the dihedral group of order g (rotations and reflections), two half-words
+     -DGEN     ANY group of order <= the word size, given with -G; "multiply by s on the right"
+               is a permutation of the bits, done with one table lookup per byte of the word.
+   Groups whose elements do not commute avoid a waste that commuting shifts force: two walks
+   that use the same edges in a different order no longer have to end at the same vertex. */
 #ifdef DIH
 #define dih 1
 #else
@@ -98,6 +101,21 @@ static inline double rdbl(void) { return ((double)(rnd() >> 11) + 0.5) * (1.0 / 
 #endif
 static int hn = 0;                           /* hn = g/2 when dihedral */
 static mask_t HM;                            /* low hn bits */
+#ifdef GEN
+#define MAXG MAXCYCLE
+static uint16_t MULT[MAXG][MAXG], INVT[MAXG];
+static int INVOL[MAXG], n_invol = 0;
+static mask_t *TAB; static int n_bytes;
+static inline mask_t rot(mask_t x, int s) {
+    if (!s) return x;
+    const mask_t *t = TAB + (size_t)s * (size_t)n_bytes * 256;
+    mask_t r = 0;
+    for (int p = 0; p < n_bytes; p++) r |= t[p * 256 + (int)((uint8_t)(x >> (8 * p)))];
+    return r;
+}
+static inline int ginv(int s) { return INVT[s]; }
+static inline int gmul(int e, int s) { return MULT[e][s]; }
+#else
 static inline mask_t rot(mask_t x, int s) {
     if (!dih) return s ? (((x << s) | (x >> (g - s))) & GM) : x;
     mask_t A = x & HM, B = (x >> hn) & HM;
@@ -119,6 +137,7 @@ static inline int gmul(int e, int s) {       /* product e*s as an element index 
     int p = e - hn;
     return s < hn ? hn + ((p - s) % hn + hn) % hn : ((p - (s - hn)) % hn + hn) % hn;
 }
+#endif
 static inline int random_involution(void);
 
 /* score = W * (ordered pairs farther apart than k) + (ordered pairs at distance exactly k).
@@ -163,7 +182,15 @@ static int cmp_order(const void *x, const void *y) {
     return (a < c) - (a > c);
 }
 
+#ifdef GEN
+static inline int random_involution(void) { return INVOL[rint_(n_invol)]; }
+#define HAS_INVOL (n_invol > 0)
+#define MANY_INVOL (n_invol > 1)
+#else
 static inline int random_involution(void) { if (!dih) return g / 2; return (!(hn & 1) && rint_(hn + 1) == 0) ? hn / 2 : hn + rint_(hn); }
+#define HAS_INVOL (dih || !(g & 1))
+#define MANY_INVOL (dih)
+#endif
 static void random_state(void) {
     int perm[MAXD];
     for (int i = 0; i < D; i++) perm[i] = i;
@@ -197,6 +224,91 @@ static void print_state(FILE *f) {
     fprintf(f, "\n");
 }
 
+
+#ifdef GEN
+/* Build a group's multiplication table from a short description:
+     cyc:n            cyclic                       dih:n   dihedral, order 2n
+     meta:n,m,a       Z_n x| Z_m, (u,v)(u2,v2) = (u+u2, v*a^u2 + v2), needs a^m = 1 mod n
+     dic:n            dicyclic, order 4n (n=2 is the quaternion group)
+     sl2:p            2x2 matrices of determinant 1 over the integers mod p (p prime)
+     A*B              direct product of two descriptions
+   Element 0 is always the identity. */
+static int build_one(const char *spec, uint16_t (*M)[MAXG]) {
+    int n = 0, m = 0, a = 0;
+    if (sscanf(spec, "cyc:%d", &n) == 1) { for (int x = 0; x < n; x++) for (int y = 0; y < n; y++) M[x][y] = (uint16_t)((x + y) % n); return n; }
+    if (sscanf(spec, "dih:%d", &n) == 1) {
+        for (int e = 0; e < 2 * n; e++) for (int t = 0; t < 2 * n; t++) {
+            int r;
+            if (e < n) r = t < n ? (e + t) % n : n + (e + t - n) % n;
+            else { int p = e - n; r = t < n ? n + ((p - t) % n + n) % n : ((p - (t - n)) % n + n) % n; }
+            M[e][t] = (uint16_t)r;
+        }
+        return 2 * n;
+    }
+    if (sscanf(spec, "meta:%d,%d,%d", &n, &m, &a) == 3) {
+        long t = 1; int apow[MAXG]; for (int i = 0; i < m; i++) { apow[i] = (int)t; t = t * a % n; }
+        if (t != 1 % n) { fprintf(stderr, "meta:%d,%d,%d is not a group\n", n, m, a); exit(2); }
+        for (int x = 0; x < n * m; x++) for (int y = 0; y < n * m; y++) {
+            int u = x / n, v = x % n, u2 = y / n, v2 = y % n;
+            M[x][y] = (uint16_t)(((u + u2) % m) * n + (int)(((long)v * apow[u2] + v2) % n));
+        }
+        return n * m;
+    }
+    if (sscanf(spec, "dic:%d", &n) == 1) {
+        int N2 = 2 * n;
+        for (int x = 0; x < 4 * n; x++) for (int y = 0; y < 4 * n; y++) {
+            int i = x % N2, bx = x / N2, j = y % N2, by = y / N2, r;
+            if (!bx && !by) r = (i + j) % N2;
+            else if (!bx && by) r = N2 + (i + j) % N2;
+            else if (bx && !by) r = N2 + ((i - j) % N2 + N2) % N2;
+            else r = ((i - j + n) % N2 + N2) % N2;
+            M[x][y] = (uint16_t)r;
+        }
+        return 4 * n;
+    }
+    if (sscanf(spec, "sl2:%d", &n) == 1) {
+        int el[MAXG][4], cnt = 0, pp = n;
+        el[cnt][0] = 1; el[cnt][1] = 0; el[cnt][2] = 0; el[cnt][3] = 1; cnt++;
+        for (int A = 0; A < pp; A++) for (int B = 0; B < pp; B++) for (int C = 0; C < pp; C++) for (int Dd = 0; Dd < pp; Dd++) {
+            if (((A * Dd - B * C) % pp + pp) % pp != 1) continue;
+            if (A == 1 && B == 0 && C == 0 && Dd == 1) continue;
+            if (cnt >= MAXG) { fprintf(stderr, "sl2:%d is too large for this build\n", pp); exit(2); }
+            el[cnt][0] = A; el[cnt][1] = B; el[cnt][2] = C; el[cnt][3] = Dd; cnt++;
+        }
+        for (int x = 0; x < cnt; x++) for (int y = 0; y < cnt; y++) {
+            int r0 = (el[x][0] * el[y][0] + el[x][1] * el[y][2]) % pp, r1 = (el[x][0] * el[y][1] + el[x][1] * el[y][3]) % pp;
+            int r2 = (el[x][2] * el[y][0] + el[x][3] * el[y][2]) % pp, r3 = (el[x][2] * el[y][1] + el[x][3] * el[y][3]) % pp;
+            int z = -1; for (int w = 0; w < cnt; w++) if (el[w][0] == r0 && el[w][1] == r1 && el[w][2] == r2 && el[w][3] == r3) { z = w; break; }
+            M[x][y] = (uint16_t)z;
+        }
+        return cnt;
+    }
+    fprintf(stderr, "unknown group description %s\n", spec); exit(2);
+}
+static void build_group(const char *spec) {
+    char buf[256]; strncpy(buf, spec, 255); buf[255] = 0;
+    char *star = strchr(buf, '*');
+    if (star) {
+        *star = 0;
+        static uint16_t M1[MAXG][MAXG], M2[MAXG][MAXG];
+        int g1 = build_one(buf, M1), g2 = build_one(star + 1, M2);
+        if (g1 * g2 > MAXG) { fprintf(stderr, "group too large for this build\n"); exit(2); }
+        g = g1 * g2;
+        for (int x = 0; x < g; x++) for (int y = 0; y < g; y++) MULT[x][y] = (uint16_t)(M1[x / g2][y / g2] * g2 + M2[x % g2][y % g2]);
+    } else g = build_one(buf, MULT);
+    for (int x = 0; x < g; x++) if (MULT[0][x] != x || MULT[x][0] != x) { fprintf(stderr, "element 0 is not the identity\n"); exit(2); }
+    for (int x = 0; x < g; x++) { int f = -1; for (int y = 0; y < g; y++) if (MULT[x][y] == 0) { f = y; break; } if (f < 0) { fprintf(stderr, "no inverse\n"); exit(2); } INVT[x] = (uint16_t)f; }
+    for (int x = 0; x < g; x++) for (int y = 0; y < g; y++) for (int z = 0; z < g; z += 1 + g / 17) if (MULT[MULT[x][y]][z] != MULT[x][MULT[y][z]]) { fprintf(stderr, "not associative\n"); exit(2); }
+    n_invol = 0; for (int x = 1; x < g; x++) if (MULT[x][x] == 0) INVOL[n_invol++] = x;
+    n_bytes = (g + 7) / 8;
+    TAB = calloc((size_t)g * (size_t)n_bytes * 256, sizeof(mask_t));
+    for (int t = 0; t < g; t++) for (int p = 0; p < n_bytes; p++) for (int v = 0; v < 256; v++) {
+        mask_t r = 0;
+        for (int i = 0; i < 8; i++) if ((v >> i) & 1) { int e = 8 * p + i; if (e < g) r |= ((mask_t)1) << MULT[e][t]; }
+        TAB[((size_t)t * (size_t)n_bytes + (size_t)p) * 256 + (size_t)v] = r;
+    }
+}
+#endif
 
 /* A state file is the whole description of a graph in this family:
    first line "d b g", then one line per dart: "mate shift". */
@@ -232,7 +344,7 @@ static int propose(Undo *u, double p_volt) {
     u->n = 0;
     if (rdbl() < p_volt) {                        /* change one shift (sometimes two at once) */
         int a = rint_(D);
-        if (mate[a] == a) { if (!dih) return 0; int s2 = random_involution(); if (s2 == volt[a]) return 0; save(u, a); volt[a] = s2; return 1; }
+        if (mate[a] == a) { if (!MANY_INVOL) return 0; int s2 = random_involution(); if (s2 == volt[a]) return 0; save(u, a); volt[a] = s2; return 1; }
         int c = mate[a], s = rint_(g); if (s == volt[a]) return 0;
         save(u, a); save(u, c); join(a, c, s);
         if (rdbl() < p_double) {
@@ -242,7 +354,7 @@ static int propose(Undo *u, double p_volt) {
         return 1;
     }
     int a = rint_(D), a2 = mate[a];
-    if ((dih || !(g & 1)) && a != a2 && rdbl() < 0.02) {   /* split a pair into two semi-edges */
+    if (HAS_INVOL && a != a2 && rdbl() < 0.02) {   /* split a pair into two semi-edges */
         save(u, a); save(u, a2); semi(a); semi(a2); return 1;
     }
     int c = rint_(D); if (c == a || c == a2) return 0;
@@ -290,7 +402,7 @@ static long compound_step(long cur, long slack, long *far_out) {
 }
 
 int main(int argc, char **argv) {
-    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, Trh = 1.0, seconds = 60, p_volt = 0.5; const char *init_path = NULL, *dump_path = NULL, *runlog_path = NULL; int quiet = 0, restarts = 1000000, reheats = 0, kick_size = 2; long kick_moves = 4000000; double progress = 0, next_report = 0, Tb = 0, Tc = 1.5; long comp_every = 0, comp_tried = 0, comp_taken = 0;
+    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, Trh = 1.0, seconds = 60, p_volt = 0.5; const char *init_path = NULL, *dump_path = NULL, *runlog_path = NULL, *gspec = NULL; int quiet = 0, restarts = 1000000, reheats = 0, kick_size = 2; long kick_moves = 4000000; double progress = 0, next_report = 0, Tb = 0, Tc = 1.5; long comp_every = 0, comp_tried = 0, comp_taken = 0;
     d = 3; b = 13; g = 16; kdiam = 7;
     for (int i = 1; i < argc; i++) {
         if (!strcmp(argv[i], "-d")) d = atoi(argv[++i]); else if (!strcmp(argv[i], "-b")) b = atoi(argv[++i]);
@@ -310,6 +422,7 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "-I")) init_path = argv[++i];
         else if (!strcmp(argv[i], "-O")) dump_path = argv[++i];
         else if (!strcmp(argv[i], "-L")) runlog_path = argv[++i];
+        else if (!strcmp(argv[i], "-G")) gspec = argv[++i];
         else if (!strcmp(argv[i], "-x")) { if (strcmp(argv[++i], dih ? "dih" : "cyc")) { fprintf(stderr, "this build is for the %s group\n", dih ? "dihedral (-x dih)" : "cyclic (-x cyc)"); return 2; } }
         else if (!strcmp(argv[i], "-n")) kick_moves = atol(argv[++i]);
         else if (!strcmp(argv[i], "-h")) Trh = atof(argv[++i]);
@@ -317,13 +430,20 @@ int main(int argc, char **argv) {
         else { fprintf(stderr, "unknown option %s\n", argv[i]); return 2; }
     }
     D = d * b;
-    if (g < 1 || g > MAXCYCLE || b > MAXB || d > 16) { fprintf(stderr, "need 1 <= g <= %d, b <= %d, d <= 16\n", MAXCYCLE, MAXB); return 2; }
+#ifdef GEN
+    if (!gspec) { fprintf(stderr, "this build needs -G <group>\n"); return 2; }
+    seed_rng(seed); build_group(gspec);
+    if ((D & 1) && n_invol == 0) { fprintf(stderr, "d*b is odd and the group has no element of order 2\n"); return 2; }
+#else
+    if (gspec) { fprintf(stderr, "-G needs the -DGEN build\n"); return 2; }
     if ((D & 1) && (g & 1)) { fprintf(stderr, "d*b is odd and g is odd: no such regular graph\n"); return 2; }
     if (dih && (g & 1)) { fprintf(stderr, "a dihedral group has even order\n"); return 2; }
+#endif
+    if (g < 1 || g > MAXCYCLE || b > MAXB || d > 16) { fprintf(stderr, "need 1 <= g <= %d, b <= %d, d <= 16\n", MAXCYCLE, MAXB); return 2; }
     GM = g == MAXCYCLE ? ~(mask_t)0 : ((((mask_t)1) << g) - 1);
     hn = g / 2; HM = (((mask_t)1) << hn) - 1;
     seed_rng(seed);
-    if (!quiet) printf("config: degree %d, base %d, %s group of order %d, vertices %d, target diameter %d, seed %llu\n", d, b, dih ? "dihedral" : "cyclic", g, b * g, kdiam, (unsigned long long)seed);
+    if (!quiet) printf("config: degree %d, base %d, group %s of order %d, vertices %d, target diameter %d, seed %llu\n", d, b, gspec ? gspec : (dih ? "dihedral" : "cyclic"), g, b * g, kdiam, (unsigned long long)seed);
     clock_t t_begin = clock();
     long best_ever = -1, evals = 0;
     static int best_mate[MAXD], best_volt[MAXD], ever_mate[MAXD], ever_volt[MAXD];
