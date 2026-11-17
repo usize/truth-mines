@@ -1,0 +1,19 @@
+# tag | degree | base | cycle | diameter | seconds | moves_per_run | seed | extra
+# Degree 3, diameter 9. L3a showed long cycles with few base vertices do best. Here: cycles up to 128
+# (128-bit build), compound moves and 4 reheats per start. First three lines repeat L3a's best shapes.
+L3b | 3 | 11 | 56 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 13 | 48 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 15 | 40 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 6 | 100 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 8 | 75 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 5 | 120 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 7 | 88 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 9 | 68 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 8 | 77 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 6 | 104 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 8 | 80 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 5 | 128 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 10 | 61 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 12 | 51 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 12 | 52 | 9 | 240 | 6000000 | 1 | -H 4
+L3b | 3 | 10 | 64 | 9 | 240 | 6000000 | 1 | -H 4

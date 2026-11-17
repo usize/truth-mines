@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-BIN = os.path.join(HERE, "bin", "lift")
+BIN = os.path.join(HERE, "bin", os.environ.get("LIFT_BIN", "lift"))
 VERIFY = os.path.join(ROOT, "verify", "verify")
 LOG = os.path.join(ROOT, "logs", "sweep_lift.tsv")
 RESULTS = os.path.join(ROOT, "results")

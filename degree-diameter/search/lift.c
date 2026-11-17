@@ -30,6 +30,8 @@
  * Usage: lift -d DEG -b BASE -g CYCLE -k DIAM [-s seed] [-m moves_per_run] [-T t0] [-E t1]
  *             [-S seconds] [-o out.edges] [-q] [-R restarts] [-p prob_shift_move]
  *             [-w W]   score = W*(pairs beyond k) + (pairs at exactly k); default 0 = first count only
+ *             [-H n]   reheats per start: go back to the run's best state and cool again (default 0)
+ *             [-h t]   reheat temperature (default 1.0)      [-D p] chance a move changes two things (default 0.25)
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -41,9 +43,21 @@
 #define MAXB 256
 #define MAXD (MAXB * 16)
 
+/* One word per base vertex holds the cycle positions reached so far.
+   Normal build: 64-bit words (cycle <= 64). Build with -DWIDE for 128-bit words (cycle <= 128). */
+#ifdef WIDE
+typedef unsigned __int128 mask_t;
+#define MAXCYCLE 128
+static inline int popc(mask_t x) { return __builtin_popcountll((uint64_t)x) + __builtin_popcountll((uint64_t)(x >> 64)); }
+#else
+typedef uint64_t mask_t;
+#define MAXCYCLE 64
+static inline int popc(mask_t x) { return __builtin_popcountll(x); }
+#endif
+
 static int d, b, g, kdiam, D;
 static int mate[MAXD], volt[MAXD];
-static uint64_t GM;
+static mask_t GM;
 static int order[MAXB];          /* sources, worst first, so bad moves are rejected early */
 static long src_unreached[MAXB];
 
@@ -60,7 +74,7 @@ static void seed_rng(uint64_t s) {
 static inline int rint_(int n) { return (int)(rnd() % (uint64_t)n); }
 static inline double rdbl(void) { return ((double)(rnd() >> 11) + 0.5) * (1.0 / 9007199254740992.0); }
 
-static inline uint64_t rot(uint64_t x, int s) { return s ? (((x << s) | (x >> (g - s))) & GM) : x; }
+static inline mask_t rot(mask_t x, int s) { return s ? (((x << s) | (x >> (g - s))) & GM) : x; }
 
 /* score = W * (ordered pairs farther apart than k) + (ordered pairs at distance exactly k).
    With W = 0 the score is just the first count. The second count is a tie-breaker that
@@ -69,24 +83,24 @@ static inline uint64_t rot(uint64_t x, int s) { return s ? (((x << s) | (x >> (g
 static long W = 0, last_far = 0;
 static long eval(long limit, int record) {
     long total = 0, far = 0;
-    uint64_t R[MAXB], F[MAXB], N[MAXB];
+    mask_t R[MAXB], F[MAXB], N[MAXB];
     for (int si = 0; si < b; si++) {
         int src = order[si];
-        memset(R, 0, sizeof(uint64_t) * (size_t)b); memset(F, 0, sizeof(uint64_t) * (size_t)b);
+        memset(R, 0, sizeof(mask_t) * (size_t)b); memset(F, 0, sizeof(mask_t) * (size_t)b);
         R[src] = F[src] = 1;
         int reached = 1, reached_before = 1;
         for (int t = 0; t < kdiam; t++) {
             reached_before = reached;
-            memset(N, 0, sizeof(uint64_t) * (size_t)b);
+            memset(N, 0, sizeof(mask_t) * (size_t)b);
             for (int i = 0; i < b; i++) {
-                uint64_t f = F[i]; if (!f) continue;
+                mask_t f = F[i]; if (!f) continue;
                 const int *m = mate + i * d, *v = volt + i * d;
                 for (int q = 0; q < d; q++) N[m[q] / d] |= rot(f, v[q]);
             }
             int any = 0;
             for (int j = 0; j < b; j++) {
-                uint64_t nw = N[j] & ~R[j]; F[j] = nw;
-                if (nw) { R[j] |= nw; any = 1; reached += __builtin_popcountll(nw); }
+                mask_t nw = N[j] & ~R[j]; F[j] = nw;
+                if (nw) { R[j] |= nw; any = 1; reached += popc(nw); }
             }
             if (!any) { reached_before = reached; break; }
         }
@@ -137,19 +151,25 @@ static void print_state(FILE *f) {
     fprintf(f, "\n");
 }
 
-typedef struct { int dart[4], m[4], v[4], n; } Undo;
+typedef struct { int dart[12], m[12], v[12], n; } Undo;
 static inline void save(Undo *u, int a) { u->dart[u->n] = a; u->m[u->n] = mate[a]; u->v[u->n] = volt[a]; u->n++; }
 static inline void restore(Undo *u) { for (int i = u->n - 1; i >= 0; i--) { mate[u->dart[i]] = u->m[i]; volt[u->dart[i]] = u->v[i]; } }
 static inline void join(int a, int c, int s) { mate[a] = c; mate[c] = a; volt[a] = s; volt[c] = (g - s) % g; }
 static inline void semi(int a) { mate[a] = a; volt[a] = g / 2; }
 
 /* propose a random change; returns 0 if nothing was changed */
+static double p_double = 0.25;
 static int propose(Undo *u, double p_volt) {
     u->n = 0;
-    if (rdbl() < p_volt) {                        /* change one shift */
+    if (rdbl() < p_volt) {                        /* change one shift (sometimes two at once) */
         int a = rint_(D); if (mate[a] == a) return 0;
         int c = mate[a], s = rint_(g); if (s == volt[a]) return 0;
-        save(u, a); save(u, c); join(a, c, s); return 1;
+        save(u, a); save(u, c); join(a, c, s);
+        if (rdbl() < p_double) {
+            int a3 = rint_(D), c3 = mate[a3];
+            if (a3 != c3 && a3 != a && a3 != c) { save(u, a3); save(u, c3); join(a3, c3, rint_(g)); }
+        }
+        return 1;
     }
     int a = rint_(D), a2 = mate[a];
     if (!(g & 1) && a != a2 && rdbl() < 0.02) {   /* split a pair into two semi-edges */
@@ -160,6 +180,8 @@ static int propose(Undo *u, double p_volt) {
     if (a != a2 && c != c2) {                     /* two ordinary pairs: swap partners, keep each dart's shift */
         int va = volt[a], vc = volt[c];
         save(u, a); save(u, a2); save(u, c); save(u, c2);
+        if (rdbl() < p_double) va = rint_(g);     /* sometimes also give a new pair a fresh shift */
+        if (rdbl() < p_double) vc = rint_(g);
         join(a, c2, va); join(c, a2, vc); return 1;
     }
     if (a == a2 && c == c2) {                     /* two semi-edges become one pair */
@@ -172,7 +194,7 @@ static int propose(Undo *u, double p_volt) {
 }
 
 int main(int argc, char **argv) {
-    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, seconds = 60, p_volt = 0.5; int quiet = 0, restarts = 1000000;
+    const char *out = NULL; uint64_t seed = 1; long moves = 3000000; double T0 = 3.0, T1 = 0.25, Trh = 1.0, seconds = 60, p_volt = 0.5; int quiet = 0, restarts = 1000000, reheats = 0;
     d = 3; b = 13; g = 16; kdiam = 7;
     for (int i = 1; i < argc; i++) {
         if (!strcmp(argv[i], "-d")) d = atoi(argv[++i]); else if (!strcmp(argv[i], "-b")) b = atoi(argv[++i]);
@@ -183,32 +205,46 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "-q")) quiet = 1; else if (!strcmp(argv[i], "-R")) restarts = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-p")) p_volt = atof(argv[++i]);
         else if (!strcmp(argv[i], "-w")) W = atol(argv[++i]);
+        else if (!strcmp(argv[i], "-H")) reheats = atoi(argv[++i]);
+        else if (!strcmp(argv[i], "-h")) Trh = atof(argv[++i]);
+        else if (!strcmp(argv[i], "-D")) p_double = atof(argv[++i]);
         else { fprintf(stderr, "unknown option %s\n", argv[i]); return 2; }
     }
     D = d * b;
-    if (g < 1 || g > 64 || b > MAXB || d > 16) { fprintf(stderr, "need 1 <= g <= 64, b <= %d, d <= 16\n", MAXB); return 2; }
+    if (g < 1 || g > MAXCYCLE || b > MAXB || d > 16) { fprintf(stderr, "need 1 <= g <= %d, b <= %d, d <= 16\n", MAXCYCLE, MAXB); return 2; }
     if ((D & 1) && (g & 1)) { fprintf(stderr, "d*b is odd and g is odd: no such regular graph\n"); return 2; }
-    GM = g == 64 ? ~0ull : ((1ull << g) - 1);
+    GM = g == MAXCYCLE ? ~(mask_t)0 : ((((mask_t)1) << g) - 1);
     seed_rng(seed);
     if (!quiet) printf("config: degree %d, base %d, cycle %d, vertices %d, target diameter %d, seed %llu\n", d, b, g, b * g, kdiam, (unsigned long long)seed);
     clock_t t_begin = clock();
     long best_ever = -1, evals = 0;
+    static int best_mate[MAXD], best_volt[MAXD];
     for (int run = 0; run < restarts; run++) {
         random_state();
         long cur = eval(1L << 60, 1), far = last_far, best = far;
+        memcpy(best_mate, mate, sizeof(int) * (size_t)D); memcpy(best_volt, volt, sizeof(int) * (size_t)D);
         qsort(order, (size_t)b, sizeof(int), cmp_order);
-        double T = T0, cool = pow(T1 / T0, 1.0 / (double)moves);
-        for (long it = 0; it < moves && far > 0; it++, T *= cool) {
-            Undo u;
-            if (!propose(&u, p_volt)) continue;
-            long slack = (long)floor(-T * log(rdbl()));           /* largest rise we would accept this time */
-            long nw = eval(cur + slack, 0); evals++;
-            if (nw <= cur + slack) {
-                cur = nw; far = last_far;
-                if (far < best) best = far;
-                if ((it & 0x3ff) == 0) { eval(1L << 60, 1); qsort(order, (size_t)b, sizeof(int), cmp_order); }
-            } else restore(&u);
-            if ((it & 0xfff) == 0 && (double)(clock() - t_begin) / CLOCKS_PER_SEC > seconds) break;
+        int out_of_time = 0;
+        for (int cycle = 0; cycle <= reheats && far > 0 && !out_of_time; cycle++) {
+            double T = T0; long n_moves = moves;
+            if (cycle > 0) {                     /* reheat: back to the best state of this run, warm it up a little */
+                memcpy(mate, best_mate, sizeof(int) * (size_t)D); memcpy(volt, best_volt, sizeof(int) * (size_t)D);
+                cur = eval(1L << 60, 1); far = last_far; qsort(order, (size_t)b, sizeof(int), cmp_order);
+                T = Trh; n_moves = moves / 2;
+            }
+            double cool = pow(T1 / T, 1.0 / (double)n_moves);
+            for (long it = 0; it < n_moves && far > 0; it++, T *= cool) {
+                Undo u;
+                if (!propose(&u, p_volt)) continue;
+                long slack = (long)floor(-T * log(rdbl()));       /* largest rise we would accept this time */
+                long nw = eval(cur + slack, 0); evals++;
+                if (nw <= cur + slack) {
+                    cur = nw; far = last_far;
+                    if (far < best) { best = far; memcpy(best_mate, mate, sizeof(int) * (size_t)D); memcpy(best_volt, volt, sizeof(int) * (size_t)D); }
+                    if ((it & 0x3ff) == 0) { eval(1L << 60, 1); qsort(order, (size_t)b, sizeof(int), cmp_order); }
+                } else restore(&u);
+                if ((it & 0xfff) == 0 && (double)(clock() - t_begin) / CLOCKS_PER_SEC > seconds) { out_of_time = 1; break; }
+            }
         }
         if (best_ever < 0 || best < best_ever) { best_ever = best; if (!quiet) { printf("run %d: best score %ld  (%.1fs, %ld evals)\n", run, best, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals); fflush(stdout); } }
         if (far == 0) {
@@ -218,7 +254,7 @@ int main(int argc, char **argv) {
             if (out) { write_edges(out); printf("  edge list written to %s (unverified until verify/verify says so)\n", out); }
             return 0;
         }
-        if ((double)(clock() - t_begin) / CLOCKS_PER_SEC > seconds) break;
+        if (out_of_time || (double)(clock() - t_begin) / CLOCKS_PER_SEC > seconds) break;
     }
     printf("NOTFOUND best score %ld: degree %d base %d cycle %d vertices %d diameter<=%d seed %llu time %.1fs evals %ld\n",
         best_ever, d, b, g, b * g, kdiam, (unsigned long long)seed, (double)(clock() - t_begin) / CLOCKS_PER_SEC, evals);
