@@ -553,3 +553,52 @@ none.
 **S1 (small bases over every catalogued group, 45 s each) so far:** nearest misses (8,3) 8 short at
 255 = 3 x Z85 (table 253, an old entry), (6,3) 9 short at 128. **R2** (14:50) gives those and the
 degree-3 near misses (6 short at 216 for diameter 7, 8 short at 364 for diameter 8) longer runs.
+
+## 15:10. A sister table: bipartite graphs
+
+The second research helper came back with a table next door: the largest known **bipartite** graphs
+of given degree and diameter (Combinatorics Wiki, "The Degree Diameter Problem for Bipartite Graphs";
+table "as of January 2012", last edited 2021). Its degree-3 row: 168, 256, 506, 800 for diameters 7
+to 10, with proved upper limits 248, 504, 1016, 2040. Every entry that is not proved optimal is
+older than 2010; 256 and 800 come from an algebraic construction (Delorme, Gomez, Quisquater), 168
+and 506 are Cayley graphs.
+
+**A free check first:** is the 624-vertex graph bipartite? If it were, it would already beat 506.
+`search/is_bipartite.py` says no (all three 624-vertex graphs contain odd cycles).
+
+**The change to the search: ten lines.** `lift -A`: base vertices alternate sides (even numbers on
+one side, odd on the other), link ends are only ever paired across the two sides, no semi-edges.
+A lift of a bipartite base graph is bipartite, so every candidate is bipartite by construction.
+
+**Calibration (15:14), all from random starts, cyclic groups, each within 40 s:**
+
+| cell | known best | rebuilt as | checker |
+|---|---|---|---|
+| (3,3) | 14, optimal (Heawood graph) | 2 x Z7 | 14 vertices, diameter 3, bipartite |
+| (3,4) | 30, optimal (Tutte-Coxeter graph) | 6 x Z5 | 30, diameter 4, bipartite |
+| (3,5) | 56, optimal | 8 x Z7 | 56, diameter 5, bipartite |
+| (3,6) | 126, optimal (Tutte 12-cage) | 18 x Z7 | 126, diameter 6, bipartite |
+| (3,7) | 168, the table's record | 8 x Z21 | 168, diameter 7, bipartite |
+
+So in this family the search reaches the known optimum at every diameter where the optimum is known.
+
+**B1, 15:15: bipartite, degree 3, diameter 8, above 256.** The first job above the table value
+succeeded at once:
+
+- **258 vertices = 6 x Z43, found after 2,615 candidates (0.0 s).** Verified by all three checkers
+  (258 vertices, degree 3 everywhere, diameter 8) and by the bipartite test (129 + 129). Its base
+  graph is K(3,3) and the whole construction is nine numbers:
+  `0 3 2 / 0 1 38 / 0 5 15 / 1 2 31 / 1 4 33 / 2 3 9 / 2 5 6 / 3 4 14 / 4 5 1` (rule i j s: join
+  (i, x) to (j, x + s mod 43)).
+- 260 = 10 x Z26 and 264 = 12 x Z22: found as well.
+
+A record found in a few thousand candidates means the table value was far below what this family
+can do, so the real question is where the frontier is. **F1** (cyclic groups, one seed, 90 s) says:
+2 short at 266 (14 x Z19) and at 280 (8 x Z35), 4 short at 270 and 288, 6 short at 276, 18 or more
+from 300 up. **F3** (15:29) puts 8 seeds and non-commuting groups on 266 to 288.
+
+Diameter 7 (table 168): 10 to 12 short at 170 to 176 after 60 s; the table value may be the
+frontier there. Diameter 9 (table 506): 8 short at 510 = 10 x Z51 so far. Diameter 10: running.
+
+**Caution before calling any of this a record:** the wiki table is fourteen years old. A third
+helper is checking the literature since 2008 for larger bipartite graphs in these cells.

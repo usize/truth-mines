@@ -1,0 +1,18 @@
+commit 7db7979+dirty
+command nice -n 10 /Users/morgan/Workspace/truth-mines/degree-diameter/search/bin/liftb -d 3 -b 12 -g 22 -k 8 -S 90 -m 30000000 -s 1 -q -o /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/B13.8_d3_b12_g22_k8_s1.edges -A -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_B1.log -O states/B1_d3k8_b12_cyc22_s1.state
+FOUND score 0: degree 3 base 12 cycle 22 vertices 264 diameter<=8 seed 1 run 0 time 4.2s evals 5419672
+  pairs (base i, base j, shift): (0,7,6) (0,11,16) (0,5,8) (1,10,0) (1,2,11) (1,2,7) (2,3,3) (3,4,15) (3,4,14) (4,11,8) (5,8,3) (5,8,0) (6,7,0) (6,7,8) (6,9,3) (8,9,5) (9,10,17) (10,11,3) 
+  edge list written to /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/B13.8_d3_b12_g22_k8_s1.edges (unverified until verify/verify says so)
+
+--- independent check ---
+file:        /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/B13.8_d3_b12_g22_k8_s1.edges (format edges)
+vertices:    264
+edges:       396
+loops in file (ignored for degree, reported): 0
+listings:    396 edges given from one end only, 0 repeated within a line
+degrees:     min 3, max 3   distribution: 3:264
+connected:   yes
+diameter:    8   (eccentricities: 8:264)
+mean distance: 5.820025
+Moore bound for (degree 3, diameter 8): 766   this graph: 34.5%
+RESULT: PASS

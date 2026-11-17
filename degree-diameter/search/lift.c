@@ -42,6 +42,8 @@
  *                      exp(-rise/t); default 0 = only accept one that is at least as good
  *             [-I file] start the first run from a saved state   [-O file] save the best state seen
  *             [-L file] append one line per climb: d b g k seed run final_score cpu_seconds
+ *             [-A]     bipartite graphs only: base vertices alternate sides, pairs join opposite sides,
+ *                      no semi-edges (needs an even base). For the table of largest known bipartite graphs.
  *   Build with -DGEN and pass -G <group> for any small group (see build_group for the list).
  *   Build with -DDIH for the dihedral group of order g instead of the cyclic group
  *   (binary "liftd"); -x dih / -x cyc just asserts which build you are running.
@@ -194,8 +196,18 @@ static inline int random_involution(void) { if (!dih) return g / 2; return (!(hn
 #define HAS_INVOL (dih || !(g & 1))
 #define MANY_INVOL (dih)
 #endif
+static int bip = 0;              /* -A: bipartite. Base vertex i is on side i mod 2; pairs only join opposite sides */
+#define SIDE(dart) (((dart) / d) & 1)
 static void random_state(void) {
     int perm[MAXD];
+    if (bip) {                   /* shuffle the darts of each side and pair them off across */
+        int ev[MAXD], od[MAXD], ne = 0, no = 0;
+        for (int i = 0; i < D; i++) { if (SIDE(i)) od[no++] = i; else ev[ne++] = i; }
+        for (int i = no - 1; i > 0; i--) { int j = rint_(i + 1); int t = od[i]; od[i] = od[j]; od[j] = t; }
+        for (int i = 0; i < ne; i++) { int a = ev[i], c = od[i], s = rint_(g); mate[a] = c; mate[c] = a; volt[a] = s; volt[c] = ginv(s); }
+        for (int j = 0; j < b; j++) { order[j] = j; src_unreached[j] = 0; }
+        return;
+    }
     for (int i = 0; i < D; i++) perm[i] = i;
     for (int i = D - 1; i > 0; i--) { int j = rint_(i + 1); int t = perm[i]; perm[i] = perm[j]; perm[j] = t; }
     int i = 0;
@@ -276,11 +288,12 @@ static int propose(Undo *u, double p_volt) {
         return 1;
     }
     int a = rint_(D), a2 = mate[a];
-    if (HAS_INVOL && a != a2 && rdbl() < 0.02) {   /* split a pair into two semi-edges */
+    if (!bip && HAS_INVOL && a != a2 && rdbl() < 0.02) {   /* split a pair into two semi-edges */
         save(u, a); save(u, a2); semi(a); semi(a2); return 1;
     }
     int c = rint_(D); if (c == a || c == a2) return 0;
     int c2 = mate[c];
+    if (bip && SIDE(a) != SIDE(c)) { int t = c; c = c2; c2 = t; }   /* keep the new pairs across the two sides */
     if (a != a2 && c != c2) {                     /* two ordinary pairs: swap partners, keep each dart's shift */
         int va = volt[a], vc = volt[c];
         save(u, a); save(u, a2); save(u, c); save(u, c2);
@@ -339,6 +352,7 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "-H")) reheats = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-J")) kick_size = atoi(argv[++i]);
         else if (!strcmp(argv[i], "-B")) Tb = atof(argv[++i]);
+        else if (!strcmp(argv[i], "-A")) bip = 1;
         else if (!strcmp(argv[i], "-C")) comp_every = atol(argv[++i]);
         else if (!strcmp(argv[i], "-c")) Tc = atof(argv[++i]);
         else if (!strcmp(argv[i], "-I")) init_path = argv[++i];
@@ -360,6 +374,8 @@ int main(int argc, char **argv) {
     if (gspec) { fprintf(stderr, "-G needs the -DGEN build\n"); return 2; }
     if ((D & 1) && (g & 1)) { fprintf(stderr, "d*b is odd and g is odd: no such regular graph\n"); return 2; }
     if (dih && (g & 1)) { fprintf(stderr, "a dihedral group has even order\n"); return 2; }
+    if (bip && (b & 1)) { fprintf(stderr, "-A (bipartite) needs an even number of base vertices\n"); return 2; }
+    if (bip) comp_every = 0;
 #endif
     if (g < 1 || g > MAXCYCLE || b > MAXB || d > 16) { fprintf(stderr, "need 1 <= g <= %d, b <= %d, d <= 16\n", MAXCYCLE, MAXB); return 2; }
     GM = g == MAXCYCLE ? ~(mask_t)0 : ((((mask_t)1) << g) - 1);
