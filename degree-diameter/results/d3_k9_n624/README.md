@@ -10,7 +10,8 @@ degree 3, diameter 9 when we checked it that day at 11:46 PST (entry by G. Exoo,
 ## The graph
 
 - 624 vertices, 936 edges, every vertex has degree exactly 3, diameter 9, girth 10, mean distance 6.986.
-- It has (at least) 48 symmetries, acting with 13 classes of 48 vertices.
+- Its automorphism group has order exactly 48 (it is the group G below, moving every vertex), so there are
+  13 classes of 48 vertices. Computed with `search/find_group.py`.
 
 ## The construction (all of it)
 
