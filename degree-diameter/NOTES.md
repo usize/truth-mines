@@ -188,3 +188,34 @@ to near zero: best runs were 6 pairs short at 616 vertices after 150 s. (Score 6
 of vertices, up to the rotation symmetry, are one step too far apart.)
 
 **L3c, 09:05.** Eight shapes from 602 to 616 vertices, steady temperature 1.5, ten CPU-minutes each.
+Result: nothing, and no better than the 150 s runs. Two extra runs with a heartbeat showed why.
+
+**The freeze, 09:07 to 09:16.** I logged the score every 20 s in two long runs at steady temperature.
+One read `10, 10, 10, ...` for eight minutes straight. The climber was not wandering near the top;
+it had fallen into one deep local optimum in the first 20 seconds and every single move out of it
+cost far more than the temperature would ever pay. So a long run is one descent plus a long wait.
+This is the most useful picture for the video: *the score over time is a cliff and then a flat line*.
+
+**Kicks, 09:16.** New loop: descend, then go back to the best state, make one or two random changes
+whatever they cost, and descend again. Keep the result if it is no worse. With kicks, three
+different seeds on 11 x 56 all reached 6 pairs short in 200 s, and at 240 s three of eight seeds
+reached 4. Scores are almost always even: each far pair is counted from both ends.
+
+**What a near miss looks like** (`search/inspect_state.py`, seed 53): 616 vertices, every vertex of
+degree 3, 189,420 pairs of vertices, and all but 112 of them (two orbits of 56 under the rotation)
+are within 9 steps. Those 112 are at distance exactly 10. From any vertex the counts at distance
+0..9 are 1, 3, 6, 12, 24, 48, 91, 159, 199, 73, so the graph is a perfect tree out to distance 5.
+
+**Loosening the symmetry, 09:25 (a good idea that did not work).** A graph with rotation symmetry 56
+also has rotation symmetry 28, so the same graph can be rewritten with twice as many base vertices
+and half the cycle (`search/unfold.py`), which gives the climber twice as many knobs, each half as
+blunt. Sanity check passed (the 208 graph unfolds to a state with score 0 that verifies). But five
+stuck states, unfolded and climbed for 300 s each, did not improve at all. The local optima are
+deep in the looser space too.
+
+**Basin hopping, 09:32.** Kicks only ever accepted an equal or better optimum, so the climb could
+not walk between neighbouring optima. Now a slightly worse optimum is accepted with probability
+exp(-rise/Tb). Check: finds and verifies the 208 graph in a single run (53 s, seed 3).
+
+**L3d, 09:33.** Eight runs of 15 CPU-minutes with basin hopping: six on 11 x 56 (616 vertices), one
+on 14 x 43 (602), one on 10 x 61 (610).
