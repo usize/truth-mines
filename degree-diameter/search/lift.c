@@ -183,8 +183,11 @@ static int cmp_order(const void *x, const void *y) {
 }
 
 #ifdef GEN
-static inline int random_involution(void) { return INVOL[rint_(n_invol)]; }
-#define HAS_INVOL (n_invol > 0)
+/* A half-edge joined to itself needs a label of order 2. If the group has none, the label is the
+   identity, which makes it an unused half-edge: that vertex simply has one neighbour fewer. The
+   problem allows this (the degree only has to be AT MOST d), and it lets odd shapes exist. */
+static inline int random_involution(void) { return n_invol ? INVOL[rint_(n_invol)] : 0; }
+#define HAS_INVOL 1
 #define MANY_INVOL (n_invol > 1)
 #else
 static inline int random_involution(void) { if (!dih) return g / 2; return (!(hn & 1) && rint_(hn + 1) == 0) ? hn / 2 : hn + rint_(hn); }
@@ -433,7 +436,7 @@ int main(int argc, char **argv) {
 #ifdef GEN
     if (!gspec) { fprintf(stderr, "this build needs -G <group>\n"); return 2; }
     seed_rng(seed); build_group(gspec);
-    if ((D & 1) && n_invol == 0) { fprintf(stderr, "d*b is odd and the group has no element of order 2\n"); return 2; }
+    if ((D & 1) && n_invol == 0 && !quiet) printf("note: odd number of half-edges and no element of order 2: one half-edge per start stays unused\n");
 #else
     if (gspec) { fprintf(stderr, "-G needs the -DGEN build\n"); return 2; }
     if ((D & 1) && (g & 1)) { fprintf(stderr, "d*b is odd and g is odd: no such regular graph\n"); return 2; }

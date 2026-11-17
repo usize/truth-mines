@@ -46,6 +46,9 @@ The outer loop so far, one row per step (details and exact commands are in the l
 | 8 | look at the near misses themselves | all eleven use one of two wirings | the question is now small: solve it exactly |
 | 9 | exhaustive search over all 4.4 billion labelings of the best wiring | proved: best possible is 2 short | this hill's summit is below the line: change the family |
 | 10 | same construction over groups that do not commute | 4 short at 624 vertices with a third of the effort | sweep all such groups with small bases |
+| 11 | sweep 55 group families, longer runs on the best | 4 to 14 short, and the 4 is proved optimal for its wiring | stop guessing families |
+| 12 | measure the symmetry of the 2008 record graph itself | 10 classes of 60: a 10-vertex base over a specific group of order 60 | try my climber in that family |
+| 13 | calibration in the record's family | 3 of 8 seeds rebuild a 600-vertex record-size graph from scratch (14 s) | relatives of that group, above 600 |
 
 Dead ends worth showing, because the score killed them quickly: a tie-breaker term in the score
 (worse), loosening the symmetry of a stuck state (no change), a "rewire then re-tune two labels"
@@ -295,3 +298,47 @@ much worse than cyclic (31 pairs short after 240 s), so it is parked.
 **L5, 10:14. Broad sweep.** Instead of pushing one cell, run the improved climber on every small
 cell of the table: 37 cells, up to 4 shapes each just above the current record (6 to 16 base
 vertices), 150 s per shape, 147 jobs. Anything it finds is checked by the verifier on the spot.
+
+## Afternoon of the same morning: learn from the incumbent
+
+**L5, 10:14 to 10:37 (stopped two thirds through).** Cyclic lifts on every small cell: nothing past a
+record. Closest: one pair short on 42 vertices for degree 4, diameter 3 (record 41, from 1992).
+Cubic diameter 10 and the degree 4 to 6 cells were far off (dozens to hundreds short).
+
+**Theory break.** Why would cyclic lifts stall? On a cycle, shifts commute. Two walks that use the
+same edges in a different order must end at the same vertex, so many of the 1,534 possible walks of
+length 9 from a vertex are wasted on places already reached. Groups whose elements do not commute
+do not force that waste.
+
+**General groups, 10:15 to 10:40.** New build (`-DGEN`): the positions inside a base vertex are the
+elements of any small group, and following an edge is a table lookup per byte instead of one
+rotation (about 3 times slower, still a few hundred thousand evaluations a second). Checked against
+the verifier on a Frobenius group of order 21, a dicyclic group times Z2, a dihedral group, and
+later an odd shape with unused half-edges. `exhaust.c` was rewritten to handle any group too.
+
+**G1 and G2, 10:38 to 11:15.** 55 (base size, group) pairs at 602 to 640 vertices, then longer
+runs on the best five. Best: 4 short at 624 vertices (8 base vertices, the Frobenius group of
+order 78), most others 7 to 14 short. Longer runs did not go lower, and the exact search on the
+4-short wiring proved it cannot do better than 4. Allowing unused half-edges to reach 605 vertices
+with an order-55 group: 114 short, dead.
+
+**Asking the record holder, 11:11.** Instead of guessing more families I downloaded the 2008 record
+graph and measured its symmetry with two small scripts (`symmetry_probe.py`, `find_group.py`):
+
+- It verifies: 600 vertices, degree 3, diameter 9.
+- It has exactly 10 classes of 60 vertices, and 60 symmetries that move every vertex.
+- Their orders (1, 2, 3, 4, 5, 6, 10, 12, 15, 30 occurring 1, 1, 2, 10, 4, 2, 4, 20, 8, 8 times)
+  identify the group: a cyclic group of order 3 times the dicyclic group of order 20.
+
+So the record is a lift with **10 base vertices over that group of order 60**: exactly my
+construction, with a group I had not tried.
+
+**Calibration in the record's own family, 11:13.** Eight seeds, 300 s each: three found a
+600-vertex graph of diameter 9 from scratch (14 s, 86 s, 252 s; all pass the verifier), the other
+five ended 1 or 2 short. Twenty minutes earlier my best families were 4 to 14 short at similar
+sizes. Lesson for the video: **when the climb stalls, look at what the current champion is made
+of.** One measurement of the incumbent was worth more than the previous hour of sweeps.
+
+**G3, 11:19.** 26 relatives of that group (dicyclic and near-dicyclic groups of order 44 to 68 with
+9 to 14 base vertices, 612 to 640 vertices), plus other groups of order 60 at exactly 600 to learn
+whether it is the group or the size that makes 600 easy.

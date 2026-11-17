@@ -1,0 +1,16 @@
+15 jobs, 8 at a time, code at commit b8aa904
+[G2] deg 3 diam 9: base 8 x group meta:13,6,3 = 624 vertices, seed 22: notfound best=   8
+[G2] deg 3 diam 9: base 8 x group meta:13,6,3 = 624 vertices, seed 21: notfound best=   7
+[G2] deg 3 diam 9: base 6 x group meta:13,8,5 = 624 vertices, seed 21: notfound best=   8
+[G2] deg 3 diam 9: base 8 x group meta:13,6,4 = 624 vertices, seed 21: notfound best=  18
+[G2] deg 3 diam 9: base 10 x group meta:7,9,2 = 630 vertices, seed 21: notfound best=  14
+[G2] deg 3 diam 9: base 8 x group meta:13,6,4 = 624 vertices, seed 22: notfound best=   9
+[G2] deg 3 diam 9: base 6 x group meta:13,8,5 = 624 vertices, seed 22: notfound best=   8
+[G2] deg 3 diam 9: base 6 x group meta:7,3,2*cyc:5 = 630 vertices, seed 21: notfound best=  10
+[G2] deg 3 diam 9: base 6 x group meta:7,3,2*cyc:5 = 630 vertices, seed 22: notfound best=  10
+[G2] deg 3 diam 9: base 10 x group meta:7,9,2 = 630 vertices, seed 22: notfound best=  14
+[G2] deg 3 diam 9: base 6 x group meta:7,3,2*cyc:5 = 630 vertices, seed 23: notfound best=  10
+[G2] deg 3 diam 9: base 8 x group meta:13,6,3 = 624 vertices, seed 23: notfound best=   7
+[G2] deg 3 diam 9: base 6 x group meta:13,8,5 = 624 vertices, seed 23: notfound best=   8
+[G2] deg 3 diam 9: base 10 x group meta:7,9,2 = 630 vertices, seed 23: notfound best=   8
+[G2] deg 3 diam 9: base 8 x group meta:13,6,4 = 624 vertices, seed 23: notfound best=   6

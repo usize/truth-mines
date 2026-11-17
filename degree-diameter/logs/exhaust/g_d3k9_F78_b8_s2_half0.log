@@ -1,0 +1,2 @@
+loaded states/g_d3k9_F78_b8_s2.state: degree 3 base 8 group order 78, score 4; 7 free labels after fixing a spanning tree (1.36e+10 assignments before symmetry)
+NOTFOUND full search part 0/2: best score 4 after 695060496 candidates (1700.6s)
