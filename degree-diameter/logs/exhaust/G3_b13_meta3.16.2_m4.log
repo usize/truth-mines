@@ -1,0 +1,2 @@
+loaded states/G3_b13_meta3.16.2.state: degree 3 base 13 group order 48, score 2; 7 free labels after fixing a spanning tree (5.87e+11 assignments before symmetry)
+NOTFOUND 4-subset search: best score 2 after 185794560 candidates (149.5s)
