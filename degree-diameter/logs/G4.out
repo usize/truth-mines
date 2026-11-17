@@ -1,3 +1,9 @@
 8 jobs, 8 at a time, code at commit edebf78
 [G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 42: FOUND  verify=PASS
 [G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 48: FOUND  verify=PASS
+[G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 43: FOUND  verify=PASS
+[G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 46: notfound best=   2
+[G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 47: notfound best=   2
+[G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 44: notfound best=   2
+[G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 41: notfound best=   2
+[G4] deg 3 diam 9: base 13 x group meta:3,16,2 = 624 vertices, seed 45: notfound best=   2

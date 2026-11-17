@@ -1,0 +1,18 @@
+commit edebf78
+command nice -n 10 /Users/morgan/Workspace/truth-mines/degree-diameter/search/bin/liftg -G meta:3,16,2 -d 3 -b 13 -k 9 -S 540 -m 30000000 -s 43 -q -o /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/G4_d3_b13_meta3.16.2_k9_s43.edges -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_d3k9_groups.log -O states/G4_b13_meta3.16.2_s43.state
+FOUND score 0: degree 3 base 13 cycle 48 vertices 624 diameter<=9 seed 43 run 0 time 515.5s evals 156430000
+  pairs (base i, base j, shift): (0,11,41) (0,1,40) (0,5,17) (1,10,39) (1,5,29) (2,9,17) (2,7,5) (2,4,16) (3,6,5) (3,6,30) (3,9,36) (4,8,22) (4,10,14) (5,11,37) (6,12,15) (7,12,0) (7,11,42) (8,9,20) (8,8,24 semi) (10,12,34) 
+  edge list written to /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/G4_d3_b13_meta3.16.2_k9_s43.edges (unverified until verify/verify says so)
+
+--- independent check ---
+file:        /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/G4_d3_b13_meta3.16.2_k9_s43.edges (format edges)
+vertices:    624
+edges:       936
+loops in file (ignored for degree, reported): 0
+listings:    936 edges given from one end only, 0 repeated within a line
+degrees:     min 3, max 3   distribution: 3:624
+connected:   yes
+diameter:    9   (eccentricities: 9:624)
+mean distance: 6.985924
+Moore bound for (degree 3, diameter 9): 1534   this graph: 40.7%
+RESULT: PASS
