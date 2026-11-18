@@ -67,3 +67,29 @@ say there.
 **15:10. First real scans** (in the background, low priority): GF(7) with k = 7 and 8 (n up to 100),
 GF(8) with k = 7 (n up to 130). The region with the widest gaps, by the helper's count, is GF(7)
 k = 8 to 12, and GF(8), GF(9) k = 7 to 12.
+
+## Outcome of the first afternoon (2026-11-17, 15:10 to 16:00): ties, no record
+
+| scan | block lengths with a good block code | ties with the table | below the table | records |
+|---|---|---|---|---|
+| GF(7), k = 6, n up to 100 | 39 blocks | 54 | 162 | 0 |
+| GF(7), k = 7 | 22 | 26 | 76 | 0 |
+| GF(7), k = 8 | 20 | 27 | 65 | 0 |
+| GF(8), k = 7, n up to 130 | 16 | 23 | 91 | 0 |
+
+Most of the "below" cells are one below the table. An experiment on one block length (GF(7), k = 8,
+blocks of 14) with fifteen times more climbing turned one "one below" into a tie and nothing into a
+record, so the search is not the limit: in these regions the table already sits at this family's
+ceiling. That is what one would expect if the table's entries there came from the same kind of
+search, which the literature says they did.
+
+Where there might still be room, untested: dimensions 9 to 12, where older searches could not afford
+exact scoring (this program's tables need q^k bytes: fine up to about k = 10 over GF(7) on this
+laptop, more on a bigger machine); several good block codes per length instead of the best two; and
+constructions on top of these codes (Construction X, which is how the September 2026 entries were
+made).
+
+**Stopped at 16:00** on Morgan's call: breadth was not producing a second record, so the effort went
+back to making sure of the first (`../degree-diameter/NOTES.md`, "Doubling down"). `search/qt.c` at
+this commit also scores proposals only on the rows near the target (about the same results, not
+faster on this size; kept because it is what larger dimensions would need).
