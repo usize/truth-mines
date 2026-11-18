@@ -628,7 +628,7 @@ both were true and still not enough.
 
 Where the ladders stopped (`search/ladder.py`, a mechanical version of the outer loop: try every shape
 in the next window of sizes, move up on success, stop when a whole window fails): (4,5) at 162
-(6 short at 164, 4 short at 168); (5,5) at 352 (2 short at 348... the ladder passed it; nothing in
+(6 short at 164, 4 short at 168); (5,5) at 352 (nothing in
 353 to 361); (3,10) at 810 (2 short at 816, 4 short at 812 and 820). Calibration in the family the
 tracker describes for its 288 (4 classes over Z3^2 x| Z8, bipartite base): 27 short on three seeds,
 so its graph is not in the family `-A` searches (its two sides probably come from the group, not
@@ -640,9 +640,11 @@ from the base graph). Not pursued.
   reaches and never beats it for GF(7) k = 6, 7, 8 and GF(8) k = 7 (about 100 ties, about 390
   one-to-three below, no record). The table already sits at this family's ceiling there.
 - *Vertex-symmetric digraphs* (`search/cayley_dig.c`): every 2-generator Cayley digraph on every
-  split metacyclic group of order 172 to 1100 (exhaustive). Best orders: 410 at diameter 10 (table
-  504), 737 at diameter 11 (ties the table's entry, the same group Z67 x| Z11); nothing above the
-  table at diameters 8 to 10. On small orders it reproduces the table's 6, 10, 20, 27 and 171.
+  split metacyclic group of order 172 to 1100, exhaustively: 15,463 groups, 3.04 billion pairs of
+  generators. Best orders: none at diameter 8 (table 171), 253 at diameter 9 (table 336), 410 at
+  diameter 10 (table 504), 737 at diameter 11 (ties the table's entry, in the same group
+  Z67 x| Z11). On small orders it reproduces the table's 6, 10, 20, 27 and 171. So this family
+  explains several table entries and cannot beat any of them in that range.
 - *Near misses in the main table* (R2): (8,3) at 255: 6 to 12 short on four seeds; (3,7) at 216:
   6 short; nothing converted.
 

@@ -4,14 +4,18 @@ Found 2026-11-17 (11:46 PST) in this repository. The table of largest known grap
 degree 3, diameter 9 when we checked it that day at 11:46 PST (entry by G. Exoo, communicated 28 January
 2008). The Moore bound for this cell is 1534.
 
-**Status: verified here three ways, not yet submitted to the record keeper.** Until Francesc Comellas
-(who maintains the table) has checked it, treat it as a claim.
+**Status: verified here five ways (three checkers of our own, and two outside libraries), not yet
+submitted to the record keeper.** Until Francesc Comellas (who maintains the table) has checked it,
+treat it as a claim.
 
 ## The graph
 
 - 624 vertices, 936 edges, every vertex has degree exactly 3, diameter 9, girth 10, mean distance 6.986.
 - Its automorphism group has order exactly 48 (it is the group G below, moving every vertex), so there are
-  13 classes of 48 vertices. Computed with `search/find_group.py`.
+  13 classes of 48 vertices. Computed with `search/find_group.py`, and confirmed by igraph (BLISS).
+- It is not bipartite and not vertex-transitive.
+- Three search runs from different random seeds (42, 43, 48) each produced a 624-vertex graph. They are
+  isomorphic: one graph, found three times.
 
 ## The construction (all of it)
 
@@ -47,7 +51,8 @@ base graph (19 links and one semi-edge) with voltages in G.
 | `construct.py` | standalone construction script (no dependencies) |
 | `as_found_by_search.edges`, `.how` | the file the search wrote, with the exact command, seed and code commit |
 | `search_state.txt` | the search's internal description of the same graph |
-| `second_solution_seed43.edges`, `third_solution_seed48.edges` | two more 624-vertex graphs from the same family, different seeds, same checks passed |
+| `second_solution_seed43.edges`, `third_solution_seed48.edges` | the outputs of the two other successful seeds: the same graph with different vertex names (isomorphic, checked with igraph) |
+| `outside_check.txt` | the output of `verify/outside_check.py` (NetworkX and igraph) on this graph and on the published 600-vertex record |
 
 ## How to check it yourself
 
@@ -65,12 +70,21 @@ the first two reproduce nine other published records (`verify/check_baselines.sh
 
 The file written by the search and the file written by `construct.py` contain the same 936 edges.
 
+A check with libraries this project did not write (NetworkX and igraph):
+
+    python3 -m venv ../.venv && ../.venv/bin/pip install networkx igraph      # once
+    ../.venv/bin/python verify/outside_check.py
+
+Both libraries report 624 vertices, 936 edges, every degree 3, connected, diameter 9; igraph adds girth
+10, mean distance 6.985924 and exactly 48 automorphisms. The same script measures the published
+600-vertex record as a control (600 vertices, degree 3, diameter 9, girth 11, 60 automorphisms).
+
 ## How it was found
 
 `search/lift.c` (build with `-DGEN`), group `meta:3,16,2`, 13 base vertices, seed 42, 324 CPU-seconds
 on a laptop, code at commit `edebf78`. The story of how we got to that family is in `../../NOTES.md`.
-Eight seeds were run for 9 CPU-minutes each: three found a 624-vertex graph, the other five ended one
-orbit of pairs short.
+Eight seeds (41 to 48) were run for 9 CPU-minutes each: three (42, 43, 48) reached a 624-vertex graph,
+and all three reached the same graph up to renaming; the other five ended one orbit of pairs short.
 
 ## Draft note to the record keeper (for Morgan to edit and send; nothing has been sent)
 

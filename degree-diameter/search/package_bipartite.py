@@ -19,12 +19,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 RES = os.path.join(ROOT, "results")
 OUT = os.path.join(RES, "bipartite")
-# the Combinatorics Wiki table as read on 2026-11-17: (degree, diameter) -> (largest known, proved upper limit)
-TABLE = {(3, 7): (168, 248), (3, 8): (256, 504), (3, 9): (506, 1016), (3, 10): (800, 2040),
-         (4, 5): (160, 236), (4, 7): (840, 2180), (4, 8): (2184, 6554),
-         (5, 5): (336, 676), (5, 7): (3110, 10916), (6, 5): (684, 1556),
-         (7, 4): (346, 518), (7, 5): (1134, 3106), (8, 5): (1710, 5596)}
-
+# (degree, diameter) -> (wiki table value, proved upper limit, best public value found by the literature
+# check of 2026-11-17: the Ozden project's tracker and ledger, October to November 2026; None = not looked up)
+TABLE = {(3, 7): (168, 248, 168), (3, 8): (256, 504, 288), (3, 9): (506, 1016, 506), (3, 10): (800, 2040, 810),
+         (4, 5): (160, 236, 162), (4, 7): (840, 2180, 864), (4, 8): (2184, 6554, 2184),
+         (5, 5): (336, 676, 384), (5, 7): (3110, 10916, 3120), (6, 5): (684, 1556, None),
+         (7, 4): (346, 518, None), (7, 5): (1134, 3106, None), (8, 5): (1710, 5596, None)}
 
 def run(*cmd):
     return subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT).stdout
@@ -82,19 +82,22 @@ def main():
                 open(tmp, "w").write(run("python3", "results/construct_cyclic.py", rules))
                 rebuilt = "yes" if edge_set(tmp) == edge_set(dst) else "NO"
                 os.remove(tmp)
-        tab, ub = TABLE.get((d, k), (None, None))
+        tab, ub, pub = TABLE.get((d, k), (None, None, None))
+        verdict = "not looked up" if pub is None else "ties it" if n == pub else "short of it" if n < pub else "ABOVE it"
         secs = re.search(r"time ([0-9.]+)s evals (\d+)", how)
-        rows.append((d, k, tab, ub, n, desc, "PASS" if ok else "CHECK", "yes" if regular else "no", rebuilt or "n/a",
+        rows.append((d, k, tab, pub, n, verdict, desc, "PASS" if ok else "CHECK", rebuilt or "n/a",
                      f"{secs.group(1)} s, {int(secs.group(2)):,} candidates" if secs else ""))
-        print(f"({d},{k}): {n} (table {tab}) {desc}: checks {'PASS' if ok else 'CHECK'}, rebuilt from rules: {rebuilt or 'n/a'}")
+        print(f"({d},{k}): {n} (wiki {tab}, best public {pub}: {verdict}) {desc}: checks {'PASS' if ok else 'CHECK'}, rebuilt from rules: {rebuilt or 'n/a'}")
     with open(os.path.join(OUT, "README.md"), "w") as f:
-        f.write("# Bipartite graphs above the table of largest known bipartite graphs\n\n"
-                "Table values and upper limits are those of the Combinatorics Wiki page \"The Degree Diameter Problem for\n"
-                "Bipartite Graphs\" as read on 2026-11-17 (its table is dated January 2012). Every graph here was found by\n"
-                "`search/lift.c -A` and re-checked by `search/package_bipartite.py`: two independent breadth-first\n"
-                "checkers and a bipartite test, from the edge file alone. **Status: verified here; whether each is new\n"
-                "depends on the literature since 2012, which is being checked. Nothing has been submitted.**\n\n"
-                "| degree | diameter | table | upper limit | here | shape | checks | regular | rebuilt from its rules | found after |\n"
+        f.write("# Bipartite graphs: above the old wiki table, not above the world\n\n"
+                "**None of these is a record.** They beat the Combinatorics Wiki table \"The Degree Diameter Problem for\n"
+                "Bipartite Graphs\" (dated January 2012), but a literature check on 2026-11-17 found that a public project\n"
+                "(Doga Ozden with Claude Code, github.com/dogaozden/degree-diameter, October to November 2026) already holds\n"
+                "values at least as large in every cell below. They are kept as calibration: the bipartite mode of the search\n"
+                "(`search/lift.c -A`) reaches the known optimum for diameters 3 to 6 and rediscovered two of that project's\n"
+                "graphs from scratch. Each graph here was re-checked from its file by two breadth-first checkers and a\n"
+                "bipartite test (`search/package_bipartite.py`).\n\n"
+                "| degree | diameter | wiki table (2012) | best public (2026) | here | against the best public | shape | checks | rebuilt from its rules | found after |\n"
                 "|---|---|---|---|---|---|---|---|---|---|\n")
         for r in rows:
             f.write("| " + " | ".join(str(x) for x in r) + " |\n")
