@@ -48,11 +48,17 @@ base graph (19 links and one semi-edge) with voltages in G.
 | file | what |
 |---|---|
 | `graph_d3_k9_n624.edges` | the graph, one edge per line, vertices numbered 48*i + 3*u + v |
+| `graph_d3_k9_n624.adjacency.txt` | the same graph as 624 lines, line i listing the three neighbours of vertex i (numbered from 0): the layout of the 600-vertex file on the table's own pages |
 | `construct.py` | standalone construction script (no dependencies) |
 | `as_found_by_search.edges`, `.how` | the file the search wrote, with the exact command, seed and code commit |
 | `search_state.txt` | the search's internal description of the same graph |
 | `second_solution_seed43.edges`, `third_solution_seed48.edges` | the outputs of the two other successful seeds: the same graph with different vertex names (isomorphic, checked with igraph) |
 | `outside_check.txt` | the output of `verify/outside_check.py` (NetworkX and igraph) on this graph and on the published 600-vertex record |
+
+SHA-256 of the two graph files, so that a copy can be identified:
+
+    c5ffad7a8b26fb57c0cf68230242976dea58df95b6165c24c2d357a6b1ecf4d2  graph_d3_k9_n624.edges
+    a30b656f1d66f9d0f83021be125bb43ea1d0087b0031ba44c3b771ca0693f88e  graph_d3_k9_n624.adjacency.txt
 
 ## How to check it yourself
 
@@ -97,12 +103,23 @@ and all three reached the same graph up to renaming; the other five ended one or
 >
 > It is a lift of a 13-vertex cubic base graph (19 links and one semi-edge) over the group
 > Z_3 x| Z_16 of order 48, with Z_16 acting on Z_3 by inversion. The graph is cubic, has 936 edges and
-> girth 10, and 13 vertex classes of size 48 under its symmetries. The full construction, the edge
-> list, a standalone script that rebuilds it, and the checkers we used are attached [or: at LINK].
+> girth 10, and its automorphism group is exactly that group of order 48, with 13 vertex classes of
+> size 48.
 >
-> It was found by a computer search I ran with the assistance of Claude (Anthropic). [Credit line as
-> you prefer it to appear.]
+> Attached: the graph as a neighbour list in the layout of the 600-vertex file on your pages (624
+> lines, line i lists the neighbours of vertex i, numbered from 0), the same graph as an edge list,
+> and a short script that rebuilds it from the 20 voltage assignments. [or: all at LINK]
+>
+> I have checked it with five independent programs: three breadth-first-search checkers written for
+> this project, and the NetworkX and igraph libraries. All give 624 vertices, degree 3 at every
+> vertex, diameter 9.
+>
+> It was found on 17 November 2026 by a computer search I ran with the assistance of Claude
+> (Anthropic). [Credit line as you prefer it to appear.]
 >
 > Thank you for maintaining the table.
 >
 > Morgan Foster
+
+Attachments for that note, all in this folder: `graph_d3_k9_n624.adjacency.txt`,
+`graph_d3_k9_n624.edges`, `construct.py`.
