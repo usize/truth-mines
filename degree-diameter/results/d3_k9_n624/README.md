@@ -122,35 +122,3 @@ open. This year's entries in the same table came from several people within week
 
 The best proved upper limit is reported as 1,528 (the Moore bound 1,534 less 6, from two theorems that
 exclude small defects); taken from two trackers and not checked at the source. 624 is far below it.
-
-## Draft note to the record keeper (for Morgan to edit and send; nothing has been sent)
-
-> Subject: New (3,9) graph with 624 vertices
->
-> Dear Professor Comellas,
->
-> I would like to submit a graph for your table of largest known (degree, diameter) graphs:
-> maximum degree 3, diameter 9, 624 vertices (the table currently lists 600).
->
-> It is a lift of a 13-vertex cubic base graph (19 links and one semi-edge) over the group
-> Z_3 x| Z_16 of order 48, with Z_16 acting on Z_3 by inversion. The graph is cubic, has 936 edges and
-> girth 10, and its automorphism group is exactly that group of order 48, with 13 vertex classes of
-> size 48.
->
-> Attached: the graph as a neighbour list in the layout of the 600-vertex file on your pages (624
-> lines, line i lists the neighbours of vertex i, numbered from 0), the same graph as an edge list,
-> and a short script that rebuilds it from the 20 voltage assignments. [or: all at LINK]
->
-> I have checked it with five independent programs: three breadth-first-search checkers written for
-> this project, and the NetworkX and igraph libraries. All give 624 vertices, degree 3 at every
-> vertex, diameter 9.
->
-> It was found on 17 November 2026 by a computer search I ran with the assistance of Claude
-> (Anthropic). [Credit line as you prefer it to appear.]
->
-> Thank you for maintaining the table.
->
-> Morgan Foster
-
-Attachments for that note, all in this folder: `graph_d3_k9_n624.adjacency.txt`,
-`graph_d3_k9_n624.edges`, `construct.py`.
