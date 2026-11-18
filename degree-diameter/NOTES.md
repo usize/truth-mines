@@ -681,3 +681,16 @@ and the write-up should say "found three times", not "three graphs".
 known: the keeper's table and contributor list again, Wikipedia's current revision, every public
 output of this year's contributors, Exoo's and Conder's own pages, arXiv, Zenodo, GitHub, the
 censuses of symmetric cubic graphs, and the proved upper bounds. Result to be recorded below.
+
+**16:30. The full bipartite picture, for whoever comes back to it.** The helper compiled every cell
+(degrees 3 to 16, diameters 3 to 10) into `data/bipartite_best_known_2026-11-17.tsv`: the wiki value,
+the best value public anywhere, its source and date, and the construction where given. Of the 83
+open cells, the ones where nothing public beats the old wiki value are (3,7) 168, (3,9) 506,
+(4,8) 2,184 and (4,9) 4,970 (plus four degree-10-to-16 cells at diameter 8 whose wiki values are
+disputed). Those four are the bipartite cells that resisted this year's searches, the same kind of
+cell as (3,9) in the main table was, and so the right targets if this is picked up again.
+
+The helper also reports, as a by-product and not re-verified here: taking the bipartite double cover
+of five graphs published in the *general* table gives bipartite graphs larger than anything listed
+for (16,3), (12,5), (13,5), (14,5) and (15,5). If that holds it is an observation about other
+people's graphs, not a search result of ours.
