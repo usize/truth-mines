@@ -92,6 +92,37 @@ on a laptop, code at commit `edebf78`. The story of how we got to that family is
 Eight seeds (41 to 48) were run for 9 CPU-minutes each: three (42, 43, 48) reached a 624-vertex graph,
 and all three reached the same graph up to renaming; the other five ended one orbit of pairs short.
 
+## Is it new? (checked 2026-11-17, 16:03 to 16:45 PST)
+
+A separate search was asked to do one thing: refute the claim that 600 is the largest known graph of
+maximum degree 3 and diameter 9. Verdict: **not refuted.**
+
+| source | what it shows for degree 3, diameter 9 |
+|---|---|
+| Comellas's table (the record keeper), read at 11:46 and at 16:40 PST | 600, "Geoffrey Exoo ... January 28, 2008"; the two reads are byte-identical; the page did change that day, in another cell ((9,4): 1773 to 1775) |
+| its description page for diameter 9 | "Exoo_600 ... Voltage graph"; no new degree 3 file in its directory |
+| Wikipedia's table, revision of 13 November 2026 | 600 (it gives the year as 2010); the degree 3 row changed only at diameter 7 since 14 October |
+| Combinatorics Wiki | 600 (general), 506 (bipartite), 506 (Cayley) |
+| three public lists that track this cell as an open target (Quantavane, Leaps in Bounds, and one more) | 600; one records a proved upper limit of 1,528 |
+| repositories and Zenodo deposits of the 2026 contributors (Bhakar, Mizuno, Yugeswardeenoo, Rajiv, Ozden) | no degree 3, diameter 9 graph; their cubic work stops at diameters 7 and 8; the bipartite project reports 506 "not broken yet" |
+| Exoo's own page and his 600-vertex file | 600 vertices, cubic, diameter 9 |
+| complete lists of symmetric cubic graphs | largest of diameter at most 9: vertex-transitive 546, Cayley 506, arc-transitive 364 |
+| cubic record graphs from the cage tables | 620 and 702 vertices have diameter 10; none of diameter 9 or less above 272 |
+| arXiv, Zenodo, GitHub and web searches, including the numbers 602 to 700 | nothing |
+
+Consistent with the graph itself: it is not vertex-transitive (13 classes) and not bipartite, so it
+could not have been in any of those complete lists.
+
+Not checkable from outside: the keeper's inbox (his page says entries may take a few days),
+unpublished work, the text inside some PDF deposits, anything behind a login.
+
+**This is time-sensitive.** The cell is a named target elsewhere: one public repository (August 2026)
+sets AI agents the task "(3,9): construct at least 601 vertices", and several benchmarks list it as
+open. This year's entries in the same table came from several people within weeks of each other.
+
+The best proved upper limit is reported as 1,528 (the Moore bound 1,534 less 6, from two theorems that
+exclude small defects); taken from two trackers and not checked at the source. 624 is far below it.
+
 ## Draft note to the record keeper (for Morgan to edit and send; nothing has been sent)
 
 > Subject: New (3,9) graph with 624 vertices

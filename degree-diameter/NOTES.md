@@ -694,3 +694,34 @@ The helper also reports, as a by-product and not re-verified here: taking the bi
 of five graphs published in the *general* table gives bipartite graphs larger than anything listed
 for (16,3), (12,5), (13,5), (14,5) and (15,5). If that holds it is an observation about other
 people's graphs, not a search result of ours.
+
+**16:45. Novelty: not refuted.** The helper read the keeper's table at 16:40 (byte-identical to the
+11:46 copy; that day's only change was (9,4): 1773 to 1775), its diameter-9 description page
+("Exoo_600 ... Voltage graph"), Wikipedia's 13 November revision (600), three public lists of open
+targets (600; one gives a proved upper limit of 1,528), the repositories and deposits of this year's
+contributors (no degree 3, diameter 9 graph; cubic work stops at diameters 7 and 8), Exoo's own page
+and file, the complete lists of symmetric cubic graphs (largest of diameter at most 9: 546), the cubic
+cage records (620 and 702 vertices have diameter 10), and arXiv, Zenodo, GitHub and the web for
+anything from 601 up. Nothing. The full table of sources is in `results/d3_k9_n624/README.md`.
+
+Two things from that search to act on:
+
+- **It is a race.** The cell is a named target: one public repository sets agents the task
+  "(3,9): construct at least 601 vertices", and several benchmarks list it as open. Submitting is
+  Morgan's step, and sooner is safer.
+- The best proved upper limit is reported as 1,528, not the Moore bound 1,534 (two theorems exclude
+  small defects). Corrected in the teaching guide; not checked at the source.
+
+## Where things stand at 17:00
+
+- **One result, now checked as far as it can be from here:** 624 vertices, degree 3, diameter 9.
+  Five independent programs agree on the graph; the three successful seeds found the same graph; a
+  dedicated search could not find anything public above 600. Draft note, files and checksums are in
+  `results/d3_k9_n624/`. Not submitted.
+- **No second record.** Bipartite graphs tie or fall short of the public state of the art; codes tie
+  their table; metacyclic Cayley digraphs do not beat theirs; the main table's other near misses did
+  not convert, and three more were closed exactly.
+- **Nothing is running.** Everything is committed.
+- **Tools built today that will outlast the day:** `lift.c` (now with a bipartite mode), `exhaust.c`,
+  `tri3.c` (exact answers for 3 classes at diameter 3), `ladder.py`, `cayley_dig.c`,
+  `verify/outside_check.py`, and in `../linear-codes/` a code search with its own checker.
