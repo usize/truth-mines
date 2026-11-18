@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" data-view="plain">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A graph with 624 vertices | The Truth Mines</title>
+<meta name="description" content="A graph with 624 vertices, degree 3 and diameter 9, where the table of largest known graphs has said 600 since 2008: what it is, how it was found, and how to check it in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#start">The Truth Mines</a>
+    <div class="tabs" role="tablist" aria-label="Level of explanation">
+      <button role="tab" data-setview="plain" aria-selected="true">Plain<span class="wide-only"> language</span></button>
+      <button role="tab" data-setview="adv" aria-selected="false"><span class="wide-only">For mathematicians</span><span class="narrow-only">Advanced</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="start">
+
+<section class="hero wrap">
+  <p class="kicker">Degree 3, diameter 9</p>
+  <h1>A graph with 624&nbsp;vertices</h1>
+  <p class="lede plain">A network where every node has three links and any node reaches any other in at most nine hops. Since 2008 the largest one anyone had shown had 600 nodes. This one has 624, and your browser can check it.</p>
+  <p class="lede adv">A cubic graph of order 624 and diameter 9, a lift of a 13-vertex base graph over the group Z<sub>3</sub>&nbsp;&#8906;&nbsp;Z<sub>16</sub>. The table of largest known (&Delta;,&nbsp;D)-graphs has listed 600 for (3,&nbsp;9) since January 2008.</p>
+  <div class="status">
+    <strong>Status on 17 November 2026: a claim.</strong>
+    The graph has been checked by five independent programs, and by a sixth on this page. A search of public sources found nothing larger. It becomes a record when the keeper of the table has checked it, and it has not been submitted yet.
+  </div>
+  <p class="byline">Found on 17 November 2026 by a computer search run by Morgan Foster with Claude. The method, the code and the full lab notebook are in <span data-repo-path="">the repository</span>.</p>
+</section>
+
+<!-- 1 ------------------------------------------------------------------------------------------- -->
+<section class="wrap" id="problem">
+  <h2><span class="num">1</span>The problem</h2>
+
+  <div class="plain">
+    <p>Build a network in which no node has more than three links, and any node can reach any other in at most nine hops. How many nodes can it have?</p>
+    <p>Nobody knows. The question is easy to ask and easy to check, and very hard to answer. To check a candidate you count the links at each node, then flood outward from every node, one hop at a time, and see how long the flood takes to reach everything. To find a candidate you face a number of possible wirings with about seven hundred digits.</p>
+    <p>There is a simple ceiling. From where you stand, one hop reaches at most 3 nodes. Each of those has two links you have not used, so two hops reach at most 6 more, three hops 12 more, doubling each time. After nine hops that is at most 1,534 nodes, counting your own. Real networks fall far short, because routes keep running into nodes that were already reached. The whole game is to waste as few of those slots as possible, from every starting node at once.</p>
+  </div>
+
+  <div class="adv">
+    <p>Let n(&Delta;,&nbsp;D) be the largest order of a graph with maximum degree &Delta; and diameter D. Counting vertices by distance from a fixed vertex gives the Moore bound</p>
+    <p class="formula">n(&Delta;, D) &le; 1 + &Delta; + &Delta;(&Delta;&minus;1) + &hellip; + &Delta;(&Delta;&minus;1)<sup>D&minus;1</sup> = 1 + &Delta; ((&Delta;&minus;1)<sup>D</sup> &minus; 1) / (&Delta;&minus;2).</p>
+    <p>For D &ge; 2 and &Delta; &ge; 3 it is attained only by the Petersen graph, the Hoffman&ndash;Singleton graph and possibly a graph of degree 57 (Hoffman and Singleton; Bannai and Ito; Damerell). For (3,&nbsp;9) the bound is 1534, and results excluding small defects are reported to lower the proved bound to 1528. Lower bounds are record graphs, collected in <a href="https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diameter.html">a table kept by Francesc Comellas</a> and mirrored on <a href="https://en.wikipedia.org/wiki/Table_of_the_largest_known_graphs_of_a_given_diameter_and_maximal_degree">Wikipedia</a>. Of its 126 cells, seven are known to be optimal. For (3,&nbsp;9) the entry is 600: a voltage graph found by Geoffrey Exoo, communicated on 28 January 2008. The claim here is n(3,&nbsp;9) &ge; 624.</p>
+  </div>
+
+  <figure class="widget" id="moore">
+    <div class="controls">
+      <label>Links per node <output id="moore-d-out">3</output><input type="range" id="moore-d" min="3" max="8" value="3"></label>
+      <label>Hops allowed <output id="moore-k-out">9</output><input type="range" id="moore-k" min="2" max="10" value="9"></label>
+    </div>
+    <div id="moore-result" class="readout" aria-live="polite"></div>
+    <div id="moore-bars" class="bars" role="img" aria-label="How many new nodes each hop can reach at most"></div>
+    <figcaption>The ceiling for any network (the Moore bound). For three links per node, the bars also show how many nodes the 624-node network actually reaches at each hop from one of its nodes.</figcaption>
+  </figure>
+
+  <div class="tablewrap">
+    <table class="data">
+      <caption>Three links per node: the record table on the morning of 17 November 2026</caption>
+      <thead><tr><th>hops (diameter)</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td class="hl">9</td><td>10</td></tr></thead>
+      <tbody>
+        <tr><th>largest known</th><td>10</td><td>20</td><td>38</td><td>70</td><td>132</td><td>208</td><td>360</td><td class="hl">600</td><td>1,250</td></tr>
+        <tr><th>ceiling</th><td>10</td><td>22</td><td>46</td><td>94</td><td>190</td><td>382</td><td>766</td><td class="hl">1,534</td><td>3,070</td></tr>
+        <tr><th>percent of ceiling</th><td>100</td><td>91</td><td>83</td><td>74</td><td>69</td><td>54</td><td>47</td><td class="hl">39</td><td>41</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">At 624 the diameter-9 entry would stand at 40.7 percent of its ceiling, level with its neighbour at diameter 10.</p>
+</section>
+
+<!-- 2 ------------------------------------------------------------------------------------------- -->
+<section class="wrap" id="lifts">
+  <h2><span class="num">2</span>Symmetry as compression</h2>
+
+  <div class="plain">
+    <p>Nobody can search through all networks on 624 nodes. The way in is to look only at networks with a built-in symmetry, because those can be written down with a handful of numbers.</p>
+    <p>Here is the idea at a size you can see. Take two rings of five nodes and three rules. Join each outer node to the next one along. Join each inner node to the one two places along. Join each outer node to the inner node at the same position. Three rules, fifteen links, and you have a famous network, the Petersen graph: the best possible for three links and two hops. Change a rule and you get a different network. Try it.</p>
+  </div>
+  <div class="adv">
+    <p>A voltage graph is a base graph B (loops, parallel links and semi-edges allowed) with a group element &alpha;(e) on every dart e, where the reverse dart carries &alpha;(e)<sup>&minus;1</sup>. Its lift has vertex set V(B) &times; &Gamma;, with (i,&nbsp;x) adjacent to (j,&nbsp;x&middot;&alpha;(e)) for every dart e from i to j. The group &Gamma; acts on the lift by left multiplication, freely on vertices, with quotient B; conversely every graph with a group acting semiregularly on its vertices arises this way. A semi-edge carries an involution and lifts to a perfect matching of its fibre.</p>
+    <p>Two consequences drive everything below. The eccentricity is constant on fibres, so |V(B)| breadth-first searches decide the diameter. And if the elements of &Gamma; are the bits of a machine word, the part of a fibre reached so far is one word and traversing a dart is one fixed permutation of its bits, a rotation when &Gamma; is cyclic. The example below is the dipole with a loop at each vertex and voltages in Z<sub>n</sub>.</p>
+  </div>
+
+  <figure class="widget" id="petersen">
+    <div class="controls">
+      <label>Nodes per ring <output id="pet-n-out">5</output><input type="range" id="pet-n" min="5" max="12" value="5"></label>
+      <label>Outer ring: join to the node <output id="pet-a-out">1</output> along<input type="range" id="pet-a" min="1" max="2" value="1"></label>
+      <label>Inner ring: join to the node <output id="pet-b-out">2</output> along<input type="range" id="pet-b" min="0" max="4" value="2"></label>
+    </div>
+    <div class="split">
+      <svg id="pet-svg" viewBox="0 0 320 320" role="img" aria-label="The network drawn from the three rules"></svg>
+      <div>
+        <div id="pet-result" class="readout" aria-live="polite"></div>
+        <p class="small">Every choice of the inner rule, tried in turn. This is the exact method in miniature: when the list is short enough, try everything.</p>
+        <div id="pet-all" class="chips"></div>
+      </div>
+    </div>
+    <figcaption>Three rules describe the whole network. The rings can be turned without changing anything: that is the built-in symmetry.</figcaption>
+  </figure>
+
+  <div class="plain">
+    <p>The 624-node network is the same construction at a larger size: 13 groups of 48 nodes instead of two rings of five, and 20 rules instead of three. The symmetry also makes checking cheap. Every node in a group sees the network the same way, so flooding from one node per group is enough, and the flood itself becomes a few operations on the bits of a machine word. The search described below scored about 300,000 candidate networks per second on one processor core.</p>
+  </div>
+  <div class="adv">
+    <p>The cost of the restriction is real: an optimal graph need not have any symmetry. The bet is that some very good graphs do, and the record table supports it. Measured with our own tools, the 2008 record for (3,&nbsp;9) has 10 vertex orbits of size 60, the (3,&nbsp;7) record 13 of size 16, the (3,&nbsp;10) record 10 of size 125.</p>
+  </div>
+</section>
+
+<!-- 3 ------------------------------------------------------------------------------------------- -->
+<section class="wrap" id="group">
+  <h2><span class="num">3</span>Positions with a twist</h2>
+
+  <div class="plain">
+    <p>On a ring, the order of two steps does not matter: two places then three is the same as three then two. For this problem that is a handicap. Two different routes that cross the same links in a different order are forced to end at the same node. That is a wasted slot, and no choice of rules can avoid it.</p>
+    <p>So the 624-node network uses positions with a twist. A position is a pair: an hour on a 16-hour clock, and one of three places on a small ring. To take a step (u,&nbsp;v): advance the clock by u; if u is odd, flip the small ring, swapping places 1 and 2; then move v places along it. Because of the flip, the order of two steps now matters.</p>
+  </div>
+  <div class="adv">
+    <p>&Gamma; = Z<sub>3</sub>&nbsp;&#8906;&nbsp;Z<sub>16</sub>, with Z<sub>16</sub> acting on Z<sub>3</sub> by inversion. Writing elements as (u,&nbsp;v) with u&nbsp;&isin;&nbsp;Z<sub>16</sub> and v&nbsp;&isin;&nbsp;Z<sub>3</sub>,</p>
+    <p class="formula">(u, v)(u&prime;, v&prime;) = (u + u&prime;, (&minus;1)<sup>u&prime;</sup> v + v&prime;), &nbsp; equivalently &nbsp; &lang;a, b | a<sup>16</sup> = b<sup>3</sup> = 1, a<sup>&minus;1</sup>ba = b<sup>&minus;1</sup>&rang;.</p>
+    <p>It has order 48, centre {(u,&nbsp;0) : u even} &cong; Z<sub>8</sub>, a cyclic subgroup of index 2 generated by (2,&nbsp;1), and exactly one involution, (8,&nbsp;0); the elements with u odd have order 16. So it is only just non-abelian. Over an abelian voltage group the net voltage of a closed walk forgets the order of its darts, so the two ways round a pair of base cycles always close up together, and the number of group elements reachable in k steps grows polynomially in k where the Moore tree grows like 2<sup>k</sup>. The group behind the 2008 record is of the same kind: Z<sub>15</sub>&nbsp;&#8906;&nbsp;Z<sub>4</sub> &cong; Z<sub>3</sub>&nbsp;&times;&nbsp;Dic<sub>5</sub>, a cyclic 2-group inverting a cyclic group of odd order.</p>
+  </div>
+
+  <figure class="widget" id="groupcalc">
+    <div class="controls four">
+      <label>First step: clock <output id="gx-u-out">1</output><input type="range" id="gx-u" min="0" max="15" value="1"></label>
+      <label>ring <output id="gx-v-out">0</output><input type="range" id="gx-v" min="0" max="2" value="0"></label>
+      <label>Second step: clock <output id="gy-u-out">0</output><input type="range" id="gy-u" min="0" max="15" value="0"></label>
+      <label>ring <output id="gy-v-out">1</output><input type="range" id="gy-v" min="0" max="2" value="1"></label>
+    </div>
+    <div id="group-result" class="readout" aria-live="polite"></div>
+    <figcaption>Combining two steps in either order. With an odd clock step in the mix the two answers usually differ.</figcaption>
+  </figure>
+</section>
+
+<!-- 4 ------------------------------------------------------------------------------------------- -->
+<section class="wrap wide" id="graph">
+  <h2><span class="num">4</span>The graph</h2>
+
+  <div class="plain narrow">
+    <p>Here is all of it. The nodes sit on the circle in 13 groups of 48. Each rule in the table joins every node of one group to a node of another, 48 links at a time; the last rule pairs up the nodes of group 10 among themselves. That makes 936 links, three at every node.</p>
+    <p>Point at a rule to see its links. Click a node, or press the button, to watch a flood start there: after nine hops it has reached all 624.</p>
+  </div>
+  <div class="adv narrow">
+    <p>Vertices are the pairs (i,&nbsp;x), i&nbsp;&isin;&nbsp;{0,&hellip;,12}, x&nbsp;&isin;&nbsp;&Gamma;. Each row (i,&nbsp;j,&nbsp;s) of the table joins (i,&nbsp;x) to (j,&nbsp;xs) for all x. The base graph has 13 vertices, 19 links (classes 4 and 7 are joined twice) and one semi-edge at vertex 10 with voltage (8,&nbsp;0), the involution. In the files, vertex (i,&nbsp;(u,&nbsp;v)) has number 48i&nbsp;+&nbsp;3u&nbsp;+&nbsp;v.</p>
+  </div>
+
+  <figure class="widget" id="portrait">
+    <div class="split portrait-split">
+      <div class="canvasbox"><canvas id="g-canvas" width="640" height="640" aria-label="The 624-vertex graph: 13 groups of 48 vertices on a circle, 936 edges"></canvas></div>
+      <div>
+        <div class="buttons">
+          <button id="g-flood" class="btn">Flood from a random node</button>
+          <button id="g-clear" class="btn ghost">Clear</button>
+        </div>
+        <div id="g-status" class="readout" aria-live="polite">Point at a rule, or click a node.</div>
+        <div id="g-layers" class="bars small" role="img" aria-label="New nodes reached at each hop"></div>
+        <div class="tablewrap rules">
+          <table class="data" id="rules-table">
+            <thead><tr><th>from group</th><th>to group</th><th>step (clock, ring)</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <figcaption>The whole construction: 13 groups, 20 rules. The picture is drawn from the table, in your browser.</figcaption>
+  </figure>
+
+  <figure class="widget" id="verify">
+    <div class="buttons"><button id="verify-btn" class="btn primary">Check it in this browser</button></div>
+    <ul id="verify-out" class="checks" aria-live="polite"></ul>
+    <figcaption>This builds the graph from the 20 rules, floods it from every one of its 624 nodes, and compares it with the published edge file. It shares no code with the search that found the graph.</figcaption>
+  </figure>
+
+  <div class="adv narrow">
+    <div class="tablewrap">
+      <table class="data props">
+        <caption>Measured properties</caption>
+        <tbody>
+          <tr><th>order, size</th><td>624, 936 (cubic)</td></tr>
+          <tr><th>diameter, radius</th><td>9, 9 (every vertex has eccentricity 9)</td></tr>
+          <tr><th>girth</th><td>10</td></tr>
+          <tr><th>mean distance</th><td>6.985924</td></tr>
+          <tr><th>automorphism group</th><td>&Gamma; itself, order 48 (igraph/BLISS, and our own refinement search)</td></tr>
+          <tr><th>vertex orbits</th><td>13, each of size 48; not vertex-transitive, not bipartite</td></tr>
+          <tr><th>vertices at distance 0,&hellip;,9 from (0,&nbsp;identity)</th><td>1, 3, 6, 12, 24, 47, 90, 163, 200, 78 &nbsp; (Moore tree: 1, 3, 6, 12, 24, 48, 96, 192, 384, 768)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Three runs of the search from different random seeds each ended at a graph of order 624 and diameter 9. The three are isomorphic.</p>
+  </div>
+</section>
+
+<!-- 5 ------------------------------------------------------------------------------------------- -->
+<section class="wrap wide" id="search">
+  <h2><span class="num">5</span>How it was found</h2>
+
+  <div class="plain narrow">
+    <p>There were two searches, one inside the other.</p>
+    <p><strong>The inner one is a program.</strong> It holds one candidate: which groups are linked, and the step on each link. It changes one of those at random and asks whether the network got better. The score is the number of pairs of nodes that are still more than nine hops apart, so a score of zero is a success. Keep only the changes that help and the program is stuck within seconds, a few pairs short. So it also keeps a harmful change now and then, the smaller the harm the more often. That is called simulated annealing.</p>
+    <p>You can run a small version here. The task: 110 nodes, three links each, six hops, as 10 groups on an 11-hour clock.</p>
+  </div>
+  <div class="adv narrow">
+    <p><strong>The inner loop.</strong> A state is a pairing of the 3|V(B)| darts and a voltage on each pair. The score is the number of ordered pairs (fibre representative, vertex) at distance greater than D, evaluated on words as above with an early exit once a proposal is certain to be rejected. Moves change one voltage or swap the partners of two pairs, a quarter of the time two at once. A rise of r is accepted with probability e<sup>&minus;r/T</sup>; the best schedule was no schedule, T&nbsp;=&nbsp;1.5 throughout. When a descent goes flat the search returns to its best state, makes one or two forced changes and descends again; a worse local optimum is accepted with probability e<sup>&minus;r/2</sup> (basin hopping). The demonstration below is the same search over Z<sub>11</sub> with 10 base vertices and D&nbsp;=&nbsp;6 (order 110; the record for (3,&nbsp;6) is 132), without the kicks.</p>
+  </div>
+
+  <figure class="widget" id="toy">
+    <div class="controls">
+      <label class="seg">How to judge a change
+        <span class="segmented" role="group" aria-label="Acceptance rule">
+          <button data-toy-temp="0" aria-pressed="false">Cold: keep only improvements</button>
+          <button data-toy-temp="1.5" aria-pressed="true">Warm: sometimes accept worse</button>
+        </span>
+      </label>
+      <div class="buttons">
+        <button id="toy-run" class="btn primary">Run</button>
+        <button id="toy-reset" class="btn ghost">New random start</button>
+      </div>
+    </div>
+    <div class="split">
+      <div class="canvasbox"><canvas id="toy-graph" width="420" height="420" aria-label="The current candidate network"></canvas></div>
+      <div>
+        <div id="toy-status" class="readout" aria-live="polite"></div>
+        <div class="canvasbox"><canvas id="toy-plot" width="520" height="220" aria-label="Score against number of candidates tried"></canvas></div>
+        <p class="small">Vertical axis: pairs of nodes still too far apart. Horizontal axis: candidates tried.</p>
+      </div>
+    </div>
+    <figcaption>In 16 trials from random starts, the warm search finished every time, typically after about 650,000 candidates. The cold one finished twice; in the other 14 it froze a few pairs short, and more time does not help. A finished network is checked by flooding from every node.</figcaption>
+  </figure>
+
+  <div class="plain narrow">
+    <p><strong>The outer search is the one that mattered.</strong> It is a person and an AI system trying an approach, reading the score, and deciding what to try next. The program above was rebuilt five times in one morning, and each rebuild was a response to a measurement. Three of those rounds decided everything.</p>
+    <ol class="turns">
+      <li><strong>Proving a hill has no summit.</strong> For hours every run ended exactly two pairs short. That can mean the search is not good enough, or that there is nothing to find. The near misses turned out to share one layout, which made it possible to try every setting of that layout: 4.4 billion of them. The best possible was two short. The search had been perfect; the family it was searching was empty.</li>
+      <li><strong>Measuring the champion.</strong> The 2008 record network was sitting in a file. Measuring its symmetry showed 10 groups of 60 nodes and a twisted position system of a particular kind. That replaced guessing with a lead.</li>
+      <li><strong>Calibrating, then stepping sideways.</strong> Before asking for anything new, the search was asked to rebuild the old 600-node record from scratch in that family. It did, in 14 seconds. Then it was pointed at 26 relatives of that family. One of them, 13 groups of 48, came within two pairs in five minutes, and three of eight longer runs finished the job. All three found the same network.</li>
+    </ol>
+  </div>
+
+  <div class="adv narrow">
+    <p><strong>Exact answers for one base graph.</strong> Voltage assignments that differ by a change of coordinates in the fibres (replacing &alpha;(e) by c<sub>i</sub><sup>&minus;1</sup>&alpha;(e)c<sub>j</sub>) give isomorphic lifts, so the voltages on a spanning tree can be taken trivial, leaving |&Gamma;|<sup>&beta;</sup> assignments with &beta; = |E|&nbsp;&minus;&nbsp;|V|&nbsp;+&nbsp;1; automorphisms of &Gamma; reduce the first free voltage further. For the wiring every run kept returning to (11 base vertices, Z<sub>56</sub>, six free voltages) that is 8&nbsp;&middot;&nbsp;56<sup>5</sup> = 4,405,854,208 assignments, all of which were evaluated. The minimum score is 2. This is what turned &ldquo;the search keeps failing&rdquo; into &ldquo;there is nothing here&rdquo;, and it was used again:</p>
+    <div class="tablewrap">
+      <table class="data">
+        <thead><tr><th>family (one wiring each)</th><th>assignments evaluated</th><th>best possible</th></tr></thead>
+        <tbody>
+          <tr><td>616 = 11 &times; 56, Z<sub>56</sub></td><td>4,405,854,208</td><td>2 short</td></tr>
+          <tr><td>610 = 10 &times; 61, Z<sub>61</sub></td><td>1,689,192,602</td><td>6 short</td></tr>
+          <tr><td>624 = 8 &times; 78, Z<sub>13</sub>&nbsp;&#8906;&nbsp;Z<sub>6</sub></td><td>all</td><td>4 short</td></tr>
+          <tr><td>648 = 9 &times; 72, Z<sub>9</sub>&nbsp;&#8906;&nbsp;Z<sub>8</sub></td><td>644,972,544</td><td>4 short</td></tr>
+          <tr><td>(7,&nbsp;3): 180 = 3 &times; 60, four groups of order 60, loop-free wirings</td><td>all, by a set-cover filter</td><td>2 short, none of diameter 3</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>The sequence of decisions.</strong> The score against the 2008 record went 20, 10, 6, 4, 2 as the search improved, and then stuck. Changing to non-abelian groups gave 4 short at order 624 at once, and a sweep of 55 families did no better. Measuring the automorphism group of Exoo&rsquo;s graph gave 10 orbits of size 60 and &Gamma;<sub>0</sub> = Z<sub>3</sub>&nbsp;&times;&nbsp;Dic<sub>5</sub>. In that family the search rebuilt a graph of order 600 from a random start (3 of 8 seeds, fastest 14 seconds). Among 26 relatives of &Gamma;<sub>0</sub> with 612 to 640 vertices, 13 fibres over Z<sub>3</sub>&nbsp;&#8906;&nbsp;Z<sub>16</sub> scored 2 after 300 seconds; of eight seeds given 540 seconds each, three reached 0, the first after 324 seconds and about 10<sup>8</sup> evaluations.</p>
+  </div>
+
+  <figure class="widget" id="timeline">
+    <ol id="timeline-list" class="timeline"></ol>
+    <figcaption>The morning of 17 November 2026, one row per round: what was tried, what the score said, what was done next. The score is the number of pairs still too far apart; lower is better.</figcaption>
+  </figure>
+</section>
+
+<!-- 6 ------------------------------------------------------------------------------------------- -->
+<section class="wrap" id="checks">
+  <h2><span class="num">6</span>Is it right, and is it new?</h2>
+  <p class="plain">A search program is a machine for finding whatever its own scorer gets wrong. So the judge was written first, shares no code with the search, and reads only the finished file.</p>
+  <ul class="checks static">
+    <li>Three checkers written for the project, in two languages and with two different algorithms, report 624 vertices, degree 3 everywhere, diameter 9.</li>
+    <li>Two standard libraries the project did not write, NetworkX and igraph, report the same, and 48 symmetries.</li>
+    <li>All five agree with the table about the published 600-vertex record, and the project&rsquo;s own checkers reproduce nine other published records. So the yardstick agrees with the rest of the world.</li>
+    <li>The graph has been rebuilt from the 20 rules alone by a separate script, and by this page: the edges are identical to the file the search wrote.</li>
+    <li>Three runs from different random starts found it, and all three found the same graph.</li>
+  </ul>
+  <p>Whether it is new is a different kind of question, and the answer can only be &ldquo;as far as anyone can see&rdquo;. On 17 November 2026 the keeper&rsquo;s table showed 600 in the morning and again in the afternoon. A separate search that day tried to refute the claim and could not: nothing larger appears in the table&rsquo;s contributor lists, in Wikipedia&rsquo;s copy, in the public repositories of that year&rsquo;s other contributors, on Exoo&rsquo;s own pages, in the complete lists of highly symmetric cubic graphs (largest of diameter at most 9: 546 vertices), or on arXiv, Zenodo and GitHub. What a public search cannot see is anybody&rsquo;s inbox.</p>
+</section>
+
+<!-- 7 ------------------------------------------------------------------------------------------- -->
+<section class="wrap" id="limits">
+  <h2><span class="num">7</span>What it is, and what it is not</h2>
+  <div class="two">
+    <div>
+      <h3>It is</h3>
+      <ul>
+        <li>a new entry, if confirmed, in the standard table for a well-known open problem;</li>
+        <li>in a cell that had not moved since 2008, through a year in which most of the table did;</li>
+        <li>a modest gain: 24 vertices, 4 percent;</li>
+        <li>reproducible from a page of numbers.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>It is not</h3>
+      <ul>
+        <li>a theorem: nothing here says what the true maximum is;</li>
+        <li>a new technique: lifts over small groups are how this table&rsquo;s records are usually found;</li>
+        <li>permanent: records in this table fall, and this one may fall soon;</li>
+        <li>evidence that the method finds records at will.</li>
+      </ul>
+    </div>
+  </div>
+  <h3>The afternoon after</h3>
+  <p>The same day, the same method was tried on three neighbouring tables, to see whether it travels. It produced no second record, and how it failed is the most useful part of the story.</p>
+  <div class="tablewrap">
+    <table class="data">
+      <thead><tr><th>table</th><th>what happened</th></tr></thead>
+      <tbody>
+        <tr><td>largest known bipartite graphs</td><td>A ten-line change to the search beat the reference table in four cells within an hour. A literature check then showed that the reference table was fourteen years out of date, and that a public project from October 2026 already held graphs as large or larger. Two ties, two short.</td></tr>
+        <tr><td>best known linear codes</td><td>A new search and a new independent checker tie the table in about a hundred cells and beat it in none.</td></tr>
+        <tr><td>vertex-symmetric digraphs</td><td>An exhaustive search over one family of groups reproduces several table entries and beats none.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Two lessons. In 2026 nearly every table of this kind was being worked over by people with similar tools, so a cell that looks soft has usually been taken. And a table is not the world: the bipartite graphs passed every check and beat the table, and still were not new. They had been marked as unconfirmed before the literature check came back, which is the only reason nothing was overclaimed.</p>
+</section>
+
+<!-- 8 ------------------------------------------------------------------------------------------- -->
+<section class="wrap" id="files">
+  <h2><span class="num">8</span>Check it yourself</h2>
+  <p>The graph, in two layouts, and the script that rebuilds it from its 20 rules:</p>
+  <ul class="files">
+    <li><a href="data/graph_d3_k9_n624.edges" download>graph_d3_k9_n624.edges</a> <span class="small">936 lines, one edge per line</span></li>
+    <li><a href="data/graph_d3_k9_n624.adjacency.txt" download>graph_d3_k9_n624.adjacency.txt</a> <span class="small">624 lines, line i lists the neighbours of vertex i</span></li>
+    <li><a href="data/construct.py" download>construct.py</a> <span class="small">no dependencies; prints the edge list</span></li>
+  </ul>
+  <p>With NetworkX, five lines are enough:</p>
+<pre><code>import networkx as nx
+G = nx.read_edgelist("graph_d3_k9_n624.edges", nodetype=int)
+print(G.number_of_nodes(), G.number_of_edges())      # 624 936
+print(set(dict(G.degree()).values()))                 # {3}
+print(nx.diameter(G))                                 # 9</code></pre>
+  <p>In the repository: <span data-repo-path="degree-diameter/NOTES.md">the lab notebook</span>, written as the work happened and including every dead end; <span data-repo-path="degree-diameter/results/d3_k9_n624">the result folder</span>, with the checkers&rsquo; output; <span data-repo-path="degree-diameter/search">the search programs</span>; and <span data-repo-path="degree-diameter/verify">the checkers</span>.</p>
+</section>
+
+</main>
+
+<footer class="wrap foot">
+  <p>The Truth Mines is named after the place in Greg Egan&rsquo;s <cite>Diaspora</cite> where mathematics is a landscape of tunnels and every step can be checked.</p>
+  <p class="small">The 600-vertex record is Geoffrey Exoo&rsquo;s. The table of records is kept by Francesc Comellas. This page uses no outside scripts, fonts or trackers.</p>
+</footer>
+
+<script src="js/core.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

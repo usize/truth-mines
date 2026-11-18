@@ -1,30 +1,51 @@
 # The Truth Mines
 
 Experiments in setting small mathematical records by hill-climbing, by Morgan Foster with Claude.
-The name is from Greg Egan's *Diaspora*: tunnels through mathematics where every step can be checked.
+Hill-climbing here means the whole loop, not only a program: try an approach, measure it against a score
+that cannot be argued with, keep what helped, change what did not. The name is from Greg Egan's
+*Diaspora*: tunnels through mathematics where every step can be checked.
 
-One folder per problem. Each has its own lab notebook (`NOTES.md`), a verifier that shares no code
-with the search, the search programs, and the results.
+## The result so far
+
+**A graph with 624 vertices, maximum degree 3 and diameter 9.** The table of largest known graphs has
+listed 600 for that degree and diameter since January 2008 (G. Exoo).
+
+Status on 17 November 2026: **a claim.** The graph has been checked by five independent programs (three
+written for this project, plus NetworkX and igraph), and a search of public sources found nothing larger.
+It becomes a record when the keeper of the table has checked it.
+
+| start here | what it is |
+|---|---|
+| `docs/` (served by GitHub Pages) | An interactive explainer in two voices, plain language and for mathematicians. It rebuilds the graph from its 20 rules and checks it in your browser. |
+| `degree-diameter/results/d3_k9_n624/` | The result on one page: construction, files, how to check it, what was done to test whether it is new. |
+| `degree-diameter/NOTES.md` | The lab notebook, written as the work happened, dead ends included. Its first section tells the whole story as a 16-row table. |
+| `COSTS.md` | What the day cost in tokens, at list prices. |
+
+## Folders
 
 | folder | problem | status |
 |---|---|---|
-| `degree-diameter/` | Largest known graph with a given maximum degree and diameter | 2026-11-17: **a graph with 624 vertices for degree 3, diameter 9** (published record 600, from 2008). Verified by three checkers of our own and by NetworkX and igraph; not yet submitted. See `degree-diameter/results/d3_k9_n624/README.md`. The same afternoon: bipartite graphs that tie or fall short of the public state of the art, and exact negatives in several other cells. No second record |
-| `linear-codes/` | Best known minimum distance of linear codes over small fields (codetables.de) | 2026-11-17: search and independent checker built and calibrated; the search ties the table and does not beat it in the regions tried. No result |
+| `degree-diameter/` | Largest known graph with a given maximum degree and diameter | 2026-11-17: the 624-vertex graph above. The same afternoon: bipartite graphs that tie or fall short of the public state of the art, and exact negative results in several other cells. No second record. |
+| `linear-codes/` | Best known minimum distance of linear codes over small fields (codetables.de) | 2026-11-17: a search and an independent checker, built and calibrated. The search ties the table and does not beat it in the regions tried. No result. |
+| `docs/` | The explainer page | Plain HTML, CSS and JavaScript, no dependencies. `node docs/js/test-core.js` checks its arithmetic against the repository. |
+| `tools/` | Small helpers | `token_cost.py` adds up token usage from session logs; `hide-email.sh` rewrites the author address in the history. |
 
-House rules:
+## House rules
 
 - A result does not count until the independent verifier says so, from the result file alone.
 - "Above the table" is not "new": before the word record is used, the claim is checked against everything
   public, not only against the table (learned on 2026-11-17, the hard way but in time).
-- Every run is logged with the commit, the command line and the seed, so anything here can be re-run.
-- Other people's record graphs are downloaded by script and never committed.
+- Every run is logged with the code version, the command line and the seed, so anything here can be re-run.
+- Other people's record graphs and tables are downloaded by script and never committed.
 
-Where to start reading:
+## Checking the result
 
-- The teaching guide (a Claude Doc, private to Morgan's account): https://claude.ai/artifact/JdN8CQemC7BuMtQ2vJ3DVN .
-  Written for a model to read and then teach from.
-- `degree-diameter/NOTES.md`: the lab notebook, written for the explainer video. Its first section
-  ("Two loops") has the whole story as a 15-row table.
-- `degree-diameter/results/d3_k9_n624/`: the result, its 20-line construction, how to check it, and a
-  draft note to the record keeper.
-- `degree-diameter/search/summary.sh`: what has been found and verified so far.
+```
+cd degree-diameter
+cc -O2 -o verify/verify verify/verify.c
+./verify/verify -f edges results/d3_k9_n624/graph_d3_k9_n624.edges -d 3 -k 9 -n 624
+python3 verify/verify.py edges results/d3_k9_n624/graph_d3_k9_n624.edges
+python3 results/d3_k9_n624/construct.py > rebuilt.edges      # the graph again, from its 20 rules alone
+```
+
+Or open the explainer page and press "Check it in this browser".

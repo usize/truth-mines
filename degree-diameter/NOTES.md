@@ -59,7 +59,7 @@ step (only ever accepted no-op rewirings), dihedral groups (much worse).
 ## 2026-11-17, morning: choosing the target
 
 Morgan's brief: pick the candidate with the surest path to a small Wikipedia citation, hill-climb it,
-keep notes. Candidates from her research with Opus: sorting networks, snake-in-the-box, the
+keep notes. Candidates from her earlier research: sorting networks, snake-in-the-box, the
 degree-diameter table, Kobon triangles (18 lines), rectilinear crossing number of K28, no-three-in-line,
 circle packings.
 
