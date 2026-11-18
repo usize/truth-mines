@@ -602,3 +602,80 @@ frontier there. Diameter 9 (table 506): 8 short at 510 = 10 x Z51 so far. Diamet
 
 **Caution before calling any of this a record:** the wiki table is fourteen years old. A third
 helper is checking the literature since 2008 for larger bipartite graphs in these cells.
+
+## 16:00. The check against the world, and Morgan's call
+
+**The bipartite graphs are not records.** The third helper read the literature since 2008 and found
+that the wiki table is stale in most open cells. A public project (Doga Ozden with Claude Code,
+github.com/dogaozden/degree-diameter, created 10 October 2026, with a live tracker) holds larger
+bipartite graphs, and the helper rebuilt ten of them from its data and checked them: valid.
+
+| cell | wiki (2012) | best public (Oct-Nov 2026) | here today | verdict |
+|---|---|---|---|---|
+| (3,7) | 168 | 168 | 168 rebuilt | tie; nobody has beaten it |
+| (3,8) | 256 | 288 | 264 | short |
+| (3,9) | 506 | 506 | nothing above 506 (8 short at 510) | stands |
+| (3,10) | 800 | 810 | 810 | tie, and in the same group (C3 x He3), found independently |
+| (4,5) | 160 | 162 | 162 | tie |
+| (5,5) | 336 | 384 | 352 | short |
+
+What this is worth: the bipartite mode works (it reaches every known optimum for diameters 3 to 6
+and rediscovered two of the October graphs from scratch within minutes), but it produced nothing
+new. **"Above the table" was not "above the world".** The caution written at 15:29, before the
+literature check came back, is the reason nothing was overclaimed. For the video this is the most
+useful ten minutes of the afternoon: the score (the checker) said PASS, the table said record, and
+both were true and still not enough.
+
+Where the ladders stopped (`search/ladder.py`, a mechanical version of the outer loop: try every shape
+in the next window of sizes, move up on success, stop when a whole window fails): (4,5) at 162
+(6 short at 164, 4 short at 168); (5,5) at 352 (2 short at 348... the ladder passed it; nothing in
+353 to 361); (3,10) at 810 (2 short at 816, 4 short at 812 and 820). Calibration in the family the
+tracker describes for its 288 (4 classes over Z3^2 x| Z8, bipartite base): 27 short on three seeds,
+so its graph is not in the family `-A` searches (its two sides probably come from the group, not
+from the base graph). Not pursued.
+
+**Other exploration that afternoon, all with honest zeros:**
+
+- *Linear codes* (`../linear-codes/`): the quasi-twisted search ties the table in most cells it
+  reaches and never beats it for GF(7) k = 6, 7, 8 and GF(8) k = 7 (about 100 ties, about 390
+  one-to-three below, no record). The table already sits at this family's ceiling there.
+- *Vertex-symmetric digraphs* (`search/cayley_dig.c`): every 2-generator Cayley digraph on every
+  split metacyclic group of order 172 to 1100 (exhaustive). Best orders: 410 at diameter 10 (table
+  504), 737 at diameter 11 (ties the table's entry, the same group Z67 x| Z11); nothing above the
+  table at diameters 8 to 10. On small orders it reproduces the table's 6, 10, 20, 27 and 171.
+- *Near misses in the main table* (R2): (8,3) at 255: 6 to 12 short on four seeds; (3,7) at 216:
+  6 short; nothing converted.
+
+**16:00, Morgan:** "If it's looking sketch, we can save our current progress and then double down on
+verifying that 624 is a novel result." It was, so: every exploratory search was stopped at 16:02,
+everything is committed, and the rest of the afternoon goes to the one result that is real.
+
+## 16:05. Doubling down on the 624-vertex graph
+
+**An outside check** (`verify/outside_check.py`, run with NetworkX 3.2.1 and igraph 1.0.0 in a local
+environment; neither library is ours). From the files alone:
+
+| | 624-vertex graph | control: the published 600-vertex record |
+|---|---|---|
+| vertices, edges | 624, 936 | 600, 900 |
+| degrees | all 3 | all 3 |
+| diameter (NetworkX / igraph) | 9 / 9 | 9 / 9 |
+| radius | 9 | 9 |
+| girth | 10 | 11 |
+| mean distance | 6.985924 | 6.932888 |
+| bipartite | no | no |
+| automorphisms (BLISS) | 48 | 60 |
+
+The control matters: the outside libraries agree with the table about the old record, and with our
+own programs about both graphs (48 symmetries had only been measured by our own `find_group.py`).
+The graph rebuilt by `construct.py` has the identical edge set.
+
+**New fact: the three graphs are one graph.** The graphs found by seeds 42, 43 and 48 are
+isomorphic to each other (igraph). Three independent runs from different random starts ended at the
+same graph, in different disguises. So it is fair to call it *the* 624-vertex graph of this family,
+and the write-up should say "found three times", not "three graphs".
+
+**Novelty.** A fourth helper has been asked to try to refute the claim that 600 is the largest
+known: the keeper's table and contributor list again, Wikipedia's current revision, every public
+output of this year's contributors, Exoo's and Conder's own pages, arXiv, Zenodo, GitHub, the
+censuses of symmetric cubic graphs, and the proved upper bounds. Result to be recorded below.

@@ -14,3 +14,99 @@ TIE q=7 n=18 k=8 d=9 table=9-9  p=9 lam=1 blocks=2 f=[1,0,0,0,0,0,0,0] [6,0,1,5,
 TIE q=7 n=27 k=8 d=15 table=15-17  p=9 lam=1 blocks=3 f=[1,0,0,0,0,0,0,0] [5,0,0,3,3,4,6,5] [5,6,4,1,3,1,1,3]
 TIE q=7 n=36 k=8 d=22 table=22-25  p=9 lam=1 blocks=4 f=[1,0,0,0,0,0,0,0] [3,1,2,5,0,4,4,4] [4,6,4,5,0,5,6,1] [6,6,4,0,4,6,6,1]
 below q=7 n=45 k=8 d=28 table=30-33  p=9 lam=1 blocks=5
+TIE q=7 n=54 k=8 d=36 table=36-41  p=9 lam=1 blocks=6 f=[1,0,0,0,0,0,0,0] [4,3,3,0,4,5,1,3] [0,0,1,4,5,3,4,5] [0,1,2,1,6,4,2,6] [3,6,1,4,4,3,5,5] [6,3,6,4,5,6,3,3]
+below q=7 n=63 k=8 d=42 table=43-48  p=9 lam=1 blocks=7
+below q=7 n=72 k=8 d=49 table=51-56  p=9 lam=1 blocks=8
+TIE q=7 n=81 k=8 d=57 table=57-63  p=9 lam=1 blocks=9 f=[1,0,0,0,0,0,0,0] [3,3,4,1,5,6,2,6] [5,1,1,5,2,6,0,5] [5,6,2,1,5,1,1,1] [6,2,5,4,3,2,5,2] [1,1,3,4,5,6,6,3] [4,6,0,2,2,2,3,3] [4,3,3,4,6,2,0,0] [6,0,3,2,3,0,1,0]
+TIE q=7 n=90 k=8 d=64 table=64-71  p=9 lam=1 blocks=10 f=[1,0,0,0,0,0,0,0] [2,2,4,4,1,1,1,5] [4,1,4,3,4,0,1,6] [0,6,4,6,5,6,6,1] [6,4,3,0,4,5,1,6] [3,2,2,2,0,3,2,6] [0,6,5,4,2,0,6,2] [6,6,1,5,3,2,5,2] [5,3,5,0,1,2,2,5] [6,6,4,4,6,6,2,5]
+below q=7 n=99 k=8 d=71 table=72-79  p=9 lam=1 blocks=11
+block q=7 k=8 p=10 lam=3 h=2,0,6,0,4,0,5,0,1 d0=2 (table 2) rows=96080 pool=1500
+TIE q=7 n=20 k=8 d=10 table=10-11  p=10 lam=3 blocks=2 f=[1,0,0,0,0,0,0,0] [2,1,3,6,3,2,5,4]
+below q=7 n=30 k=8 d=17 table=18-20  p=10 lam=3 blocks=3
+TIE q=7 n=40 k=8 d=25 table=25-28  p=10 lam=3 blocks=4 f=[1,0,0,0,0,0,0,0] [1,1,6,3,0,5,5,2] [0,6,6,2,6,6,5,6] [0,1,3,4,1,4,1,1]
+below q=7 n=50 k=8 d=32 table=34-37  p=10 lam=3 blocks=5
+below q=7 n=60 k=8 d=40 table=41-46  p=10 lam=3 blocks=6
+below q=7 n=70 k=8 d=48 table=49-54  p=10 lam=3 blocks=7
+below q=7 n=80 k=8 d=56 table=57-62  p=10 lam=3 blocks=8
+TIE q=7 n=90 k=8 d=64 table=64-71  p=10 lam=3 blocks=9 f=[1,0,0,0,0,0,0,0] [0,0,1,5,6,2,0,0] [4,0,0,6,2,3,6,5] [3,5,2,3,2,5,5,0] [1,5,0,6,3,2,5,0] [2,1,5,6,2,2,5,1] [1,3,6,3,4,3,2,6] [5,3,4,2,5,3,6,0] [2,4,3,4,1,0,5,1]
+below q=7 n=100 k=8 d=72 table=73-80  p=10 lam=3 blocks=10
+block q=7 k=8 p=10 lam=1 h=1,0,1,0,1,0,1,0,1 d0=2 (table 2) rows=96160 pool=1500
+TIE q=7 n=20 k=8 d=10 table=10-11  p=10 lam=1 blocks=2 f=[1,0,0,0,0,0,0,0] [4,5,2,3,2,3,5,1]
+below q=7 n=30 k=8 d=17 table=18-20  p=10 lam=1 blocks=3
+TIE q=7 n=40 k=8 d=25 table=25-28  p=10 lam=1 blocks=4 f=[1,0,0,0,0,0,0,0] [6,6,5,0,3,6,1,3] [1,5,2,2,2,1,6,1] [0,0,1,2,0,5,6,1]
+below q=7 n=50 k=8 d=32 table=34-37  p=10 lam=1 blocks=5
+below q=7 n=60 k=8 d=40 table=41-46  p=10 lam=1 blocks=6
+below q=7 n=70 k=8 d=48 table=49-54  p=10 lam=1 blocks=7
+below q=7 n=80 k=8 d=56 table=57-62  p=10 lam=1 blocks=8
+TIE q=7 n=90 k=8 d=64 table=64-71  p=10 lam=1 blocks=9 f=[1,0,0,0,0,0,0,0] [1,0,4,6,0,6,0,3] [1,6,0,0,3,0,1,5] [6,4,2,1,6,4,2,2] [4,6,2,1,5,2,3,4] [6,1,3,4,5,5,2,5] [5,0,4,5,1,4,1,3] [2,5,0,3,5,4,2,6] [2,6,5,5,5,6,4,3]
+below q=7 n=100 k=8 d=72 table=73-80  p=10 lam=1 blocks=10
+block q=7 k=8 p=12 lam=1 h=2,0,2,0,6,0,3,0,1 d0=3 (table 4) rows=80212 pool=938
+below q=7 n=24 k=8 d=12 table=13-14  p=12 lam=1 blocks=2
+TIE q=7 n=36 k=8 d=22 table=22-25  p=12 lam=1 blocks=3 f=[1,0,0,0,0,0,0,0] [1,0,6,1,5,4,1,0] [3,0,5,3,6,3,1,5]
+below q=7 n=48 k=8 d=30 table=33-35  p=12 lam=1 blocks=4
+below q=7 n=60 k=8 d=40 table=41-46  p=12 lam=1 blocks=5
+below q=7 n=72 k=8 d=49 table=51-56  p=12 lam=1 blocks=6
+below q=7 n=84 k=8 d=59 table=60-66  p=12 lam=1 blocks=7
+below q=7 n=96 k=8 d=68 table=70-76  p=12 lam=1 blocks=8
+block q=7 k=8 p=12 lam=1 h=5,6,2,3,6,4,6,2,1 d0=3 (table 4) rows=80225 pool=879
+below q=7 n=24 k=8 d=12 table=13-14  p=12 lam=1 blocks=2
+TIE q=7 n=36 k=8 d=22 table=22-25  p=12 lam=1 blocks=3 f=[1,0,0,0,0,0,0,0] [3,1,4,6,1,3,2,6] [2,1,4,0,1,6,0,1]
+below q=7 n=48 k=8 d=30 table=33-35  p=12 lam=1 blocks=4
+below q=7 n=60 k=8 d=40 table=41-46  p=12 lam=1 blocks=5
+below q=7 n=72 k=8 d=49 table=51-56  p=12 lam=1 blocks=6
+below q=7 n=84 k=8 d=59 table=60-66  p=12 lam=1 blocks=7
+below q=7 n=96 k=8 d=69 table=70-76  p=12 lam=1 blocks=8
+block q=7 k=8 p=14 lam=1 h=6,2,2,1,0,6,5,5,1 d0=5 (table 6) rows=68837 pool=937
+TIE q=7 n=28 k=8 d=16 table=16-18  p=14 lam=1 blocks=2 f=[1,0,0,0,0,0,0,0] [5,6,6,5,6,5,0,4]
+below q=7 n=42 k=8 d=26 table=27-30  p=14 lam=1 blocks=3
+below q=7 n=56 k=8 d=37 table=38-42  p=14 lam=1 blocks=4
+below q=7 n=70 k=8 d=48 table=49-54  p=14 lam=1 blocks=5
+below q=7 n=84 k=8 d=59 table=60-66  p=14 lam=1 blocks=6
+below q=7 n=98 k=8 d=70 table=71-78  p=14 lam=1 blocks=7
+block q=7 k=8 p=14 lam=4 h=3,4,2,4,0,6,6,3,1 d0=5 (table 6) rows=68837 pool=999
+below q=7 n=28 k=8 d=15 table=16-18  p=14 lam=4 blocks=2
+below q=7 n=42 k=8 d=26 table=27-30  p=14 lam=4 blocks=3
+below q=7 n=56 k=8 d=37 table=38-42  p=14 lam=4 blocks=4
+below q=7 n=70 k=8 d=48 table=49-54  p=14 lam=4 blocks=5
+below q=7 n=84 k=8 d=59 table=60-66  p=14 lam=4 blocks=6
+below q=7 n=98 k=8 d=70 table=71-78  p=14 lam=4 blocks=7
+block q=7 k=8 p=16 lam=4 h=5,2,4,2,0,6,6,5,1 d0=6 (table 7) rows=60105 pool=1315
+below q=7 n=32 k=8 d=18 table=19-21  p=16 lam=4 blocks=2
+below q=7 n=48 k=8 d=31 table=33-35  p=16 lam=4 blocks=3
+TIE q=7 n=64 k=8 d=44 table=44-49  p=16 lam=4 blocks=4 f=[1,0,0,0,0,0,0,0] [6,5,2,0,2,2,2,5] [3,2,2,4,1,2,0,5] [1,4,5,6,1,2,2,2]
+below q=7 n=80 k=8 d=56 table=57-62  p=16 lam=4 blocks=5
+below q=7 n=96 k=8 d=69 table=70-76  p=16 lam=4 blocks=6
+block q=7 k=8 p=16 lam=1 h=6,5,6,1,5,2,3,6,1 d0=6 (table 7) rows=60105 pool=1175
+below q=7 n=32 k=8 d=18 table=19-21  p=16 lam=1 blocks=2
+below q=7 n=48 k=8 d=30 table=33-35  p=16 lam=1 blocks=3
+TIE q=7 n=64 k=8 d=44 table=44-49  p=16 lam=1 blocks=4 f=[1,0,0,0,0,0,0,0] [2,6,5,1,4,2,1,2] [2,1,3,4,0,2,1,2] [6,1,2,0,4,4,1,0]
+below q=7 n=80 k=8 d=56 table=57-62  p=16 lam=1 blocks=5
+below q=7 n=96 k=8 d=69 table=70-76  p=16 lam=1 blocks=6
+block q=7 k=8 p=24 lam=1 h=2,5,5,6,0,6,5,5,1 d0=12 (table 13) rows=40312 pool=1269
+below q=7 n=48 k=8 d=27 table=33-35  p=24 lam=1 blocks=2
+below q=7 n=72 k=8 d=48 table=51-56  p=24 lam=1 blocks=3
+below q=7 n=96 k=8 d=68 table=70-76  p=24 lam=1 blocks=4
+block q=7 k=8 p=24 lam=6 h=2,3,0,0,1,5,5,6,1 d0=12 (table 13) rows=40068 pool=1500
+below q=7 n=48 k=8 d=31 table=33-35  p=24 lam=6 blocks=2
+below q=7 n=72 k=8 d=50 table=51-56  p=24 lam=6 blocks=3
+below q=7 n=96 k=8 d=69 table=70-76  p=24 lam=6 blocks=4
+block q=7 k=8 p=25 lam=5 h=4,0,5,6,0,5,6,0,1 d0=13 (table 14) rows=38432 pool=1500
+TIE q=7 n=50 k=8 d=34 table=34-37  p=25 lam=5 blocks=2 f=[1,0,0,0,0,0,0,0] [2,4,0,6,5,5,2,0]
+TIE q=7 n=75 k=8 d=53 table=53-58  p=25 lam=5 blocks=3 f=[1,0,0,0,0,0,0,0] [6,0,1,3,6,3,4,3] [1,5,4,6,3,0,1,0]
+below q=7 n=100 k=8 d=72 table=73-80  p=25 lam=5 blocks=4
+block q=7 k=8 p=25 lam=4 h=2,5,1,4,4,2,2,5,1 d0=13 (table 14) rows=38432 pool=1500
+TIE q=7 n=50 k=8 d=34 table=34-37  p=25 lam=4 blocks=2 f=[1,0,0,0,0,0,0,0] [3,5,0,6,3,4,6,1]
+TIE q=7 n=75 k=8 d=53 table=53-58  p=25 lam=4 blocks=3 f=[1,0,0,0,0,0,0,0] [3,4,4,0,5,6,3,1] [0,5,4,3,2,5,0,2]
+below q=7 n=100 k=8 d=72 table=73-80  p=25 lam=4 blocks=4
+block q=7 k=8 p=40 lam=6 h=1,4,6,6,2,2,4,0,1 d0=24 (table 25) rows=24060 pool=1500
+below q=7 n=80 k=8 d=55 table=57-62  p=40 lam=6 blocks=2
+block q=7 k=8 p=40 lam=5 h=4,6,3,4,3,5,0,5,1 d0=24 (table 25) rows=24060 pool=1500
+below q=7 n=80 k=8 d=55 table=57-62  p=40 lam=5 blocks=2
+block q=7 k=8 p=48 lam=1 h=3,4,2,3,5,5,4,1,1 d0=33 (table 33) rows=20045 pool=1363
+below q=7 n=96 k=8 d=69 table=70-76  p=48 lam=1 blocks=2
+block q=7 k=8 p=48 lam=1 h=3,1,3,5,3,2,1,3,1 d0=33 (table 33) rows=20045 pool=1244
+below q=7 n=96 k=8 d=69 table=70-76  p=48 lam=1 blocks=2
+block q=7 k=8 p=50 lam=2 h=2,6,2,1,5,4,4,6,1 d0=34 (table 34) rows=19232 pool=1500
+below q=7 n=100 k=8 d=72 table=73-80  p=50 lam=2 blocks=2
+block q=7 k=8 p=50 lam=4 h=4,3,3,5,0,3,5,3,1 d0=34 (table 34) rows=19232 pool=1500
+below q=7 n=100 k=8 d=72 table=73-80  p=50 lam=4 blocks=2

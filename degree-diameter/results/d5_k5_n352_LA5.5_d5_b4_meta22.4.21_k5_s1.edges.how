@@ -1,0 +1,18 @@
+commit 149fc5a+dirty
+command nice -n 10 /Users/morgan/Workspace/truth-mines/degree-diameter/search/bin/liftgw -G meta:22,4,21 -d 5 -b 4 -k 5 -S 90 -m 30000000 -s 1 -q -o /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/LA5.5_d5_b4_meta22.4.21_k5_s1.edges -A -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_LA.log -O states/LA_d5k5_b4_meta22.4.21_s1.state
+FOUND score 0: degree 5 base 4 cycle 88 vertices 352 diameter<=5 seed 1 run 0 time 0.2s evals 205733
+  pairs (base i, base j, shift): (0,1,52) (0,3,34) (0,3,37) (0,1,84) (0,1,59) (1,2,30) (1,2,77) (2,3,58) (2,3,38) (2,3,21) 
+  edge list written to /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/LA5.5_d5_b4_meta22.4.21_k5_s1.edges (unverified until verify/verify says so)
+
+--- independent check ---
+file:        /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/LA5.5_d5_b4_meta22.4.21_k5_s1.edges (format edges)
+vertices:    352
+edges:       880
+loops in file (ignored for degree, reported): 0
+listings:    880 edges given from one end only, 0 repeated within a line
+degrees:     min 5, max 5   distribution: 5:352
+connected:   yes
+diameter:    5   (eccentricities: 5:352)
+mean distance: 3.891738
+Moore bound for (degree 5, diameter 5): 1706   this graph: 20.6%
+RESULT: PASS

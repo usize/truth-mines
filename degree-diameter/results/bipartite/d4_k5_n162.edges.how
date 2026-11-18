@@ -1,0 +1,18 @@
+commit 149fc5a
+command nice -n 10 /Users/morgan/Workspace/truth-mines/degree-diameter/search/bin/liftb -d 4 -b 6 -g 27 -k 5 -S 100 -m 30000000 -s 1 -q -o /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/F24.5_d4_b6_g27_k5_s1.edges -A -T 1.5 -E 1.5 -H 400 -h 1.5 -n 3000000 -J 2 -B 2 -L logs/climbs_F2.log -O states/F2_d4k5_b6_cyc27_s1.state
+FOUND score 0: degree 4 base 6 cycle 27 vertices 162 diameter<=5 seed 1 run 0 time 0.5s evals 1463340
+  pairs (base i, base j, shift): (0,3,13) (0,5,24) (0,1,25) (0,1,5) (1,2,20) (1,4,24) (2,5,1) (2,3,21) (2,3,6) (3,4,14) (4,5,7) (4,5,26) 
+  edge list written to /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/F24.5_d4_b6_g27_k5_s1.edges (unverified until verify/verify says so)
+
+--- independent check ---
+file:        /Users/morgan/Workspace/truth-mines/degree-diameter/logs/tmp/F24.5_d4_b6_g27_k5_s1.edges (format edges)
+vertices:    162
+edges:       324
+loops in file (ignored for degree, reported): 0
+listings:    324 edges given from one end only, 0 repeated within a line
+degrees:     min 4, max 4   distribution: 4:162
+connected:   yes
+diameter:    5   (eccentricities: 5:162)
+mean distance: 3.832298
+Moore bound for (degree 4, diameter 5): 485   this graph: 33.4%
+RESULT: PASS

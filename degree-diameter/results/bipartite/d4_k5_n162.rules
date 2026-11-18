@@ -1,0 +1,14 @@
+# 6 classes of 27 vertices; vertex (i, x) has number 27*i + x; rule i j s joins (i, x) to (j, x + s mod 27)
+6 27
+0 3 13
+0 5 24
+0 1 25
+0 1 5
+1 2 20
+1 4 24
+2 5 1
+2 3 21
+2 3 6
+3 4 14
+4 5 7
+4 5 26

@@ -186,31 +186,41 @@ static long score_now(int m, int T, int *dmin) {
     for (long r = 0; r < nrows; r++) { int s = 0; for (int i = 0; i < m; i++) s += Wp[(size_t)cols[i] * nrows + r]; S[r] = (uint16_t)s; if (s < mn) mn = s; if (s < T) sc += T - s; }
     *dmin = mn; return sc;
 }
-/* anneal m columns towards min row sum >= T; returns the best minimum reached (cols holds that state) */
+/* anneal m columns towards min row sum >= T; returns the best minimum reached (cols holds that state).
+   Proposals are scored only on the "active" rows, those within MARGIN of the target: far rows cannot
+   become violations by one swap in practice, and if one does, the full pass on acceptance sees it. */
+#define MARGIN 14
+static uint32_t *act; static long nact;
+static long full_pass(int m, int T, int *dmin) {       /* exact sums, exact score, fresh active set */
+    long sc = score_now(m, T, dmin); nact = 0;
+    for (long r = 0; r < nrows; r++) if (S[r] < T + MARGIN) act[nact++] = (uint32_t)r;
+    return sc;
+}
 static int climb(int m, int *Tp, int Tstop, long iters) {
     int T = *Tp, dmin, best_d = 0, bestcols[64];
     for (int i = 1; i < m; i++) cols[i] = 1 + (int)(rnd() % (uint64_t)(npool - 1));
     cols[0] = 0;
-    long cur = score_now(m, T, &dmin); best_d = dmin; memcpy(bestcols, cols, sizeof cols);
+    long cur = full_pass(m, T, &dmin); best_d = dmin; memcpy(bestcols, cols, sizeof cols);
     double t0 = 1.2, t1 = 0.15;
     for (long it = 0; it < iters; it++) {
         while (cur == 0) {                         /* reached T: remember, raise the bar */
-            score_now(m, T, &dmin); if (dmin > best_d) { best_d = dmin; memcpy(bestcols, cols, sizeof cols); }
+            if (dmin > best_d) { best_d = dmin; memcpy(bestcols, cols, sizeof cols); }
             if (dmin >= Tstop) goto done;
-            T = dmin + 1; cur = score_now(m, T, &dmin);
+            T = dmin + 1; cur = full_pass(m, T, &dmin);
         }
         double temp = t0 * pow(t1 / t0, (double)it / (double)iters);
         int j = 1 + (int)(rnd() % (uint64_t)(m - 1)), cn = (int)(rnd() % (uint64_t)npool), co = cols[j];
         if (cn == co) continue;
         const uint8_t *wo = Wp + (size_t)co * nrows, *wn = Wp + (size_t)cn * nrows;
         long sc = 0;
-        for (long r = 0; r < nrows; r++) { int s = (int)S[r] - wo[r] + wn[r]; sc += s < T ? T - s : 0; }
+        for (long a = 0; a < nact; a++) { long r = act[a]; int v = (int)S[r] - wo[r] + wn[r]; sc += v < T ? T - v : 0; }
         if (sc <= cur || rdbl() < exp((double)(cur - sc) / temp)) {
-            for (long r = 0; r < nrows; r++) S[r] = (uint16_t)((int)S[r] - wo[r] + wn[r]);
-            cols[j] = cn; cur = sc;
+            cols[j] = cn; long exact = full_pass(m, T, &dmin);
+            if (exact > sc && exact > cur && rdbl() >= exp((double)(cur - exact) / temp)) { cols[j] = co; cur = full_pass(m, T, &dmin); }   /* a far row fell: judge again with the truth */
+            else cur = exact;
         }
     }
-    score_now(m, T, &dmin); if (dmin > best_d) { best_d = dmin; memcpy(bestcols, cols, sizeof cols); }
+    cur = full_pass(m, T, &dmin); if (dmin > best_d) { best_d = dmin; memcpy(bestcols, cols, sizeof cols); }
 done:
     memcpy(cols, bestcols, sizeof cols); *Tp = T;
     return best_d;
@@ -279,7 +289,7 @@ int main(int argc, char **argv) {
     qsort(cand, (size_t)ncand, sizeof(Cand), cmp_cand);
     /* 3. for the best few h of each block length: rows, pool, and a climb for every number of blocks */
     long maxrows = QK / (q - 1) + 2;
-    rep = malloc((size_t)maxrows * sizeof(long)); wcls = malloc((size_t)maxrows); S = malloc((size_t)maxrows * sizeof(uint16_t));
+    rep = malloc((size_t)maxrows * sizeof(long)); wcls = malloc((size_t)maxrows); S = malloc((size_t)maxrows * sizeof(uint16_t)); act = malloc((size_t)maxrows * sizeof(uint32_t));
     pool_f = malloc((size_t)(want_pool + 1) * sizeof(long)); Wp = NULL; size_t Wp_cap = 0;
     int used_at_p = 0, lastp = -1; long job = 0;
     for (long t = 0; t < ncand; t++) {

@@ -1,0 +1,37 @@
+NetworkX 3.2.1, igraph 1.0.0, Python 3.9.6
+
+The 624-vertex graph (results/d3_k9_n624/graph_d3_k9_n624.edges)
+  vertices                       624
+  edges                          936
+  degrees                        [3]
+  connected                      True
+  diameter (NetworkX)            9
+  diameter (igraph)              9
+  radius (igraph)                9
+  girth (igraph)                 10
+  mean distance (igraph)         6.985924
+  bipartite (NetworkX)           False
+  automorphisms (igraph/BLISS)   48
+  simple (igraph)                True
+
+  rebuilt from construct.py: identical edge set
+  as written by the search: 624 vertices, degrees [3], diameter 9, girth 10, automorphisms 48, isomorphic to the main graph: True
+  second solution (seed 43): 624 vertices, degrees [3], diameter 9, girth 10, automorphisms 48, isomorphic to the main graph: True
+  third solution (seed 48): 624 vertices, degrees [3], diameter 9, girth 10, automorphisms 48, isomorphic to the main graph: True
+  second and third solutions isomorphic to each other: True
+
+Control: the published 600-vertex record (Exoo, 2008), as downloaded
+  vertices                       600
+  edges                          900
+  degrees                        [3]
+  connected                      True
+  diameter (NetworkX)            9
+  diameter (igraph)              9
+  radius (igraph)                9
+  girth (igraph)                 11
+  mean distance (igraph)         6.932888
+  bipartite (NetworkX)           False
+  automorphisms (igraph/BLISS)   60
+  simple (igraph)                True
+
+RESULT: PASS: 624 vertices, every degree 3, diameter 9, by two outside libraries
