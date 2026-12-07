@@ -5,6 +5,8 @@ Hill-climbing here means the whole loop, not only a program: try an approach, me
 that cannot be argued with, keep what helped, change what did not. The name is from Greg Egan's
 *Diaspora*: tunnels through mathematics where every step can be checked.
 
+The short version of the story is on Morgan's blog: [The Truth Mines](https://usize.github.io/blog/2026/december/the-truth-mines).
+
 ## The result so far
 
 **A graph with 624 vertices, maximum degree 3 and diameter 9.** The [table of largest known
@@ -18,7 +20,7 @@ larger.
 
 | start here | what it is |
 |---|---|
-| `docs/` (served by GitHub Pages) | An interactive explainer in two voices, plain language and for mathematicians. It rebuilds the graph from its 20 rules and checks it in your browser. |
+| [The explainer](https://usize.github.io/truth-mines/docs/) (`docs/`) | An interactive explainer in two voices, plain language and for mathematicians. It rebuilds the graph from its 20 rules and checks it in your browser. |
 | `degree-diameter/results/d3_k9_n624/` | The result on one page: construction, files, how to check it, what was done to test whether it is new. |
 | `degree-diameter/NOTES.md` | The lab notebook, written as the work happened, dead ends included. Its first section tells the whole story as a 16-row table. |
 | `COSTS.md` | What the day cost in tokens, at list prices. |
