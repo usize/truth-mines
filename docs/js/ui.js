@@ -310,7 +310,7 @@
     ["55 families, longer runs on the best", "4 to 14 short, and the 4 proved best for its layout", "stop guessing", ""],
     ["Measure the symmetry of the 2008 record itself", "10 groups of 60, over one particular position system", "search in that family", "turn"],
     ["Calibrate: rebuild the old record from scratch", "3 of 8 runs build a 600-node network, the fastest in 14 seconds", "try its relatives above 600", "turn"],
-    ["26 relatives, 612 to 640 nodes", "one is <span class='score'>2 short</span> at 624 after 300 seconds", "give it 8 runs", ""],
+    ["21 relatives, 612 to 640 nodes", "one is <span class='score'>2 short</span> at 624 after 300 seconds", "give it 8 runs", ""],
     ["8 runs of 9 minutes", "3 of 8 reach <span class='score'>zero</span>: 624 nodes, three links, nine hops", "verify, rebuild, write up", "win"]
   ];
   (function () {

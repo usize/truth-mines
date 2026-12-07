@@ -49,7 +49,7 @@ The outer loop so far, one row per step (details and exact commands are in the l
 | 11 | sweep 55 group families, longer runs on the best | 4 to 14 short, and the 4 is proved optimal for its wiring | stop guessing families |
 | 12 | measure the symmetry of the 2008 record graph itself | 10 classes of 60: a 10-vertex base over a specific group of order 60 | try my climber in that family |
 | 13 | calibration in the record's family | 3 of 8 seeds rebuild a 600-vertex record-size graph from scratch (14 s) | relatives of that group, above 600 |
-| 14 | 26 relatives of that group at 612 to 640 vertices | one of them is 2 short at 624 vertices after 300 s | put 8 seeds on it |
+| 14 | 21 relatives of that group at 612 to 640 vertices | one of them is 2 short at 624 vertices after 300 s | put 8 seeds on it |
 | 15 | 8 seeds, 9 CPU-minutes each | **3 of 8 find a 624-vertex graph of degree 3, diameter 9. Published record: 600 (2008)** | verify three ways, rebuild from a standalone script, write it up |
 
 Dead ends worth showing, because the score killed them quickly: a tie-breaker term in the score
@@ -341,7 +341,7 @@ five ended 1 or 2 short. Twenty minutes earlier my best families were 4 to 14 sh
 sizes. Lesson for the video: **when the climb stalls, look at what the current champion is made
 of.** One measurement of the incumbent was worth more than the previous hour of sweeps.
 
-**G3, 11:19.** 26 relatives of that group (dicyclic and near-dicyclic groups of order 44 to 68 with
+**G3, 11:19.** 21 relatives of that group (dicyclic and near-dicyclic groups of order 44 to 68 with
 9 to 14 base vertices, 612 to 640 vertices), plus other groups of order 60 at exactly 600 to learn
 whether it is the group or the size that makes 600 easy.
 Result (G3, 11:19 to 11:40):
