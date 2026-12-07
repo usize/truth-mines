@@ -53,3 +53,8 @@ python3 results/d3_k9_n624/construct.py > rebuilt.edges      # the graph again, 
 ```
 
 Or open the explainer page and press "Check it in this browser".
+
+## License
+
+The code and the graphs are [Apache 2.0](LICENSE). The writing (the READMEs, the notebook and the explainer) is
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit Morgan Foster and link to this repository.
