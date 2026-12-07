@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A graph with 624 vertices | The Truth Mines</title>
-<meta name="description" content="A graph with 624 vertices, degree 3 and diameter 9, where the table of largest known graphs has said 600 since 2008: what it is, how it was found, and how to check it in your browser.">
+<meta name="description" content="A graph with 624 vertices, degree 3 and diameter 9, where the table of largest known graphs had said 600 since 2008: what it is, how it was found, and how to check it in your browser.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,10 +25,10 @@
   <p class="kicker">Degree 3, diameter 9</p>
   <h1>A graph with 624&nbsp;vertices</h1>
   <p class="lede plain">A network where every node has three links and any node reaches any other in at most nine hops. Since 2008 the largest one anyone had shown had 600 nodes. This one has 624, and your browser can check it.</p>
-  <p class="lede adv">A cubic graph of order 624 and diameter 9, a lift of a 13-vertex base graph over the group Z<sub>3</sub>&nbsp;&#8906;&nbsp;Z<sub>16</sub>. The table of largest known (&Delta;,&nbsp;D)-graphs has listed 600 for (3,&nbsp;9) since January 2008.</p>
+  <p class="lede adv">A cubic graph of order 624 and diameter 9, a lift of a 13-vertex base graph over the group Z<sub>3</sub>&nbsp;&#8906;&nbsp;Z<sub>16</sub>. The table of largest known (&Delta;,&nbsp;D)-graphs had listed 600 for (3,&nbsp;9) since January 2008.</p>
   <div class="status">
-    <strong>Status on 17 November 2026: a claim.</strong>
-    The graph has been checked by five independent programs, and by a sixth on this page. A search of public sources found nothing larger. It becomes a record when the keeper of the table has checked it, and it has not been submitted yet.
+    <strong>Status on 7 December 2026: confirmed.</strong>
+    Francesc Comellas, who keeps <a href="https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diameter.html">the table of records</a>, has verified the graph independently and added it. It had already been checked by five independent programs, and by a sixth on this page.
   </div>
   <p class="byline">Found on 17 November 2026 by a computer search run by Morgan Foster with Claude. The method, the code and the full lab notebook are in <span data-repo-path="">the repository</span>.</p>
 </section>
@@ -46,7 +46,7 @@
   <div class="adv">
     <p>Let n(&Delta;,&nbsp;D) be the largest order of a graph with maximum degree &Delta; and diameter D. Counting vertices by distance from a fixed vertex gives the Moore bound</p>
     <p class="formula">n(&Delta;, D) &le; 1 + &Delta; + &Delta;(&Delta;&minus;1) + &hellip; + &Delta;(&Delta;&minus;1)<sup>D&minus;1</sup> = 1 + &Delta; ((&Delta;&minus;1)<sup>D</sup> &minus; 1) / (&Delta;&minus;2).</p>
-    <p>For D &ge; 2 and &Delta; &ge; 3 it is attained only by the Petersen graph, the Hoffman&ndash;Singleton graph and possibly a graph of degree 57 (Hoffman and Singleton; Bannai and Ito; Damerell). For (3,&nbsp;9) the bound is 1534, and results excluding small defects are reported to lower the proved bound to 1528. Lower bounds are record graphs, collected in <a href="https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diameter.html">a table kept by Francesc Comellas</a> and mirrored on <a href="https://en.wikipedia.org/wiki/Table_of_the_largest_known_graphs_of_a_given_diameter_and_maximal_degree">Wikipedia</a>. Of its 126 cells, seven are known to be optimal. For (3,&nbsp;9) the entry is 600: a voltage graph found by Geoffrey Exoo, communicated on 28 January 2008. The claim here is n(3,&nbsp;9) &ge; 624.</p>
+    <p>For D &ge; 2 and &Delta; &ge; 3 it is attained only by the Petersen graph, the Hoffman&ndash;Singleton graph and possibly a graph of degree 57 (Hoffman and Singleton; Bannai and Ito; Damerell). For (3,&nbsp;9) the bound is 1534, and results excluding small defects are reported to lower the proved bound to 1528. Lower bounds are record graphs, collected in <a href="https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diameter.html">a table kept by Francesc Comellas</a> and mirrored on <a href="https://en.wikipedia.org/wiki/Table_of_the_largest_known_graphs_of_a_given_diameter_and_maximal_degree">Wikipedia</a>. Of its 126 cells, seven are known to be optimal. For (3,&nbsp;9) the entry was 600 until 7 December 2026: a voltage graph found by Geoffrey Exoo, communicated on 28 January 2008. The result here is n(3,&nbsp;9) &ge; 624.</p>
   </div>
 
   <figure class="widget" id="moore">
@@ -275,7 +275,7 @@
     <li>The graph has been rebuilt from the 20 rules alone by a separate script, and by this page: the edges are identical to the file the search wrote.</li>
     <li>Three runs from different random starts found it, and all three found the same graph.</li>
   </ul>
-  <p>Whether it is new is a different kind of question, and the answer can only be &ldquo;as far as anyone can see&rdquo;. On 17 November 2026 the keeper&rsquo;s table showed 600 in the morning and again in the afternoon. A separate search that day tried to refute the claim and could not: nothing larger appears in the table&rsquo;s contributor lists, in Wikipedia&rsquo;s copy, in the public repositories of that year&rsquo;s other contributors, on Exoo&rsquo;s own pages, in the complete lists of highly symmetric cubic graphs (largest of diameter at most 9: 546 vertices), or on arXiv, Zenodo and GitHub. What a public search cannot see is anybody&rsquo;s inbox.</p>
+  <p>Whether it is new is a different kind of question, and the answer can only be &ldquo;as far as anyone can see&rdquo;. On 17 November 2026 the keeper&rsquo;s table showed 600 in the morning and again in the afternoon. A separate search that day tried to refute the claim and could not: nothing larger appears in the table&rsquo;s contributor lists, in Wikipedia&rsquo;s copy, in the public repositories of that year&rsquo;s other contributors, on Exoo&rsquo;s own pages, in the complete lists of highly symmetric cubic graphs (largest of diameter at most 9: 546 vertices), or on arXiv, Zenodo and GitHub. What a public search cannot see is anybody&rsquo;s inbox. The keeper of the table can see his own, and on 7 December 2026 he confirmed the graph and changed the entry to 624.</p>
 </section>
 
 <!-- 7 ------------------------------------------------------------------------------------------- -->
@@ -285,7 +285,7 @@
     <div>
       <h3>It is</h3>
       <ul>
-        <li>a new entry, if confirmed, in the standard table for a well-known open problem;</li>
+        <li>a new entry in the standard table for a well-known open problem;</li>
         <li>in a cell that had not moved since 2008, through a year in which most of the table did;</li>
         <li>a modest gain: 24 vertices, 4 percent;</li>
         <li>reproducible from a page of numbers.</li>
@@ -338,7 +338,7 @@ print(nx.diameter(G))                                 # 9</code></pre>
 
 <footer class="wrap foot">
   <p>The Truth Mines is named after the place in Greg Egan&rsquo;s <cite>Diaspora</cite> where mathematics is a landscape of tunnels and every step can be checked.</p>
-  <p class="small">The 600-vertex record is Geoffrey Exoo&rsquo;s. The table of records is kept by Francesc Comellas. This page uses no outside scripts, fonts or trackers.</p>
+  <p class="small">The earlier, 600-vertex record is Geoffrey Exoo&rsquo;s. The table of records is kept by Francesc Comellas. This page uses no outside scripts, fonts or trackers.</p>
 </footer>
 
 <script src="js/core.js"></script>

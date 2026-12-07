@@ -4,9 +4,9 @@ Found 2026-11-17 (11:46 PST) in this repository. The table of largest known grap
 degree 3, diameter 9 when we checked it that day at 11:46 PST (entry by G. Exoo, communicated 28 January
 2008). The Moore bound for this cell is 1534.
 
-**Status: verified here five ways (three checkers of our own, and two outside libraries), not yet
-submitted to the record keeper.** Until Francesc Comellas (who maintains the table) has checked it,
-treat it as a claim.
+**Status: confirmed.** Verified here five ways (three checkers of our own, and two outside libraries), then
+independently by Francesc Comellas, who maintains [the table](https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diameter.html).
+He updated the (3,9) entry to 624 on 7 December 2026.
 
 ## The graph
 

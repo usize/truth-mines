@@ -7,12 +7,14 @@ that cannot be argued with, keep what helped, change what did not. The name is f
 
 ## The result so far
 
-**A graph with 624 vertices, maximum degree 3 and diameter 9.** The table of largest known graphs has
+**A graph with 624 vertices, maximum degree 3 and diameter 9.** The [table of largest known
+graphs](https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diameter.html) had
 listed 600 for that degree and diameter since January 2008 (G. Exoo).
 
-Status on 17 November 2026: **a claim.** The graph has been checked by five independent programs (three
-written for this project, plus NetworkX and igraph), and a search of public sources found nothing larger.
-It becomes a record when the keeper of the table has checked it.
+Status on 7 December 2026: **confirmed, and in the table.** Francesc Comellas, who keeps the table, verified
+the graph independently and updated the entry. Before that, the graph had been checked by five independent programs
+(three written for this project, plus NetworkX and igraph), and a search of public sources had found nothing
+larger.
 
 | start here | what it is |
 |---|---|

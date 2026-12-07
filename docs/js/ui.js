@@ -62,7 +62,7 @@
     var d = +$("moore-d").value, k = +$("moore-k").value, layers = TM.mooreLayers(d, k), total = TM.mooreBound(d, k);
     $("moore-d-out").textContent = d; $("moore-k-out").textContent = k;
     var txt = "At most <span class='big'>" + fmt(total) + "</span> nodes: " + layers.slice(0, 5).join(" + ") + (layers.length > 5 ? " + …" : "") + ".";
-    if (d === 3) txt += " Largest known: <b>" + fmt(KNOWN3[k]) + "</b>" + (k === 9 ? ", and <b class='warm'>624</b> claimed here." : ".");
+    if (d === 3) txt += " Largest known: <b>" + fmt(KNOWN3[k]) + "</b>" + (k === 9 ? " until December 2026, now <b class='warm'>624</b>, the graph on this page." : ".");
     $("moore-result").innerHTML = txt;
     bars($("moore-bars"), layers, d === 3 && k === 9 ? layersFrom(0) : null);
   }
