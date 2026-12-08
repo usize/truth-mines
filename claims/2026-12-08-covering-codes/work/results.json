@@ -1,0 +1,200 @@
+{
+ "6,7,3": {
+  "q": 6,
+  "n": 7,
+  "R": 3,
+  "M": 216,
+  "file": "codes/K6_7_3_M216.txt",
+  "r": 5,
+  "K": 6,
+  "keri_lb": 70,
+  "keri_ub": 246,
+  "keri_key": "e",
+  "marosi": 227,
+  "prev": 227,
+  "others": [
+   "patzdorf:published",
+   227
+  ]
+ },
+ "6,8,3": {
+  "q": 6,
+  "n": 8,
+  "R": 3,
+  "M": 864,
+  "file": "codes/K6_8_3_M864.txt",
+  "r": 5,
+  "K": 4,
+  "keri_lb": 246,
+  "keri_ub": 1080,
+  "keri_key": "f",
+  "marosi": 1005,
+  "prev": 1005,
+  "others": [
+   "patzdorf:published",
+   1005
+  ]
+ },
+ "6,9,4": {
+  "q": 6,
+  "n": 9,
+  "R": 4,
+  "M": 648,
+  "file": "codes/K6_9_4_M648.txt",
+  "r": 6,
+  "K": 3,
+  "keri_lb": 136,
+  "keri_ub": 738,
+  "keri_key": "f",
+  "marosi": 660,
+  "prev": 660,
+  "others": [
+   "patzdorf:published",
+   660
+  ]
+ },
+ "6,10,4": {
+  "q": 6,
+  "n": 10,
+  "R": 4,
+  "M": 2592,
+  "file": "codes/K6_10_4_M2592.txt",
+  "r": 6,
+  "K": 2,
+  "keri_lb": 417,
+  "keri_ub": 2952,
+  "keri_key": "f",
+  "marosi": 2751,
+  "prev": 2751,
+  "others": [
+   "patzdorf:published",
+   2751
+  ]
+ },
+ "6,8,4": {
+  "q": 6,
+  "n": 8,
+  "R": 4,
+  "M": 144,
+  "file": "codes/K6_8_4_M144.txt",
+  "r": 6,
+  "K": 4,
+  "keri_lb": 46,
+  "keri_ub": 216,
+  "keri_key": "e",
+  "marosi": 166,
+  "prev": 166,
+  "others": [
+   "patzdorf:published",
+   166
+  ]
+ },
+ "6,10,5": {
+  "q": 6,
+  "n": 10,
+  "R": 5,
+  "M": 432,
+  "file": "codes/K6_10_5_M432.txt",
+  "r": 7,
+  "K": 2,
+  "keri_lb": 83,
+  "keri_ub": 615,
+  "keri_key": "f",
+  "marosi": 484,
+  "prev": 484,
+  "others": [
+   "patzdorf:published",
+   484
+  ]
+ },
+ "6,9,3": {
+  "q": 6,
+  "n": 9,
+  "R": 3,
+  "M": 3888,
+  "file": "codes/K6_9_3_M3888.txt",
+  "r": 5,
+  "K": 3,
+  "keri_lb": 921,
+  "keri_ub": 4752,
+  "keri_key": "f",
+  "marosi": null,
+  "others": [
+   "patzdorf:published",
+   4752
+  ],
+  "prev": 4752
+ },
+ "6,9,5": {
+  "q": 6,
+  "n": 9,
+  "R": 5,
+  "M": 108,
+  "file": "codes/K6_9_5_M108.txt",
+  "r": 7,
+  "K": 3,
+  "keri_lb": 32,
+  "keri_ub": 144,
+  "keri_key": "j",
+  "marosi": 119,
+  "others": [
+   "patzdorf:published",
+   119
+  ],
+  "prev": 119
+ },
+ "14,7,2": {
+  "q": 14,
+  "n": 7,
+  "R": 2,
+  "M": 76832,
+  "file": "codes/K14_7_2_M76832.txt",
+  "r": 3,
+  "K": 2,
+  "keri_lb": 29273,
+  "keri_ub": 78934,
+  "keri_key": "q",
+  "marosi": null,
+  "others": [
+   "patzdorf:published",
+   78934
+  ],
+  "prev": 78934
+ },
+ "15,6,2": {
+  "q": 15,
+  "n": 6,
+  "R": 2,
+  "M": 10125,
+  "file": "codes/K15_6_2_M10125.txt",
+  "r": 3,
+  "K": 3,
+  "keri_lb": 3812,
+  "keri_ub": 10625,
+  "keri_key": "j",
+  "marosi": null,
+  "others": [
+   "patzdorf:published",
+   10625
+  ],
+  "prev": 10625
+ },
+ "10,8,3": {
+  "q": 10,
+  "n": 8,
+  "R": 3,
+  "M": 10000,
+  "file": "codes/K10_8_3_M10000.txt",
+  "r": 9,
+  "K": 2,
+  "keri_lb": 2415,
+  "keri_ub": 11968,
+  "keri_key": "f",
+  "marosi": null,
+  "others": [
+   "patzdorf:published",
+   11968
+  ],
+  "prev": 11968
+ }
+}

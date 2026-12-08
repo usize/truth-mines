@@ -9,12 +9,13 @@ Each claim still has to pass a checker we write ourselves, a separate search for
 | [Ramsey numbers of C4 versus K(2,n)](2026-12-08-ramsey-c4-k2n/): R(C4, K(2,19)) = 29, and the same for n = q² − q − 1, q an odd prime power, q ≥ 5 | 2026-12-08 | The 13 graphs pass a second checker. Whether it's new is not settled. The most relevant paper we haven't been able to read is J. Dybizbański, "On some Ramsey numbers of C4 versus K2,n" (2013) |
 | [Zarankiewicz numbers z(m,n;3,3)](2026-12-08-zarankiewicz-3-3/): 25 better lower bounds, two of which meet a published upper bound | 2026-12-08 | The 25 matrices pass a second checker. Whether they're new is not settled. Most of the earlier values were read from an image of a table, and haven't been read again yet |
 | [Linear codes over GF(3), GF(4) and GF(5)](2026-12-08-linear-codes/): 61 entries in the table of best known codes, each up by one. 36 of the codes carry the rest | 2026-12-08 | Passes the model's own checker. We haven't run ours yet. Whether they're new is not settled, and others are posting results for this table daily |
+| [Covering codes K_q(n,R)](2026-12-08-covering-codes/): 11 smaller codes than the published ones, for alphabets of 6, 10, 14 and 15 symbols | 2026-12-08 | Passes the model's own checker. One of the 11, K_6(7,3), also passes a second one. Whether they're new is not settled. The model withdrew five more after finding that others had matched or beaten them |
 
-`CLAIM.md` and `PROOF.md` in each folder are the model's own words, unedited. Its working programs, notes and logs are in `work/`. Papers it downloaded are left out.
+`CLAIM.md` and `PROOF.md` in each folder are the model's own words, unedited. Its working programs, notes and logs are in `work/`. Papers and tables it downloaded are left out, and so are some large logs.
 
 ## Sealed claims
 
-Some models were still working when these fingerprints (SHA-256) were posted. Each is of a file holding one model's claim as it stood at that time. We publish the files when the work ends, so that anyone can check that they match. Those out so far are in [`sealed/`](sealed/): 3b to 3e, earlier versions of the linear codes claim. A claim can change or be withdrawn before then.
+All the models have now finished. Some were still working when these fingerprints (SHA-256) were posted. Each is of a file holding one model's claim as it stood at that time. We publish the files when the work ends, so that anyone can check that they match. Those out so far are in [`sealed/`](sealed/): 2b to 2d are earlier versions of the covering codes claim, and 3b to 3e of the linear codes claim. The three from 9:56 aren't out yet. Claims changed during the day, and some results were withdrawn, so use the folders above for the final versions.
 
 Sealed 2026-12-08, 9:56 Pacific. The first is an earlier version of the Zarankiewicz claim above:
 
