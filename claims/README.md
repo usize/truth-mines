@@ -7,17 +7,27 @@ Each claim still has to pass a checker we write ourselves, a separate search for
 | Claim | Found | Status |
 |---|---|---|
 | [Ramsey numbers of C4 versus K(2,n)](2026-12-08-ramsey-c4-k2n/): R(C4, K(2,19)) = 29, and the same for n = q² − q − 1, q an odd prime power, q ≥ 5 | 2026-12-08 | The 13 graphs pass a second checker. Whether it's new is not settled. The most relevant paper we haven't been able to read is J. Dybizbański, "On some Ramsey numbers of C4 versus K2,n" (2013) |
+| [Zarankiewicz numbers z(m,n;3,3)](2026-12-08-zarankiewicz-3-3/): 25 better lower bounds, two of which meet a published upper bound | 2026-12-08 | The 25 matrices pass a second checker. Whether they're new is not settled. Most of the earlier values were read from an image of a table, and haven't been read again yet |
 
 `CLAIM.md` and `PROOF.md` in each folder are the model's own words, unedited. Its working programs, notes and logs are in `work/`. Papers it downloaded are left out.
 
 ## Sealed claims
 
-Three more models were still working when this was posted. Their claims so far are in the files with these SHA-256 fingerprints. We'll publish the files when the work ends, so that anyone can check that they match.
+Some models were still working when these fingerprints (SHA-256) were posted. Each is of a file holding one model's claim as it stood at that time. We'll publish the files when the work ends, so that anyone can check that they match. A claim can change or be withdrawn before then.
+
+Sealed 2026-12-08, 9:56 Pacific. The first is an earlier version of the Zarankiewicz claim above:
 
 ```
 80fb4172547d06904fa4b94fcaef816be2eaa65e50546c2971f8a274562f7e03  sealed-1.tar.gz
 ab27e1e45b2a1eba42b4425cf1b220c32d5e99265027dc8bd3f50a3eec48571a  sealed-2.tar.gz
 dd57aed1f5cfc2b41cd28ff6edbc7669a6f56f6894f3d4d8e96e7cdbaae1c01a  sealed-3.tar.gz
+```
+
+Sealed 2026-12-08, 10:41 Pacific. Later versions of the second and third:
+
+```
+22a97f82691cfc9c33d37c68f1cf2db2878964af59b445ef6a8234346893d9db  sealed-2b.tar.gz
+56af5f699cdce3cc5f8ed2e253045c1d8c8ab46d60d297603beb37d4a1f85886  sealed-3b.tar.gz
 ```
 
 ## Who did this

@@ -1,0 +1,36 @@
+9 23 best 103 previous record 103 gain 0 | LLM 2605.01120 Fig.2
+10 20 best 102 previous record 99 gain 3 | LLM 2605.01120 Fig.2
+10 21 best 106 previous record 106 gain 0 | LLM 2605.01120 Fig.2
+10 22 best 110 previous record 110 gain 0 | LLM 2605.01120 Fig.2
+10 23 best 112 previous record 112 gain 0 | LLM 2605.01120 Fig.2
+11 18 best 101 previous record 97 gain 4 | LLM 2605.01120 Fig.2
+11 19 best 106 previous record 102 gain 4 | LLM 2605.01120 Fig.2
+11 20 best 111 previous record 111 gain 0 | LLM 2605.01120 Fig.2
+11 23 best 123 previous record 118 gain 5 | LLM 2605.01120 Fig.2
+12 17 best 103 previous record 103 gain 0 | Collins et al. arXiv:1604.01257 (exact, starred)
+12 19 best 114 previous record 114 gain 0 | Afrasyab arXiv:2608.08154 (exact 6n)
+12 20 best 120 previous record 120 gain 0 | Afrasyab arXiv:2608.08154 (exact 6n)
+12 21 best 126 previous record 126 gain 0 | Afrasyab arXiv:2608.08154 (exact 6n)
+12 23 best 134 previous record 125 gain 9 | LLM 2605.01120 Fig.2
+13 19 best 120 previous record 118 gain 2 | Saurabh arXiv:2608.26603
+13 20 best 125 previous record 119 gain 6 | LLM 2605.01120 Fig.2
+13 21 best 131 previous record 127 gain 4 | LLM 2605.01120 Fig.2
+13 22 best 137 previous record 137 gain 0 | Afrasyab arXiv:2608.08154 (exact)
+13 23 best 140 previous record 135 gain 5 | LLM 2605.01120 Fig.2
+14 19 best 127 previous record 126 gain 1 | Saurabh arXiv:2608.26603
+14 20 best 131 previous record 126 gain 5 | Saurabh arXiv:2608.26603
+14 21 best 136 previous record 131 gain 5 | LLM 2605.01120 Fig.2
+14 22 best 142 previous record 137 gain 5 | LLM 2605.01120 Fig.2
+14 23 best 146 previous record 138 gain 8 | LLM 2605.01120 Fig.2
+15 19 best 136 previous record 132 gain 4 | LLM 2605.01120 Fig.2
+15 20 best 139 previous record 138 gain 1 | LLM 2605.01120 Fig.2
+15 21 best 144 previous record 139 gain 5 | LLM 2605.01120 Fig.2
+15 22 best 148 previous record 143 gain 5 | LLM 2605.01120 Fig.2
+15 23 best 152 previous record 149 gain 3 | LLM 2605.01120 Fig.2
+16 17 best 132 previous record 132 gain 0 | Afrasyab arXiv:2608.08154 (lower witness)
+16 18 best 137 previous record 136 gain 1 | Saurabh arXiv:2608.26603
+16 19 best 142 previous record 136 gain 6 | Saurabh arXiv:2608.26603
+16 20 best 147 previous record 146 gain 1 | LLM 2605.01120 Fig.2
+16 21 best 152 previous record 147 gain 5 | LLM 2605.01120 Fig.2
+16 22 best 156 previous record 149 gain 7 | LLM 2605.01120 Fig.2
+16 23 best 161 previous record 158 gain 3 | LLM 2605.01120 Fig.2
