@@ -1,0 +1,13 @@
+== 9 4
+V 91 N 87 n 70 pairs needing reduction 4095
+abs 10 nonabs 81
+done 234960 combos 3.715824842453003 found []
+== 9 5
+V 91 N 86 n 69 pairs needing reduction 4095
+abs 10 nonabs 81
+done 5110380 combos 94.03423070907593 found []
+== 11 4
+V 133 N 129 n 108 pairs needing reduction 8778
+abs 12 nonabs 121
+done 749320 combos 23.646843433380127 found []
+== 11 5

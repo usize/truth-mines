@@ -1,0 +1,14 @@
+# file  n   (claim: the graph in `file` has N vertices, no C4, and its complement has no K_{2,n};  hence R(C4,K_{2,n}) >= N+1)
+graphs/q11_n109_N130.txt 109
+graphs/q13_n155_N180.txt 155
+graphs/q17_n271_N304.txt 271
+graphs/q19_n341_N378.txt 341
+graphs/q23_n505_N550.txt 505
+graphs/q25_n599_N648.txt 599
+graphs/q27_n701_N754.txt 701
+graphs/q29_n811_N868.txt 811
+graphs/q31_n929_N990.txt 929
+graphs/q5_n19_N28.txt 19
+graphs/q7_n41_N54.txt 41
+graphs/q9_n71_N88.txt 71
+graphs/sa_n19_N28.txt 19

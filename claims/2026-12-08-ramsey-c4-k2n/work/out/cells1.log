@@ -1,0 +1,11 @@
+xargs: warning: options --max-lines and --replace/-I/-i are mutually exclusive, ignoring previous --max-lines value
+none 10 6 28
+none 8 5 22
+none 10 6 27
+none 10 7 30
+none 10 7 29
+none 11 3 22
+none 11 5 28
+none 11 6 29
+none 11 4 25
+none 11 7 33
