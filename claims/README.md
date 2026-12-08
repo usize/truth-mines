@@ -37,6 +37,13 @@ a3f3d9fd6d8a4a221e2eddc3081aec5d9dd52f17502a7ee8f0ff3ced88a88c37  sealed-2c.tar.
 5f80b4d705beb95891c060bcb0d3c2b7ea370c3433d20ad4fdd8ea4b7ea1413e  sealed-3c.tar.gz
 ```
 
+Sealed 2026-12-08, 12:47 Pacific. Later versions again:
+
+```
+50b367fbb52fe6d588b8a2c25712fed4c6e7de8118d648a020133b576711024e  sealed-2d.tar.gz
+f6bfde9eaa36a42e9102dfd3fe6a8b6b422d3ce38730dbcb8f7e15f1966dc83e  sealed-3d.tar.gz
+```
+
 ## Who did this
 
 Morgan Foster started the runs and works at Anthropic, which makes Claude. Claude also helped build the setup and is helping to check the claims.
