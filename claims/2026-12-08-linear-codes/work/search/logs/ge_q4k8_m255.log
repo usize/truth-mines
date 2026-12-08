@@ -1,0 +1,7 @@
+BASE q=4 k=8 n0=255 lam=1 d0=176 A_d0=255(proj) lb[n0]=179 line=16 cand_s=0..3 maxm=3 (0.0s) h=213011111  ext_mu=0
+  s=3 n=252 target=177 marg=3 words=255 best_cost=783 steps=5237
+BASE q=4 k=8 n0=255 lam=1 d0=176 A_d0=1020(proj) lb[n0]=179 line=28 cand_s=0..3 maxm=3 (0.0s) h=121330111  ext_mu=0
+  s=3 n=252 target=177 marg=3 words=1020 best_cost=3132 steps=592
+BASE q=4 k=8 n0=255 lam=1 d0=176 A_d0=1020(proj) lb[n0]=179 line=32 cand_s=0..3 maxm=3 (0.0s) h=202302311  ext_mu=0
+  s=3 n=252 target=177 marg=3 words=1020 best_cost=3132 steps=544
+DONE hits=0 skipped=62 dups=7

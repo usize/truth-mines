@@ -1,0 +1,6 @@
+BASE q=5 k=10 n0=125 lam=0 d0=90 A_d0=131750(proj) lb[n0]=90 line=0 cand_s=0..39 maxm=3 (0.3s) h=00000000000 ext/q5k10_m124l1_10323211031_x3.txt
+  s=39 n=86 target=55 marg=3 words=131750 best_cost=2 steps=199978
+  s=34 n=91 target=59 marg=2 words=131750 best_cost=2 steps=194419
+  s=28 n=97 target=64 marg=1 words=131750 best_cost=5 steps=15338
+  s=21 n=104 target=70 marg=0 words=131750 best_cost=14 steps=11114
+DONE hits=0 skipped=0 dups=0

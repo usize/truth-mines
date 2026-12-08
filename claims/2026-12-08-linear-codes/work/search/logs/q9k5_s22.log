@@ -1,0 +1,18 @@
+INSTANCE q=9 k=5 m=60 lam=1 R=175 nroots=2 dmin_block=36 h=415051
+  n=120 ell=2 var=-1 delta=0 target=101 best_cost=62
+  n=121 ell=2 var=2 delta=1 target=102 best_cost=68
+  n=122 ell=2 var=2 delta=2 target=103 best_cost=84
+  n=123 ell=2 var=2 delta=3 target=104 best_cost=100
+  n=121 ell=2 var=4 delta=1 target=102 best_cost=65
+  n=122 ell=2 var=4 delta=2 target=103 best_cost=68
+  n=123 ell=2 var=4 delta=3 target=104 best_cost=73
+INSTANCE q=9 k=5 m=40 lam=1 R=213 nroots=3 dmin_block=24 h=655151
+  n=80 ell=2 var=-1 delta=0 target=66 best_cost=38
+  n=81 ell=2 var=2 delta=1 target=67 best_cost=47
+  n=82 ell=2 var=2 delta=2 target=68 best_cost=52
+  n=83 ell=2 var=2 delta=3 target=69 best_cost=56
+  n=81 ell=2 var=3 delta=1 target=67 best_cost=39
+  n=82 ell=2 var=3 delta=2 target=68 best_cost=40
+  n=83 ell=2 var=3 delta=3 target=69 best_cost=45
+  n=81 ell=2 var=4 delta=1 target=67 best_cost=47
+  n=82 ell=2 var=4 delta=2 target=68 best_cost=52

@@ -1,0 +1,23 @@
+BASE q=4 k=7 n0=255 lam=1 d0=187 A_d0=2820(proj) lb[n0]=187 line=0 cand_s=0..73 maxm=14 (0.0s) h=30301001  ext_mu=0
+  s=73 n=182 target=129 marg=14 words=4180 best_cost=181 steps=4768
+  s=68 n=187 target=133 marg=13 words=4180 best_cost=242 steps=3760
+  s=67 n=188 target=133 marg=12 words=4180 best_cost=82 steps=7056
+  s=62 n=193 target=137 marg=11 words=4180 best_cost=110 steps=7200
+  s=57 n=198 target=141 marg=10 words=4180 best_cost=145 steps=6400
+  s=56 n=199 target=141 marg=9 words=4180 best_cost=31 steps=103040
+  s=51 n=204 target=145 marg=8 words=4180 best_cost=43 steps=89869
+  s=46 n=209 target=149 marg=7 words=4180 best_cost=57 steps=78598
+  s=45 n=210 target=149 marg=6 words=4180 best_cost=4 steps=165481
+  s=40 n=215 target=153 marg=5 words=4180 best_cost=6 steps=152454
+  s=35 n=220 target=157 marg=4 words=4095 best_cost=8 steps=143193
+  s=30 n=225 target=161 marg=3 words=3840 best_cost=7 steps=138067
+  s=27 n=228 target=163 marg=2 words=3840 best_cost=0 steps=74
+FOUND found4/q4_n228_k7_d163_punct_n0255_196958.txt
+  s=26 n=229 target=164 marg=2 words=3840 best_cost=0 steps=391750
+FOUND found4/q4_n229_k7_d164_punct_n0255_837738.txt
+  s=25 n=230 target=165 marg=2 words=3840 best_cost=6 steps=137951
+  s=20 n=235 target=169 marg=1 words=3840 best_cost=0 steps=477486
+FOUND found4/q4_n235_k7_d169_punct_n0255_859585.txt
+  s=19 n=236 target=170 marg=1 words=3840 best_cost=11 steps=110943
+  s=12 n=243 target=176 marg=0 words=2820 best_cost=6 steps=76235
+DONE hits=3 skipped=0 dups=0

@@ -1,0 +1,13 @@
+BASE q=5 k=8 n0=126 lam=2 d0=95 A_d0=31500(proj) lb[n0]=-1 line=4 cand_s=3..39 maxm=3 (0.0s) h=120334041
+  s=39 n=87 target=60 marg=3 words=31500 best_cost=11 steps=7808
+  s=35 n=91 target=63 marg=2 words=31500 best_cost=0 steps=76725
+FOUND found3/q5_n91_k8_d63_punct_n0126_902468.txt
+  s=34 n=92 target=64 marg=2 words=31500 best_cost=8 steps=9617
+  s=21 n=105 target=76 marg=1 words=31500 best_cost=372 steps=160
+  s=20 n=106 target=76 marg=0 words=31500 best_cost=11 steps=4416
+BASE q=5 k=8 n0=124 lam=1 d0=93 A_d0=17860(proj) lb[n0]=-1 line=59 cand_s=1..37 maxm=3 (0.0s) h=133113211
+  s=37 n=87 target=60 marg=3 words=31500 best_cost=13 steps=7573
+  s=33 n=91 target=63 marg=2 words=31500 best_cost=1 steps=119480
+  s=19 n=105 target=76 marg=1 words=29640 best_cost=371 steps=272
+  s=18 n=106 target=76 marg=0 words=17860 best_cost=11 steps=6144
+DONE hits=1 skipped=67 dups=0

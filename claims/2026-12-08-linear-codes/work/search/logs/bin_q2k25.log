@@ -1,0 +1,58 @@
+BASE q=2 k=25 n0=255 lam=1 d0=96 A_d0=92820(proj) lb[n0]=100 line=62 cand_s=0..6 maxm=6 (5.5s) h=10100000000101101111011111  ext_mu=0
+  s=6 n=249 target=97 marg=6 words=92820 best_cost=302484 steps=16
+  s=5 n=250 target=97 marg=5 words=92820 best_cost=267540 steps=16
+  s=4 n=251 target=97 marg=4 words=92820 best_cost=232596 steps=16
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=92820(proj) lb[n0]=100 line=63 cand_s=0..6 maxm=6 (5.7s) h=10100000000101101111011111  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=92820 best_cost=267540 steps=16
+  s=5 n=251 target=97 marg=5 words=92820 best_cost=232596 steps=16
+BASE q=2 k=25 n0=255 lam=1 d0=96 A_d0=2295(proj) lb[n0]=100 line=66 cand_s=0..6 maxm=6 (5.5s) h=11001111001010010011101111  ext_mu=0
+  s=6 n=249 target=97 marg=6 words=26775 best_cost=18863 steps=48
+  s=5 n=250 target=97 marg=5 words=16575 best_cost=14975 steps=48
+  s=4 n=251 target=97 marg=4 words=14535 best_cost=11682 steps=64
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=2295(proj) lb[n0]=100 line=67 cand_s=0..6 maxm=6 (5.6s) h=11001111001010010011101111  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=26775 best_cost=15044 steps=48
+  s=5 n=251 target=97 marg=5 words=14535 best_cost=11682 steps=64
+BASE q=2 k=25 n0=255 lam=1 d0=96 A_d0=6630(proj) lb[n0]=100 line=76 cand_s=0..6 maxm=6 (5.6s) h=10000011001101101110010111  ext_mu=0
+  s=6 n=249 target=97 marg=6 words=6630 best_cost=21606 steps=160
+  s=5 n=250 target=97 marg=5 words=6630 best_cost=19110 steps=128
+  s=4 n=251 target=97 marg=4 words=6630 best_cost=16614 steps=144
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=6630(proj) lb[n0]=100 line=77 cand_s=0..6 maxm=6 (6.0s) h=10000011001101101110010111  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=6630 best_cost=19110 steps=144
+  s=5 n=251 target=97 marg=5 words=6630 best_cost=16614 steps=144
+BASE q=2 k=25 n0=255 lam=1 d0=95 A_d0=306(proj) lb[n0]=100 line=90 cand_s=0..5 maxm=6 (5.7s) h=11001101101111101100010101  ext_mu=0
+  s=5 n=250 target=97 marg=6 words=29631 best_cost=29615 steps=48
+  s=4 n=251 target=97 marg=5 words=29631 best_cost=24439 steps=48
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=9231(proj) lb[n0]=100 line=91 cand_s=0..6 maxm=6 (5.4s) h=11001101101111101100010101  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=29631 best_cost=29615 steps=48
+  s=5 n=251 target=97 marg=5 words=29631 best_cost=23889 steps=48
+BASE q=2 k=25 n0=255 lam=1 d0=95 A_d0=255(proj) lb[n0]=100 line=96 cand_s=0..5 maxm=6 (5.6s) h=10010000001100010001001001  ext_mu=0
+  s=5 n=250 target=97 marg=6 words=6120 best_cost=17890 steps=128
+  s=4 n=251 target=97 marg=5 words=6120 best_cost=15587 steps=128
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=6120(proj) lb[n0]=100 line=97 cand_s=0..6 maxm=6 (5.6s) h=10010000001100010001001001  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=6120 best_cost=17890 steps=160
+  s=5 n=251 target=97 marg=5 words=6120 best_cost=15587 steps=144
+BASE q=2 k=25 n0=255 lam=1 d0=95 A_d0=2040(proj) lb[n0]=100 line=104 cand_s=0..5 maxm=6 (5.5s) h=11100001111011101101000001  ext_mu=0
+  s=5 n=250 target=97 marg=6 words=15300 best_cost=19173 steps=48
+  s=4 n=251 target=97 marg=5 words=15300 best_cost=15903 steps=80
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=5100(proj) lb[n0]=100 line=105 cand_s=0..6 maxm=6 (5.7s) h=11100001111011101101000001  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=15300 best_cost=18426 steps=48
+  s=5 n=251 target=97 marg=5 words=15300 best_cost=15404 steps=96
+BASE q=2 k=25 n0=255 lam=1 d0=95 A_d0=51(proj) lb[n0]=100 line=114 cand_s=0..5 maxm=6 (5.6s) h=11001001101101111110011111  ext_mu=0
+  s=5 n=250 target=97 marg=6 words=29886 best_cost=18672 steps=48
+  s=4 n=251 target=97 marg=5 words=29886 best_cost=14661 steps=48
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=5406(proj) lb[n0]=100 line=115 cand_s=0..6 maxm=6 (5.5s) h=11001001101101111110011111  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=29886 best_cost=18672 steps=32
+  s=5 n=251 target=97 marg=5 words=29886 best_cost=14661 steps=48
+BASE q=2 k=25 n0=255 lam=1 d0=95 A_d0=51(proj) lb[n0]=100 line=116 cand_s=0..5 maxm=6 (5.3s) h=11100011100011101111101111  ext_mu=0
+  s=5 n=250 target=97 marg=6 words=19431 best_cost=6875 steps=48
+  s=4 n=251 target=97 marg=5 words=19431 best_cost=4354 steps=64
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=1071(proj) lb[n0]=100 line=117 cand_s=0..6 maxm=6 (5.6s) h=11100011100011101111101111  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=19431 best_cost=6857 steps=48
+  s=5 n=251 target=97 marg=5 words=19431 best_cost=4354 steps=80
+BASE q=2 k=25 n0=255 lam=1 d0=95 A_d0=51(proj) lb[n0]=100 line=120 cand_s=0..5 maxm=6 (5.7s) h=11010000010111110001001111  ext_mu=0
+  s=5 n=250 target=97 marg=6 words=20451 best_cost=9835 steps=48
+  s=4 n=251 target=97 marg=5 words=20451 best_cost=6898 steps=64
+BASE q=2 k=25 n0=256 lam=1 d0=96 A_d0=2091(proj) lb[n0]=100 line=121 cand_s=0..6 maxm=6 (5.2s) h=11010000010111110001001111  ext_mu=1
+  s=6 n=250 target=97 marg=6 words=20451 best_cost=9835 steps=48
+  s=5 n=251 target=97 marg=5 words=20451 best_cost=6898 steps=64
+BASE q=2 k=25 n0=255 lam=1 d0=95 A_d0=306(proj) lb[n0]=100 line=122 cand_s=0..5 maxm=6 (6.0s) h=10011101110001011101111111  ext_mu=0

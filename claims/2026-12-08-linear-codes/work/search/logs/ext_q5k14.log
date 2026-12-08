@@ -1,0 +1,8 @@
+BASE q=5 k=14 n0=105 lam=0 d0=60 A_d0=208(proj) lb[n0]=61 line=0 cand_s=0..8 maxm=3 (136.5s) h=000000000000000 ext/q5k14_m104l1_343432433142031_x1.txt ext_mu=0
+  s=8 n=97 target=56 marg=3 words=5200 best_cost=290 steps=1088
+  s=4 n=101 target=59 marg=2 words=2184 best_cost=368 steps=992
+BASE q=5 k=14 n0=105 lam=0 d0=60 A_d0=208(proj) lb[n0]=61 line=1 cand_s=0..8 maxm=3 (109.2s) h=000000000000000 ext/q5k14_m104l1_343432433142031_x3.txt ext_mu=0
+  s=8 n=97 target=56 marg=3 words=5616 best_cost=290 steps=768
+  s=4 n=101 target=59 marg=2 words=2392 best_cost=368 steps=912
+BASE q=5 k=14 n0=106 lam=0 d0=60 A_d0=208(proj) lb[n0]=62 line=2 cand_s=0..5 maxm=3 (131.4s) h=000000000000000 ext/q5k14_m104l1_343432433142031_x13.txt ext_mu=0
+Terminated

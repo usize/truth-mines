@@ -1,0 +1,8 @@
+BASE q=4 k=15 n0=256 lam=1 d0=172 A_d0=3133440(proj) lb[n0]=172 line=0 cand_s=0..65 maxm=8 (82.0s) h=2210111332231211  ext_mu=1
+  s=43 n=213 target=133 marg=3 words=3133440 best_cost=5 steps=1376
+  s=38 n=218 target=137 marg=2 words=3133440 best_cost=5 steps=1216
+  s=33 n=223 target=141 marg=1 words=3133440 best_cost=1 steps=6000
+  s=27 n=229 target=146 marg=0 words=3133440 best_cost=0 steps=2480
+FOUND found4/q4_n229_k15_d146_punct_n0256_655842.txt
+  s=26 n=230 target=147 marg=0 words=3133440 best_cost=6 steps=1040
+DONE hits=1 skipped=0 dups=0

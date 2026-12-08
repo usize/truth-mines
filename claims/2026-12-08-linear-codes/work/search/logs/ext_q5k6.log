@@ -1,0 +1,17 @@
+BASE q=5 k=6 n0=105 lam=0 d0=77 A_d0=208(proj) lb[n0]=79 line=0 cand_s=0..10 maxm=3 (0.0s) h=0000000 ext/q5k6_m104l1_2422321_x2.txt ext_mu=0
+  s=10 n=95 target=71 marg=3 words=966 best_cost=510 steps=1248
+  s=4 n=101 target=76 marg=2 words=732 best_cost=694 steps=1328
+BASE q=5 k=6 n0=106 lam=0 d0=78 A_d0=208(proj) lb[n0]=80 line=2 cand_s=0..11 maxm=3 (0.0s) h=0000000 ext/q5k6_m104l1_2422321_x24.txt ext_mu=0
+  s=11 n=95 target=71 marg=3 words=966 best_cost=455 steps=1120
+  s=5 n=101 target=76 marg=2 words=966 best_cost=630 steps=1104
+BASE q=5 k=6 n0=105 lam=0 d0=79 A_d0=1044(proj) lb[n0]=79 line=3 cand_s=0..22 maxm=3 (0.0s) h=0000000 ext/q5k6_m104l1_2021401_x1.txt ext_mu=0
+  s=22 n=83 target=61 marg=3 words=1278 best_cost=124 steps=2688
+  s=16 n=89 target=66 marg=2 words=1278 best_cost=184 steps=1984
+  s=10 n=95 target=71 marg=1 words=1278 best_cost=252 steps=1216
+  s=4 n=101 target=76 marg=0 words=1044 best_cost=308 steps=1008
+BASE q=5 k=6 n0=106 lam=0 d0=80 A_d0=1278(proj) lb[n0]=80 line=5 cand_s=0..23 maxm=3 (0.0s) h=0000000 ext/q5k6_m104l1_2021401_x13.txt ext_mu=0
+  s=23 n=83 target=61 marg=3 words=1278 best_cost=112 steps=2192
+  s=17 n=89 target=66 marg=2 words=1278 best_cost=174 steps=1712
+  s=11 n=95 target=71 marg=1 words=1278 best_cost=233 steps=1344
+  s=5 n=101 target=76 marg=0 words=1278 best_cost=277 steps=1008
+DONE hits=0 skipped=0 dups=2

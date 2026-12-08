@@ -1,0 +1,5 @@
+BASE q=7 k=11 n0=81 lam=0 d0=50 A_d0=320(proj) lb[n0]=52 line=3 cand_s=0..4 maxm=3 (24.4s) h=000000000000 ext/q7k11_m80l1_634422331261_x6.txt ext_mu=0
+  s=4 n=77 target=50 marg=3 words=1440 best_cost=1106 steps=1072
+BASE q=7 k=11 n0=81 lam=0 d0=50 A_d0=320(proj) lb[n0]=52 line=4 cand_s=0..4 maxm=3 (24.8s) h=000000000000 ext/q7k11_m80l1_106112220661_x1.txt ext_mu=0
+  s=4 n=77 target=50 marg=3 words=2320 best_cost=1408 steps=528
+DONE hits=0 skipped=3 dups=0

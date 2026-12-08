@@ -1,0 +1,859 @@
+INSTANCE q=7 k=7 m=48 lam=1 R=3049 nroots=1 dmin_block=24 h=41436361
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=30 h=32533041
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3481 nroots=4 dmin_block=14 h=63141421
+  factors=23
+INSTANCE q=7 k=7 m=38 lam=1 R=3625 nroots=1 dmin_block=24 h=64450661
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3715 nroots=3 dmin_block=24 h=53055541
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3329 nroots=3 dmin_block=24 h=45511411
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=24 h=35306511
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2879 nroots=1 dmin_block=24 h=54652011
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2915 nroots=3 dmin_block=18 h=43250061
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5781 nroots=1 dmin_block=12 h=12240361
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3305 nroots=1 dmin_block=28 h=26522211
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2929 nroots=1 dmin_block=24 h=31643401
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3785 nroots=3 dmin_block=24 h=15246111
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=30 h=32431611
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=30 h=56235331
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3351 nroots=4 dmin_block=21 h=45642331
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=30 h=36620061
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2899 nroots=3 dmin_block=24 h=41622231
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3759 nroots=1 dmin_block=24 h=54024621
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2965 nroots=3 dmin_block=24 h=64524411
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=6087 nroots=3 dmin_block=10 h=41220221
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2955 nroots=1 dmin_block=28 h=35154441
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2947 nroots=1 dmin_block=24 h=60623331
+  factors=7
+INSTANCE q=7 k=7 m=38 lam=4 R=3625 nroots=1 dmin_block=23 h=56240331
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=28 h=52220231
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2915 nroots=3 dmin_block=24 h=14644531
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=26 h=35611401
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2901 nroots=3 dmin_block=24 h=33350051
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=6545 nroots=1 dmin_block=10 h=56014261
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=30 h=40161611
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2935 nroots=1 dmin_block=24 h=32455411
+  factors=7
+INSTANCE q=7 k=7 m=32 lam=4 R=4305 nroots=1 dmin_block=14 h=25123511
+  factors=3
+INSTANCE q=7 k=7 m=42 lam=1 R=3319 nroots=3 dmin_block=21 h=33005651
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=33 h=10460461
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2959 nroots=1 dmin_block=28 h=11136551
+  factors=7
+INSTANCE q=7 k=7 m=21 lam=6 R=6593 nroots=3 dmin_block=7 h=20201251
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=28 h=24466221
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=1 dmin_block=24 h=55645651
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3705 nroots=1 dmin_block=18 h=16634101
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2931 nroots=1 dmin_block=24 h=54505451
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5855 nroots=3 dmin_block=10 h=52244031
+  factors=15
+INSTANCE q=7 k=7 m=20 lam=4 R=7857 nroots=1 dmin_block=8 h=25135411
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3705 nroots=1 dmin_block=24 h=63363061
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=24 h=10120301
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2899 nroots=3 dmin_block=24 h=43115331
+  factors=15
+INSTANCE q=7 k=7 m=29 lam=2 R=4733 nroots=0 dmin_block=19 h=35402231
+  factors=0
+INSTANCE q=7 k=7 m=48 lam=1 R=3009 nroots=1 dmin_block=18 h=32641351
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=30 h=16363011
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5783 nroots=3 dmin_block=12 h=54522351
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2953 nroots=3 dmin_block=24 h=42225001
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3203 nroots=1 dmin_block=12 h=32013201
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=26 h=52154501
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=33 h=44322451
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=27 h=36045201
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5781 nroots=1 dmin_block=12 h=10601131
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3169 nroots=3 dmin_block=24 h=24262051
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2935 nroots=3 dmin_block=24 h=13550031
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2967 nroots=3 dmin_block=24 h=35143041
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2893 nroots=1 dmin_block=24 h=51145221
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=30 h=23655401
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=28 h=32030101
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3073 nroots=3 dmin_block=20 h=16323501
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3407 nroots=4 dmin_block=21 h=66215351
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=2959 nroots=1 dmin_block=24 h=46550061
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3005 nroots=1 dmin_block=27 h=34015431
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=30 h=61243001
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=24 h=10054641
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2949 nroots=3 dmin_block=24 h=52635331
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2955 nroots=1 dmin_block=24 h=64135561
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3709 nroots=1 dmin_block=24 h=25136601
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3197 nroots=1 dmin_block=16 h=51105021
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=32 h=52364241
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=31 h=42152441
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2929 nroots=1 dmin_block=24 h=44532121
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3403 nroots=1 dmin_block=27 h=35636461
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5859 nroots=3 dmin_block=10 h=15450141
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=28 h=10240511
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5783 nroots=3 dmin_block=12 h=30312121
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3325 nroots=2 dmin_block=24 h=21366441
+  factors=9
+INSTANCE q=7 k=7 m=48 lam=1 R=3065 nroots=3 dmin_block=20 h=15512061
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2953 nroots=3 dmin_block=24 h=32416401
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=3 dmin_block=24 h=44430001
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3403 nroots=1 dmin_block=18 h=22323621
+  factors=7
+INSTANCE q=7 k=7 m=9 lam=6 R=15277 nroots=1 dmin_block=2 h=41036041
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2905 nroots=1 dmin_block=18 h=31514241
+  factors=7
+INSTANCE q=7 k=7 m=19 lam=1 R=7225 nroots=1 dmin_block=10 h=64502301
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2959 nroots=1 dmin_block=28 h=15524651
+  factors=7
+INSTANCE q=7 k=7 m=40 lam=1 R=3929 nroots=1 dmin_block=8 h=63600141
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=32 h=62655551
+  factors=15
+INSTANCE q=7 k=7 m=18 lam=1 R=8741 nroots=1 dmin_block=4 h=41041041
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3051 nroots=3 dmin_block=24 h=25334441
+  factors=15
+INSTANCE q=7 k=7 m=21 lam=1 R=6583 nroots=2 dmin_block=10 h=52562011
+  factors=9
+INSTANCE q=7 k=7 m=48 lam=1 R=2909 nroots=1 dmin_block=24 h=31124131
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2917 nroots=1 dmin_block=24 h=56111101
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2909 nroots=1 dmin_block=18 h=62303561
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3005 nroots=1 dmin_block=18 h=60042141
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2941 nroots=1 dmin_block=28 h=64112261
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3367 nroots=4 dmin_block=14 h=13325151
+  factors=26
+INSTANCE q=7 k=7 m=30 lam=1 R=5453 nroots=3 dmin_block=12 h=23656661
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3003 nroots=1 dmin_block=12 h=24444111
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2951 nroots=1 dmin_block=24 h=12604551
+  factors=7
+INSTANCE q=7 k=7 m=38 lam=4 R=3625 nroots=1 dmin_block=24 h=56254611
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3305 nroots=1 dmin_block=18 h=13461001
+  factors=7
+INSTANCE q=7 k=7 m=12 lam=1 R=11495 nroots=3 dmin_block=4 h=16341661
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=28 h=22533361
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=24 h=22012331
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=4415 nroots=3 dmin_block=18 h=40344241
+  factors=11
+INSTANCE q=7 k=7 m=48 lam=1 R=3715 nroots=3 dmin_block=18 h=36651241
+  factors=15
+INSTANCE q=7 k=7 m=16 lam=2 R=8609 nroots=1 dmin_block=7 h=50204051
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2893 nroots=3 dmin_block=16 h=53153641
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3303 nroots=1 dmin_block=18 h=14035041
+  factors=7
+INSTANCE q=7 k=7 m=18 lam=1 R=7845 nroots=4 dmin_block=6 h=31101521
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=1 dmin_block=24 h=62356161
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2947 nroots=1 dmin_block=24 h=21134661
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2895 nroots=1 dmin_block=24 h=15061221
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3065 nroots=3 dmin_block=16 h=34345311
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5765 nroots=3 dmin_block=8 h=16420411
+  factors=15
+INSTANCE q=7 k=7 m=30 lam=1 R=5295 nroots=3 dmin_block=12 h=22041131
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=28 h=56100461
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=6609 nroots=1 dmin_block=6 h=56226311
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=33 h=15361111
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3005 nroots=1 dmin_block=12 h=25221611
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3759 nroots=1 dmin_block=24 h=51266621
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=31 h=50245441
+  factors=15
+INSTANCE q=7 k=7 m=28 lam=4 R=5121 nroots=2 dmin_block=7 h=44636621
+  factors=9
+INSTANCE q=7 k=7 m=48 lam=1 R=3013 nroots=3 dmin_block=27 h=31663251
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=28 h=25000541
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2961 nroots=1 dmin_block=24 h=26266661
+  factors=7
+INSTANCE q=7 k=7 m=16 lam=4 R=8609 nroots=1 dmin_block=8 h=46043311
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5765 nroots=3 dmin_block=8 h=54332461
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3303 nroots=1 dmin_block=28 h=10123251
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=28 h=46110231
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2901 nroots=3 dmin_block=24 h=64611111
+  factors=15
+INSTANCE q=7 k=7 m=16 lam=4 R=8765 nroots=1 dmin_block=7 h=31102021
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3083 nroots=1 dmin_block=16 h=55030451
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2935 nroots=1 dmin_block=24 h=63602521
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=3 dmin_block=16 h=42114621
+  factors=15
+INSTANCE q=7 k=7 m=36 lam=1 R=3955 nroots=2 dmin_block=12 h=40555101
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2999 nroots=1 dmin_block=24 h=52450441
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5757 nroots=3 dmin_block=12 h=15255251
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2941 nroots=1 dmin_block=24 h=30512341
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5917 nroots=1 dmin_block=8 h=26010321
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3305 nroots=1 dmin_block=18 h=66456201
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=30 h=64245561
+  factors=7
+INSTANCE q=7 k=7 m=32 lam=1 R=4309 nroots=1 dmin_block=14 h=13332531
+  factors=3
+INSTANCE q=7 k=7 m=42 lam=1 R=3789 nroots=3 dmin_block=21 h=61415611
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=28 h=11002111
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=6013 nroots=3 dmin_block=6 h=22121141
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2877 nroots=1 dmin_block=34 h=30241251
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3171 nroots=3 dmin_block=20 h=24106401
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=24 h=13463451
+  factors=7
+INSTANCE q=7 k=7 m=12 lam=1 R=11551 nroots=3 dmin_block=3 h=15153131
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3051 nroots=3 dmin_block=20 h=10062521
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3303 nroots=1 dmin_block=28 h=60004321
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=6085 nroots=3 dmin_block=12 h=24111401
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=1 dmin_block=27 h=30303101
+  factors=7
+INSTANCE q=7 k=7 m=16 lam=4 R=9805 nroots=1 dmin_block=6 h=45611201
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5881 nroots=1 dmin_block=8 h=64443331
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2949 nroots=3 dmin_block=24 h=44433641
+  factors=15
+INSTANCE q=7 k=7 m=40 lam=2 R=3529 nroots=1 dmin_block=24 h=22445521
+  factors=3
+INSTANCE q=7 k=7 m=24 lam=1 R=7515 nroots=3 dmin_block=6 h=61054301
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=30 h=66031651
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5915 nroots=3 dmin_block=6 h=20365041
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=24 h=31120111
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3425 nroots=4 dmin_block=14 h=16603041
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=24 h=64234161
+  factors=7
+INSTANCE q=7 k=7 m=16 lam=1 R=8805 nroots=1 dmin_block=4 h=15011501
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=28 h=46266141
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2999 nroots=1 dmin_block=24 h=51311431
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=27 h=10165141
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=3 dmin_block=20 h=43153201
+  factors=15
+INSTANCE q=7 k=7 m=16 lam=2 R=8617 nroots=1 dmin_block=7 h=56364611
+  factors=7
+INSTANCE q=7 k=7 m=19 lam=6 R=7225 nroots=1 dmin_block=9 h=16163601
+  factors=3
+INSTANCE q=7 k=7 m=24 lam=1 R=5755 nroots=3 dmin_block=12 h=53653061
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=30 h=42251041
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2909 nroots=1 dmin_block=18 h=22003311
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3705 nroots=1 dmin_block=24 h=25642211
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2999 nroots=1 dmin_block=24 h=35214031
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3901 nroots=3 dmin_block=21 h=50666041
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=30 h=11655251
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2893 nroots=1 dmin_block=24 h=45024511
+  factors=7
+INSTANCE q=7 k=7 m=16 lam=1 R=8609 nroots=1 dmin_block=6 h=14133141
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=24 h=43622131
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=24 h=42551621
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3803 nroots=1 dmin_block=12 h=15442311
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2895 nroots=1 dmin_block=24 h=42206531
+  factors=7
+INSTANCE q=7 k=7 m=40 lam=1 R=3929 nroots=1 dmin_block=20 h=13645511
+  factors=3
+INSTANCE q=7 k=7 m=12 lam=1 R=11757 nroots=5 dmin_block=3 h=42563521
+  factors=31
+INSTANCE q=7 k=7 m=48 lam=1 R=2895 nroots=1 dmin_block=24 h=30021301
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=24 h=26335201
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=24 h=21244661
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3163 nroots=1 dmin_block=24 h=30316261
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3365 nroots=4 dmin_block=21 h=56562451
+  factors=23
+INSTANCE q=7 k=7 m=24 lam=1 R=7409 nroots=1 dmin_block=6 h=31625431
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2879 nroots=1 dmin_block=24 h=33315111
+  factors=7
+INSTANCE q=7 k=7 m=18 lam=1 R=8783 nroots=4 dmin_block=4 h=22044011
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=27 h=31404361
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=4245 nroots=3 dmin_block=18 h=20240311
+  factors=14
+INSTANCE q=7 k=7 m=24 lam=1 R=5749 nroots=1 dmin_block=12 h=53354361
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3051 nroots=3 dmin_block=24 h=52502151
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2949 nroots=3 dmin_block=24 h=31133201
+  factors=15
+INSTANCE q=7 k=7 m=36 lam=1 R=4087 nroots=2 dmin_block=12 h=45251151
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3045 nroots=1 dmin_block=24 h=55356521
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3015 nroots=3 dmin_block=18 h=63350021
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3371 nroots=4 dmin_block=14 h=44242561
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=3913 nroots=3 dmin_block=12 h=60532041
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2945 nroots=3 dmin_block=16 h=32233201
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2949 nroots=3 dmin_block=24 h=16526601
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5869 nroots=3 dmin_block=8 h=45506531
+  factors=15
+INSTANCE q=7 k=7 m=40 lam=4 R=3457 nroots=1 dmin_block=20 h=42224621
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2879 nroots=1 dmin_block=24 h=12642421
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=30 h=44566251
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2967 nroots=3 dmin_block=24 h=53631641
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3303 nroots=5 dmin_block=16 h=33214251
+  factors=31
+INSTANCE q=7 k=7 m=48 lam=1 R=3009 nroots=1 dmin_block=24 h=63322411
+  factors=7
+INSTANCE q=7 k=7 m=32 lam=1 R=4305 nroots=1 dmin_block=14 h=64110621
+  factors=3
+INSTANCE q=7 k=7 m=24 lam=1 R=5861 nroots=3 dmin_block=12 h=36501161
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=26 h=30101311
+  factors=7
+INSTANCE q=7 k=7 m=38 lam=1 R=4129 nroots=1 dmin_block=24 h=65545021
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=27 h=50242611
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2893 nroots=3 dmin_block=16 h=63453331
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3049 nroots=3 dmin_block=30 h=14356661
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2901 nroots=3 dmin_block=24 h=43205601
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3177 nroots=3 dmin_block=16 h=11005061
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3429 nroots=3 dmin_block=18 h=61135501
+  factors=17
+INSTANCE q=7 k=7 m=24 lam=1 R=5777 nroots=1 dmin_block=12 h=33526041
+  factors=7
+INSTANCE q=7 k=7 m=16 lam=4 R=8765 nroots=1 dmin_block=8 h=34026261
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5891 nroots=3 dmin_block=10 h=40054611
+  factors=15
+INSTANCE q=7 k=7 m=16 lam=1 R=8617 nroots=1 dmin_block=6 h=11555511
+  factors=7
+INSTANCE q=7 k=7 m=30 lam=1 R=4735 nroots=3 dmin_block=12 h=31344131
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3115 nroots=3 dmin_block=12 h=20356021
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3049 nroots=1 dmin_block=24 h=15002551
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5981 nroots=1 dmin_block=12 h=33165421
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=30 h=40200351
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=28 h=22351351
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2999 nroots=1 dmin_block=24 h=51326211
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2893 nroots=1 dmin_block=24 h=63466421
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5981 nroots=1 dmin_block=12 h=16623511
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=1 dmin_block=24 h=26314351
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=27 h=50022041
+  factors=7
+INSTANCE q=7 k=7 m=38 lam=2 R=3625 nroots=1 dmin_block=15 h=36124141
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=24 h=31321521
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=24 h=56434411
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2891 nroots=1 dmin_block=29 h=33130221
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3811 nroots=4 dmin_block=14 h=63364301
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=1 dmin_block=24 h=32235651
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5757 nroots=3 dmin_block=12 h=30024251
+  factors=15
+INSTANCE q=7 k=7 m=21 lam=1 R=6807 nroots=2 dmin_block=9 h=53440561
+  factors=8
+INSTANCE q=7 k=7 m=48 lam=1 R=2905 nroots=1 dmin_block=30 h=52300361
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2877 nroots=1 dmin_block=28 h=11204021
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3765 nroots=3 dmin_block=24 h=40360001
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3091 nroots=1 dmin_block=16 h=42050441
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2991 nroots=1 dmin_block=30 h=26060161
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2905 nroots=1 dmin_block=30 h=45061261
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3385 nroots=3 dmin_block=24 h=42400351
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=2959 nroots=1 dmin_block=24 h=14465401
+  factors=7
+INSTANCE q=7 k=7 m=19 lam=2 R=7225 nroots=1 dmin_block=10 h=53526211
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2955 nroots=1 dmin_block=28 h=12202661
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2917 nroots=1 dmin_block=18 h=52001661
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2943 nroots=1 dmin_block=28 h=60014651
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=6805 nroots=1 dmin_block=6 h=45214521
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3765 nroots=3 dmin_block=24 h=31346511
+  factors=15
+INSTANCE q=7 k=7 m=14 lam=1 R=11209 nroots=2 dmin_block=4 h=62525251
+  factors=6
+INSTANCE q=7 k=7 m=48 lam=1 R=3045 nroots=1 dmin_block=24 h=55312301
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3303 nroots=1 dmin_block=28 h=33324251
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=6605 nroots=1 dmin_block=6 h=31125441
+  factors=7
+INSTANCE q=7 k=7 m=30 lam=1 R=5613 nroots=3 dmin_block=6 h=35200561
+  factors=7
+INSTANCE q=7 k=7 m=40 lam=2 R=3929 nroots=1 dmin_block=20 h=54446531
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3077 nroots=1 dmin_block=16 h=23436141
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5755 nroots=3 dmin_block=12 h=35500451
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2895 nroots=1 dmin_block=24 h=46055331
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3363 nroots=4 dmin_block=18 h=12622001
+  factors=26
+INSTANCE q=7 k=7 m=48 lam=1 R=2959 nroots=1 dmin_block=24 h=46003231
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=28 h=55144521
+  factors=7
+INSTANCE q=7 k=7 m=18 lam=1 R=9843 nroots=1 dmin_block=3 h=53000041
+  factors=3
+INSTANCE q=7 k=7 m=24 lam=1 R=5919 nroots=3 dmin_block=6 h=65661211
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=4903 nroots=1 dmin_block=18 h=61120151
+  factors=7
+INSTANCE q=7 k=7 m=36 lam=1 R=6537 nroots=1 dmin_block=6 h=64000051
+  factors=1
+INSTANCE q=7 k=7 m=32 lam=1 R=4317 nroots=1 dmin_block=12 h=66002211
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=30 h=54345601
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2951 nroots=1 dmin_block=24 h=41020241
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5787 nroots=3 dmin_block=12 h=11150051
+  factors=15
+INSTANCE q=7 k=7 m=43 lam=3 R=3193 nroots=1 dmin_block=30 h=42341311
+  factors=1
+INSTANCE q=7 k=7 m=24 lam=1 R=5757 nroots=3 dmin_block=13 h=15232001
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3305 nroots=1 dmin_block=28 h=14330531
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3445 nroots=3 dmin_block=21 h=32662441
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=2965 nroots=3 dmin_block=24 h=32260431
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3297 nroots=3 dmin_block=24 h=15544551
+  factors=17
+INSTANCE q=7 k=7 m=48 lam=1 R=3005 nroots=1 dmin_block=27 h=44060551
+  factors=7
+INSTANCE q=7 k=7 m=28 lam=2 R=4937 nroots=1 dmin_block=12 h=23600661
+  factors=5
+INSTANCE q=7 k=7 m=24 lam=1 R=5885 nroots=1 dmin_block=8 h=43453211
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2889 nroots=1 dmin_block=30 h=26040431
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3049 nroots=3 dmin_block=27 h=60531661
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3347 nroots=4 dmin_block=21 h=12505431
+  factors=26
+INSTANCE q=7 k=7 m=12 lam=1 R=11559 nroots=3 dmin_block=3 h=15466231
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3421 nroots=4 dmin_block=21 h=22320221
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=3403 nroots=1 dmin_block=18 h=55315251
+  factors=7
+INSTANCE q=7 k=7 m=30 lam=1 R=4895 nroots=3 dmin_block=12 h=43532031
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3715 nroots=5 dmin_block=14 h=63214221
+  factors=35
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=3 dmin_block=24 h=34653201
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=6013 nroots=3 dmin_block=6 h=21221411
+  factors=15
+INSTANCE q=7 k=7 m=38 lam=4 R=4129 nroots=1 dmin_block=22 h=53666201
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=28 h=32102401
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3709 nroots=1 dmin_block=18 h=61615261
+  factors=7
+INSTANCE q=7 k=7 m=36 lam=1 R=3943 nroots=2 dmin_block=12 h=62246331
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=28 h=41610501
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3015 nroots=3 dmin_block=24 h=32431161
+  factors=15
+INSTANCE q=7 k=7 m=36 lam=1 R=3961 nroots=2 dmin_block=12 h=16622441
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3501 nroots=4 dmin_block=14 h=23314361
+  factors=19
+INSTANCE q=7 k=7 m=48 lam=1 R=2961 nroots=1 dmin_block=24 h=54562031
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2959 nroots=1 dmin_block=24 h=61254641
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2899 nroots=3 dmin_block=24 h=65443021
+  factors=15
+INSTANCE q=7 k=7 m=21 lam=6 R=6561 nroots=3 dmin_block=6 h=11022011
+  factors=17
+INSTANCE q=7 k=7 m=48 lam=1 R=3303 nroots=1 dmin_block=18 h=40421541
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2909 nroots=1 dmin_block=30 h=16335641
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2893 nroots=3 dmin_block=16 h=51445351
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3403 nroots=1 dmin_block=27 h=11256241
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3065 nroots=3 dmin_block=20 h=65456111
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=28 h=43342141
+  factors=7
+INSTANCE q=7 k=7 m=36 lam=1 R=4095 nroots=2 dmin_block=12 h=15500331
+  factors=7
+INSTANCE q=7 k=7 m=21 lam=1 R=6821 nroots=3 dmin_block=7 h=64152631
+  factors=11
+INSTANCE q=7 k=7 m=24 lam=1 R=5861 nroots=3 dmin_block=12 h=33142241
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3305 nroots=1 dmin_block=28 h=22323101
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2877 nroots=1 dmin_block=30 h=20062441
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3301 nroots=3 dmin_block=25 h=50346541
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3013 nroots=3 dmin_block=18 h=24665421
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5749 nroots=1 dmin_block=12 h=63155251
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3049 nroots=3 dmin_block=27 h=44504061
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5883 nroots=3 dmin_block=10 h=24563301
+  factors=15
+INSTANCE q=7 k=7 m=38 lam=4 R=4129 nroots=1 dmin_block=22 h=51151651
+  factors=3
+INSTANCE q=7 k=7 m=24 lam=1 R=5883 nroots=3 dmin_block=10 h=20260211
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=31 h=65200531
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=1 dmin_block=28 h=55131551
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3021 nroots=3 dmin_block=16 h=25166141
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=6093 nroots=3 dmin_block=8 h=34362451
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3437 nroots=4 dmin_block=21 h=54146001
+  factors=19
+INSTANCE q=7 k=7 m=12 lam=1 R=13089 nroots=1 dmin_block=2 h=61000061
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3827 nroots=4 dmin_block=14 h=22144611
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=3021 nroots=3 dmin_block=16 h=20221201
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2955 nroots=1 dmin_block=24 h=42126001
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3479 nroots=4 dmin_block=18 h=44506441
+  factors=23
+INSTANCE q=7 k=7 m=48 lam=1 R=3289 nroots=5 dmin_block=16 h=10616151
+  factors=31
+INSTANCE q=7 k=7 m=48 lam=1 R=3113 nroots=3 dmin_block=12 h=31664611
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2875 nroots=1 dmin_block=33 h=25246151
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5909 nroots=1 dmin_block=8 h=60644541
+  factors=7
+INSTANCE q=7 k=7 m=28 lam=1 R=5097 nroots=2 dmin_block=7 h=61161661
+  factors=11
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=28 h=11331041
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3957 nroots=4 dmin_block=14 h=15011051
+  factors=19
+INSTANCE q=7 k=7 m=30 lam=1 R=6175 nroots=3 dmin_block=6 h=24100241
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3843 nroots=4 dmin_block=14 h=63644651
+  factors=19
+INSTANCE q=7 k=7 m=36 lam=1 R=3953 nroots=2 dmin_block=12 h=13010011
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3701 nroots=5 dmin_block=14 h=34365331
+  factors=35
+INSTANCE q=7 k=7 m=48 lam=1 R=2879 nroots=1 dmin_block=24 h=65023041
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=6021 nroots=3 dmin_block=6 h=40041001
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=1 dmin_block=24 h=10233421
+  factors=7
+INSTANCE q=7 k=7 m=18 lam=1 R=7719 nroots=4 dmin_block=5 h=23054031
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2937 nroots=3 dmin_block=30 h=66254651
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2901 nroots=3 dmin_block=24 h=44100411
+  factors=15
+INSTANCE q=7 k=7 m=38 lam=1 R=3625 nroots=1 dmin_block=24 h=60052641
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=3 dmin_block=16 h=30401441
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=30 h=62042211
+  factors=15
+INSTANCE q=7 k=7 m=36 lam=1 R=3961 nroots=2 dmin_block=12 h=62461121
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3099 nroots=1 dmin_block=16 h=56614331
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5757 nroots=3 dmin_block=14 h=13131411
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5777 nroots=1 dmin_block=12 h=51002001
+  factors=7
+INSTANCE q=7 k=7 m=38 lam=2 R=3625 nroots=1 dmin_block=24 h=31344301
+  factors=3
+INSTANCE q=7 k=7 m=48 lam=1 R=3057 nroots=3 dmin_block=24 h=54665461
+  factors=15
+INSTANCE q=7 k=7 m=8 lam=4 R=17217 nroots=1 dmin_block=2 h=51326451
+  factors=7
+INSTANCE q=7 k=7 m=36 lam=1 R=4019 nroots=2 dmin_block=9 h=20033001
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2935 nroots=3 dmin_block=24 h=10133061
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3757 nroots=5 dmin_block=14 h=33623121
+  factors=31
+INSTANCE q=7 k=7 m=36 lam=1 R=3891 nroots=0 dmin_block=12 h=60223301
+  factors=3
+INSTANCE q=7 k=7 m=18 lam=1 R=7847 nroots=4 dmin_block=6 h=10224401
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2899 nroots=3 dmin_block=24 h=62044661
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=4301 nroots=3 dmin_block=18 h=12616051
+  factors=14
+INSTANCE q=7 k=7 m=42 lam=1 R=3485 nroots=3 dmin_block=18 h=61556341
+  factors=17
+INSTANCE q=7 k=7 m=42 lam=1 R=3699 nroots=5 dmin_block=14 h=40616121
+  factors=35
+INSTANCE q=7 k=7 m=48 lam=1 R=2941 nroots=1 dmin_block=24 h=46331661
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3273 nroots=1 dmin_block=14 h=16043061
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=2931 nroots=1 dmin_block=24 h=30213241
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3551 nroots=4 dmin_block=21 h=25055121
+  factors=19
+INSTANCE q=7 k=7 m=42 lam=1 R=3809 nroots=4 dmin_block=12 h=21035021
+  factors=26
+INSTANCE q=7 k=7 m=48 lam=1 R=2893 nroots=1 dmin_block=24 h=33056211
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=6093 nroots=5 dmin_block=8 h=55451341
+  factors=31
+INSTANCE q=7 k=7 m=24 lam=1 R=6085 nroots=3 dmin_block=12 h=15300351
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=2945 nroots=3 dmin_block=16 h=54035051
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3049 nroots=3 dmin_block=30 h=15024261
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=5753 nroots=1 dmin_block=12 h=60352651
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=4231 nroots=3 dmin_block=15 h=66662211
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3773 nroots=5 dmin_block=14 h=63623161
+  factors=31
+INSTANCE q=7 k=7 m=48 lam=1 R=2877 nroots=1 dmin_block=30 h=46324331
+  factors=7
+INSTANCE q=7 k=7 m=48 lam=1 R=3169 nroots=3 dmin_block=24 h=20514641
+  factors=15
+INSTANCE q=7 k=7 m=30 lam=1 R=4893 nroots=3 dmin_block=12 h=30624321
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5861 nroots=3 dmin_block=12 h=24613561
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3413 nroots=4 dmin_block=14 h=34322421
+  factors=23
+INSTANCE q=7 k=7 m=24 lam=1 R=5815 nroots=3 dmin_block=6 h=65123641
+  factors=15
+INSTANCE q=7 k=7 m=12 lam=1 R=11501 nroots=3 dmin_block=4 h=44020641
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3605 nroots=2 dmin_block=18 h=42054111
+  factors=8
+INSTANCE q=7 k=7 m=24 lam=1 R=6545 nroots=1 dmin_block=6 h=11033011
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=6113 nroots=1 dmin_block=8 h=63255211
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3349 nroots=4 dmin_block=21 h=51013641
+  factors=23
+INSTANCE q=7 k=7 m=42 lam=1 R=3717 nroots=5 dmin_block=14 h=20241221
+  factors=31
+INSTANCE q=7 k=7 m=20 lam=4 R=7057 nroots=1 dmin_block=8 h=22514541
+  factors=3
+INSTANCE q=7 k=7 m=40 lam=2 R=3689 nroots=1 dmin_block=16 h=26235251
+  factors=3
+INSTANCE q=7 k=7 m=42 lam=1 R=4013 nroots=3 dmin_block=18 h=60236631
+  factors=11
+INSTANCE q=7 k=7 m=24 lam=1 R=5753 nroots=1 dmin_block=12 h=64216531
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5817 nroots=1 dmin_block=6 h=32646451
+  factors=7
+INSTANCE q=7 k=7 m=21 lam=1 R=8407 nroots=2 dmin_block=6 h=34444441
+  factors=6
+INSTANCE q=7 k=7 m=42 lam=1 R=3775 nroots=3 dmin_block=20 h=46663401
+  factors=15
+INSTANCE q=7 k=7 m=24 lam=1 R=7415 nroots=3 dmin_block=6 h=26512651
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3013 nroots=3 dmin_block=27 h=60030131
+  factors=15
+INSTANCE q=7 k=7 m=42 lam=1 R=3389 nroots=3 dmin_block=21 h=60512151
+  factors=14
+INSTANCE q=7 k=7 m=48 lam=1 R=2885 nroots=3 dmin_block=32 h=51464351
+  factors=15
+INSTANCE q=7 k=7 m=48 lam=1 R=3013 nroots=3 dmin_block=18 h=52445331
+  factors=15
+INSTANCE q=7 k=7 m=14 lam=1 R=9841 nroots=2 dmin_block=5 h=16433461
+  factors=9
+INSTANCE q=7 k=7 m=48 lam=1 R=2877 nroots=1 dmin_block=28 h=20624121
+  factors=7
+INSTANCE q=7 k=7 m=24 lam=1 R=5809 nroots=1 dmin_block=6 h=24412441
+  factors=7
+INSTANCE q=7 k=7 m=30 lam=1 R=5615 nroots=3 dmin_block=6 h=40300601
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3541 nroots=4 dmin_block=14 h=40341301
+  factors=23
+INSTANCE q=7 k=7 m=36 lam=1 R=3935 nroots=2 dmin_block=12 h=52334261
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3813 nroots=4 dmin_block=14 h=43403331
+  factors=23
+INSTANCE q=7 k=7 m=14 lam=2 R=10009 nroots=2 dmin_block=6 h=33515221
+  factors=8
+INSTANCE q=7 k=7 m=42 lam=1 R=3369 nroots=4 dmin_block=14 h=62355601
+  factors=23
+INSTANCE q=7 k=7 m=24 lam=1 R=6009 nroots=1 dmin_block=6 h=44114411
+  factors=7
+INSTANCE q=7 k=7 m=42 lam=1 R=3553 nroots=4 dmin_block=14 h=46506061
+  factors=19
+INSTANCE q=7 k=7 m=20 lam=4 R=7297 nroots=1 dmin_block=4 h=50300401
+  factors=3
+INSTANCE q=7 k=7 m=24 lam=1 R=5787 nroots=3 dmin_block=12 h=34260101
+  factors=15
+INSTANCE q=7 k=7 m=28 lam=4 R=5217 nroots=1 dmin_block=12 h=45141161
+  factors=5
+INSTANCE q=7 k=7 m=30 lam=1 R=6735 nroots=3 dmin_block=6 h=51100511
+  factors=7
+INSTANCE q=7 k=7 m=30 lam=1 R=4821 nroots=3 dmin_block=10 h=51345451

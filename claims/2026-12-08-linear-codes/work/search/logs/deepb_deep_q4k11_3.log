@@ -1,0 +1,11 @@
+h does not divide: line 0
+h does not divide: line 1
+BASE q=4 k=11 n0=255 lam=1 d0=173 A_d0=6120(proj) lb[n0]=175 line=2 cand_s=0..43 maxm=8 (0.3s) h=320010120201  ext_mu=0
+  s=43 n=212 target=139 marg=8 words=140284 best_cost=67 steps=11520
+  s=40 n=215 target=141 marg=7 words=86224 best_cost=41 steps=14240
+  s=37 n=218 target=143 marg=6 words=67371 best_cost=24 steps=19094
+  s=33 n=222 target=146 marg=5 words=44676 best_cost=24 steps=19194
+  s=28 n=227 target=150 marg=4 words=40596 best_cost=46 steps=15055
+  s=23 n=232 target=154 marg=3 words=21216 best_cost=84 steps=1392
+  s=16 n=239 target=160 marg=2 words=15861 best_cost=325 steps=576
+DONE hits=0 skipped=0 dups=0

@@ -1,0 +1,13 @@
+BASE q=5 k=12 n0=126 lam=2 d0=80 A_d0=1890(proj) lb[n0]=83 line=20 cand_s=0..0 maxm=3 (5.2s) h=4014404013101
+BASE q=5 k=12 n0=124 lam=1 d0=80 A_d0=2759(proj) lb[n0]=83 line=784 cand_s=0..14 maxm=3 (4.9s) h=1243444310101
+  s=14 n=110 target=70 marg=3 words=25947 best_cost=1030 steps=96
+BASE q=5 k=12 n0=124 lam=1 d0=83 A_d0=18228(proj) lb[n0]=83 line=1004 cand_s=0..30 maxm=3 (6.9s) h=4004412321411
+  s=30 n=94 target=57 marg=3 words=196044 best_cost=0 steps=9429
+FOUND found3/q5_n94_k12_d57_punct_n0124_731680.txt
+  s=29 n=95 target=58 marg=3 words=196044 best_cost=7 steps=3712
+  s=25 n=99 target=61 marg=2 words=108996 best_cost=4 steps=4768
+  s=20 n=104 target=65 marg=1 words=79236 best_cost=6 steps=4784
+  s=14 n=110 target=70 marg=0 words=18228 best_cost=6 steps=7622
+BASE q=5 k=12 n0=124 lam=1 d0=80 A_d0=3069(proj) lb[n0]=83 line=1060 cand_s=0..14 maxm=3 (6.0s) h=1111130040401
+  s=14 n=110 target=70 marg=3 words=24397 best_cost=1027 steps=96
+DONE hits=1 skipped=1680 dups=0

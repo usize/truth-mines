@@ -1,0 +1,10 @@
+BASE q=7 k=9 n0=76 lam=0 d0=49 A_d0=450(proj) lb[n0]=52 line=0 cand_s=0..2 maxm=3 (0.6s) h=0000000000 ext/q7k9_m75l1_3514336251_x2.txt ext_mu=0
+  s=2 n=74 target=51 marg=3 words=1575 best_cost=1982 steps=768
+BASE q=7 k=9 n0=76 lam=0 d0=52 A_d0=825(proj) lb[n0]=52 line=1 cand_s=0..16 maxm=3 (0.5s) h=0000000000 ext/q7k9_m75l1_3400552621_x1.txt ext_mu=0
+  s=16 n=60 target=40 marg=3 words=18025 best_cost=268 steps=960
+  s=11 n=65 target=44 marg=2 words=8475 best_cost=385 steps=720
+  s=8 n=68 target=46 marg=1 words=2175 best_cost=204 steps=1424
+  s=2 n=74 target=51 marg=0 words=825 best_cost=357 steps=1248
+BASE q=7 k=9 n0=76 lam=0 d0=49 A_d0=150(proj) lb[n0]=52 line=2 cand_s=0..2 maxm=3 (0.6s) h=0000000000 ext/q7k9_m75l1_5114562121_x1.txt ext_mu=0
+  s=2 n=74 target=51 marg=3 words=1275 best_cost=1153 steps=992
+DONE hits=0 skipped=0 dups=0

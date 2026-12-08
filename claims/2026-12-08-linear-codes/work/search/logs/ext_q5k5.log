@@ -1,0 +1,11 @@
+BASE q=5 k=5 n0=105 lam=0 d0=80 A_d0=234(proj) lb[n0]=80 line=0 cand_s=0..13 maxm=3 (0.0s) h=000000 ext/q5k5_m104l1_412121_x4.txt ext_mu=0
+  s=13 n=92 target=71 marg=3 words=234 best_cost=183 steps=4272
+  s=12 n=93 target=71 marg=2 words=234 best_cost=86 steps=4550
+  s=6 n=99 target=76 marg=1 words=234 best_cost=118 steps=3814
+BASE q=5 k=5 n0=125 lam=0 d0=94 A_d0=190(proj) lb[n0]=97 line=1 cand_s=0..7 maxm=3 (0.0s) h=000000 ext/q5k5_m124l1_141211_x1.txt ext_mu=0
+  s=7 n=118 target=91 marg=3 words=190 best_cost=416 steps=5239
+BASE q=5 k=5 n0=125 lam=0 d0=94 A_d0=128(proj) lb[n0]=97 line=2 cand_s=0..7 maxm=3 (0.0s) h=000000 ext/q5k5_m124l1_141211_x3.txt ext_mu=0
+  s=7 n=118 target=91 marg=3 words=190 best_cost=369 steps=4808
+BASE q=5 k=5 n0=126 lam=0 d0=95 A_d0=190(proj) lb[n0]=98 line=3 cand_s=0..8 maxm=3 (0.0s) h=000000 ext/q5k5_m124l1_141211_x13.txt ext_mu=0
+  s=8 n=118 target=91 marg=3 words=190 best_cost=369 steps=4876
+DONE hits=0 skipped=0 dups=0

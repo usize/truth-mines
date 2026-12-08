@@ -1,0 +1,17 @@
+BASE q=7 k=10 n0=115 lam=0 d0=81 A_d0=1064(proj) lb[n0]=-1 line=2 cand_s=15..16 maxm=3 (5.4s) h=00000000000 ext/q7k10_m114l1_35252364211_x4.txt ext_mu=0
+  s=16 n=99 target=69 marg=3 words=18962 best_cost=494 steps=432
+BASE q=7 k=10 n0=115 lam=0 d0=81 A_d0=1292(proj) lb[n0]=-1 line=3 cand_s=15..16 maxm=3 (5.3s) h=00000000000 ext/q7k10_m114l1_35536325061_x4.txt ext_mu=0
+  s=16 n=99 target=69 marg=3 words=15827 best_cost=429 steps=512
+BASE q=7 k=10 n0=115 lam=0 d0=81 A_d0=1482(proj) lb[n0]=-1 line=4 cand_s=15..16 maxm=3 (5.7s) h=00000000000 ext/q7k10_m114l1_24301145621_x2.txt ext_mu=0
+  s=16 n=99 target=69 marg=3 words=12597 best_cost=299 steps=592
+BASE q=7 k=10 n0=115 lam=0 d0=81 A_d0=722(proj) lb[n0]=-1 line=6 cand_s=15..16 maxm=3 (5.8s) h=00000000000 ext/q7k10_m114l1_13020436531_x1.txt ext_mu=0
+  s=16 n=99 target=69 marg=3 words=16739 best_cost=282 steps=640
+BASE q=7 k=10 n0=115 lam=0 d0=81 A_d0=1824(proj) lb[n0]=-1 line=7 cand_s=15..16 maxm=3 (5.2s) h=00000000000 ext/q7k10_m114l1_10454062141_x1.txt ext_mu=0
+  s=16 n=99 target=69 marg=3 words=14763 best_cost=523 steps=432
+BASE q=7 k=10 n0=76 lam=0 d0=48 A_d0=450(proj) lb[n0]=51 line=9 cand_s=0..8 maxm=3 (3.7s) h=00000000000 ext/q7k10_m75l1_22455332301_x4.txt ext_mu=0
+  s=8 n=68 target=44 marg=3 words=2478 best_cost=658 steps=1040
+BASE q=7 k=10 n0=77 lam=0 d0=48 A_d0=150(proj) lb[n0]=51 line=10 cand_s=0..0 maxm=3 (3.7s) h=00000000000 ext/q7k10_m75l1_22455332301_x24.txt ext_mu=0
+BASE q=7 k=10 n0=76 lam=0 d0=48 A_d0=525(proj) lb[n0]=51 line=12 cand_s=0..8 maxm=3 (3.8s) h=00000000000 ext/q7k10_m75l1_15261522121_x4.txt ext_mu=0
+  s=8 n=68 target=44 marg=3 words=2103 best_cost=604 steps=1120
+BASE q=7 k=10 n0=77 lam=0 d0=48 A_d0=75(proj) lb[n0]=51 line=13 cand_s=0..0 maxm=3 (3.3s) h=00000000000 ext/q7k10_m75l1_15261522121_x14.txt ext_mu=0
+DONE hits=0 skipped=5 dups=0

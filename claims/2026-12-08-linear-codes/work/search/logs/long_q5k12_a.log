@@ -1,0 +1,4 @@
+BASE q=5 k=12 n0=124 lam=1 d0=83 A_d0=18228(proj) lb[n0]=83 line=0 cand_s=0..30 maxm=3 (3.5s) h=4124043024111
+  s=30 n=94 target=57 marg=3 words=196044 best_cost=0 steps=9885
+FOUND found3/q5_n94_k12_d57_punct_n0124_554202.txt
+  s=29 n=95 target=58 marg=3 words=196044 best_cost=6 steps=1600794

@@ -1,0 +1,57 @@
+BASE q=3 k=20 n0=242 lam=1 d0=132 A_d0=26862(proj) lb[n0]=132 line=0 cand_s=0..48 maxm=12 (266.4s) h=112002010010001222211  ext_mu=0
+  s=47 n=195 target=97 marg=11 words=9836937 best_cost=0 steps=8
+FOUND found4/q3_n195_k20_d97_punct_n0242_93410.txt
+  s=46 n=196 target=98 marg=11 words=9836937 best_cost=1 steps=7376
+  s=43 n=199 target=100 marg=10 words=9836937 best_cost=0 steps=7205
+FOUND found4/q3_n199_k20_d100_punct_n0242_533233.txt
+  s=42 n=200 target=100 marg=9 words=9836937 best_cost=0 steps=4
+FOUND found4/q3_n200_k20_d100_punct_n0242_881821.txt
+  s=41 n=201 target=100 marg=8 words=2925417 best_cost=0 steps=3
+FOUND found4/q3_n201_k20_d100_punct_n0242_170398.txt
+  s=40 n=202 target=101 marg=8 words=2925417 best_cost=0 steps=2
+FOUND found4/q3_n202_k20_d101_punct_n0242_167762.txt
+  s=39 n=203 target=102 marg=8 words=2925417 best_cost=0 steps=2
+FOUND found4/q3_n203_k20_d102_punct_n0242_344839.txt
+  s=38 n=204 target=103 marg=8 words=2925417 best_cost=0 steps=20
+FOUND found4/q3_n204_k20_d103_punct_n0242_609236.txt
+  s=37 n=205 target=103 marg=7 words=2925417 best_cost=0 steps=3
+FOUND found4/q3_n205_k20_d103_punct_n0242_940378.txt
+  s=36 n=206 target=104 marg=7 words=2925417 best_cost=0 steps=5
+FOUND found4/q3_n206_k20_d104_punct_n0242_312984.txt
+  s=35 n=207 target=105 marg=7 words=2925417 best_cost=0 steps=15
+FOUND found4/q3_n207_k20_d105_punct_n0242_965296.txt
+  s=34 n=208 target=106 marg=7 words=2925417 best_cost=1 steps=22818
+  s=33 n=209 target=106 marg=6 words=2925417 best_cost=0 steps=3
+FOUND found4/q3_n209_k20_d106_punct_n0242_810555.txt
+  s=32 n=210 target=106 marg=5 words=956142 best_cost=0 steps=3
+FOUND found4/q3_n210_k20_d106_punct_n0242_607999.txt
+  s=31 n=211 target=107 marg=5 words=956142 best_cost=0 steps=3
+FOUND found4/q3_n211_k20_d107_punct_n0242_385554.txt
+  s=30 n=212 target=108 marg=5 words=956142 best_cost=0 steps=2
+FOUND found4/q3_n212_k20_d108_punct_n0242_458398.txt
+  s=29 n=213 target=109 marg=5 words=956142 best_cost=0 steps=13
+FOUND found4/q3_n213_k20_d109_punct_n0242_876103.txt
+  s=28 n=214 target=109 marg=4 words=956142 best_cost=0 steps=2
+FOUND found4/q3_n214_k20_d109_punct_n0242_618229.txt
+  s=27 n=215 target=109 marg=3 words=956142 best_cost=0 steps=1
+FOUND found4/q3_n215_k20_d109_punct_n0242_461980.txt
+  s=26 n=216 target=110 marg=3 words=956142 best_cost=0 steps=2
+FOUND found4/q3_n216_k20_d110_punct_n0242_291017.txt
+  s=25 n=217 target=111 marg=3 words=956142 best_cost=0 steps=2
+FOUND found4/q3_n217_k20_d111_punct_n0242_573637.txt
+  s=24 n=218 target=111 marg=2 words=26862 best_cost=0 steps=1
+FOUND found4/q3_n218_k20_d111_punct_n0242_760905.txt
+  s=23 n=219 target=112 marg=2 words=26862 best_cost=0 steps=1
+FOUND found4/q3_n219_k20_d112_punct_n0242_751036.txt
+  s=22 n=220 target=113 marg=2 words=26862 best_cost=0 steps=1
+FOUND found4/q3_n220_k20_d113_punct_n0242_223632.txt
+  s=21 n=221 target=114 marg=2 words=26862 best_cost=0 steps=2
+FOUND found4/q3_n221_k20_d114_punct_n0242_151151.txt
+  s=20 n=222 target=115 marg=2 words=26862 best_cost=0 steps=4
+FOUND found4/q3_n222_k20_d115_punct_n0242_863221.txt
+  s=19 n=223 target=116 marg=2 words=26862 best_cost=0 steps=88
+FOUND found4/q3_n223_k20_d116_punct_n0242_566956.txt
+  s=18 n=224 target=117 marg=2 words=26862 best_cost=1 steps=198626
+  s=10 n=232 target=124 marg=1 words=26862 best_cost=432 steps=592
+  s=9 n=233 target=124 marg=0 words=26862 best_cost=40 steps=11662
+DONE hits=25 skipped=0 dups=0

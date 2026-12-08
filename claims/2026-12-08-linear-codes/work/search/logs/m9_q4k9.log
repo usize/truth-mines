@@ -1,0 +1,242 @@
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=51(proj) lb[n0]=176 line=56 cand_s=0..32 maxm=9 (0.0s) h=3003233331  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=13804 best_cost=308 steps=736
+  s=31 n=224 target=153 marg=8 words=13804 best_cost=80 steps=13696
+  s=26 n=229 target=157 marg=7 words=11594 best_cost=145 steps=1232
+  s=21 n=234 target=161 marg=6 words=11594 best_cost=203 steps=1120
+  s=20 n=235 target=161 marg=5 words=11594 best_cost=45 steps=16612
+  s=15 n=240 target=165 marg=4 words=6426 best_cost=48 steps=15210
+  s=10 n=245 target=169 marg=3 words=306 best_cost=131 steps=2432
+  s=5 n=250 target=173 marg=2 words=306 best_cost=214 steps=2064
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=306(proj) lb[n0]=176 line=58 cand_s=0..33 maxm=9 (0.0s) h=3003233331  ext_mu=2
+  s=33 n=223 target=153 marg=9 words=13804 best_cost=308 steps=736
+  s=32 n=224 target=153 marg=8 words=13804 best_cost=96 steps=1440
+  s=27 n=229 target=157 marg=7 words=11594 best_cost=155 steps=1056
+  s=22 n=234 target=161 marg=6 words=11594 best_cost=203 steps=1104
+  s=21 n=235 target=161 marg=5 words=11594 best_cost=45 steps=16566
+  s=16 n=240 target=165 marg=4 words=11594 best_cost=48 steps=14245
+  s=11 n=245 target=169 marg=3 words=306 best_cost=131 steps=2400
+  s=6 n=250 target=173 marg=2 words=306 best_cost=214 steps=2032
+  s=1 n=255 target=177 marg=1 words=306 best_cost=357 steps=10746
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=306(proj) lb[n0]=176 line=60 cand_s=0..32 maxm=9 (0.0s) h=1133322221  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=14909 best_cost=492 steps=656
+  s=31 n=224 target=153 marg=8 words=14909 best_cost=220 steps=1104
+  s=26 n=229 target=157 marg=7 words=10829 best_cost=317 steps=896
+  s=21 n=234 target=161 marg=6 words=10829 best_cost=444 steps=736
+  s=20 n=235 target=161 marg=5 words=10829 best_cost=180 steps=1248
+  s=15 n=240 target=165 marg=4 words=5661 best_cost=273 steps=1088
+  s=10 n=245 target=169 marg=3 words=561 best_cost=394 steps=1264
+  s=5 n=250 target=173 marg=2 words=561 best_cost=592 steps=1232
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=561(proj) lb[n0]=176 line=63 cand_s=0..33 maxm=9 (0.0s) h=1133322221  ext_mu=3
+  s=33 n=223 target=153 marg=9 words=14909 best_cost=496 steps=656
+  s=32 n=224 target=153 marg=8 words=14909 best_cost=216 steps=1136
+  s=27 n=229 target=157 marg=7 words=10829 best_cost=318 steps=896
+  s=22 n=234 target=161 marg=6 words=10829 best_cost=446 steps=720
+  s=21 n=235 target=161 marg=5 words=10829 best_cost=186 steps=1248
+  s=16 n=240 target=165 marg=4 words=10829 best_cost=273 steps=1040
+  s=11 n=245 target=169 marg=3 words=561 best_cost=394 steps=1264
+  s=6 n=250 target=173 marg=2 words=561 best_cost=592 steps=1232
+  s=1 n=255 target=177 marg=1 words=561 best_cost=867 steps=3886
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=51(proj) lb[n0]=176 line=64 cand_s=0..32 maxm=9 (0.0s) h=1012113001  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=17714 best_cost=255 steps=880
+  s=31 n=224 target=153 marg=8 words=17714 best_cost=74 steps=14955
+  s=26 n=229 target=157 marg=7 words=9554 best_cost=121 steps=1376
+  s=21 n=234 target=161 marg=6 words=9554 best_cost=187 steps=1088
+  s=20 n=235 target=161 marg=5 words=9554 best_cost=42 steps=19075
+  s=15 n=240 target=165 marg=4 words=4386 best_cost=50 steps=16974
+  s=10 n=245 target=169 marg=3 words=306 best_cost=131 steps=2432
+  s=5 n=250 target=173 marg=2 words=306 best_cost=222 steps=2112
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=306(proj) lb[n0]=176 line=65 cand_s=0..33 maxm=9 (0.0s) h=1012113001  ext_mu=1
+  s=33 n=223 target=153 marg=9 words=17714 best_cost=253 steps=864
+  s=32 n=224 target=153 marg=8 words=17714 best_cost=74 steps=14958
+  s=27 n=229 target=157 marg=7 words=9554 best_cost=121 steps=1392
+  s=22 n=234 target=161 marg=6 words=9554 best_cost=187 steps=1104
+  s=21 n=235 target=161 marg=5 words=9554 best_cost=42 steps=19017
+  s=16 n=240 target=165 marg=4 words=9554 best_cost=50 steps=15276
+  s=11 n=245 target=169 marg=3 words=306 best_cost=131 steps=2384
+  s=6 n=250 target=173 marg=2 words=306 best_cost=222 steps=2048
+  s=1 n=255 target=177 marg=1 words=306 best_cost=357 steps=12632
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=306(proj) lb[n0]=176 line=84 cand_s=0..32 maxm=9 (0.0s) h=1123211321  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=13889 best_cost=421 steps=736
+  s=31 n=224 target=153 marg=8 words=13889 best_cost=189 steps=1280
+  s=26 n=229 target=157 marg=7 words=9809 best_cost=279 steps=1008
+  s=21 n=234 target=161 marg=6 words=9809 best_cost=403 steps=816
+  s=20 n=235 target=161 marg=5 words=9809 best_cost=177 steps=1344
+  s=15 n=240 target=165 marg=4 words=4641 best_cost=260 steps=1168
+  s=10 n=245 target=169 marg=3 words=561 best_cost=384 steps=1248
+  s=5 n=250 target=173 marg=2 words=561 best_cost=589 steps=1232
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=561(proj) lb[n0]=176 line=87 cand_s=0..33 maxm=9 (0.0s) h=1123211321  ext_mu=3
+  s=33 n=223 target=153 marg=9 words=13889 best_cost=423 steps=736
+  s=32 n=224 target=153 marg=8 words=13889 best_cost=188 steps=1312
+  s=27 n=229 target=157 marg=7 words=9809 best_cost=280 steps=1024
+  s=22 n=234 target=161 marg=6 words=9809 best_cost=405 steps=816
+  s=21 n=235 target=161 marg=5 words=9809 best_cost=170 steps=1344
+  s=16 n=240 target=165 marg=4 words=9809 best_cost=90 steps=1120
+  s=11 n=245 target=169 marg=3 words=561 best_cost=394 steps=1248
+  s=6 n=250 target=173 marg=2 words=561 best_cost=589 steps=1232
+  s=1 n=255 target=177 marg=1 words=561 best_cost=867 steps=3614
+BASE q=4 k=9 n0=255 lam=1 d0=168 A_d0=1870(proj) lb[n0]=176 line=88 cand_s=0..5 maxm=9 (0.0s) h=3320323101  ext_mu=0
+  s=5 n=250 target=173 marg=9 words=2601 best_cost=17223 steps=656
+BASE q=4 k=9 n0=256 lam=1 d0=168 A_d0=1870(proj) lb[n0]=176 line=89 cand_s=0..1 maxm=9 (0.0s) h=3320323101  ext_mu=1
+  s=1 n=255 target=177 marg=9 words=2601 best_cost=18972 steps=720
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=1020(proj) lb[n0]=176 line=96 cand_s=0..32 maxm=9 (0.0s) h=1332031001  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=10200 best_cost=1602 steps=320
+  s=31 n=224 target=153 marg=8 words=10200 best_cost=852 steps=464
+  s=26 n=229 target=157 marg=7 words=10200 best_cost=1150 steps=384
+  s=21 n=234 target=161 marg=6 words=10200 best_cost=1530 steps=320
+  s=20 n=235 target=161 marg=5 words=10200 best_cost=777 steps=464
+  s=15 n=240 target=165 marg=4 words=8160 best_cost=1063 steps=400
+  s=10 n=245 target=169 marg=3 words=2040 best_cost=1480 steps=384
+  s=5 n=250 target=173 marg=2 words=2040 best_cost=2103 steps=352
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=2040(proj) lb[n0]=176 line=97 cand_s=0..33 maxm=9 (0.0s) h=1332031001  ext_mu=1
+  s=33 n=223 target=153 marg=9 words=10200 best_cost=1582 steps=304
+  s=32 n=224 target=153 marg=8 words=10200 best_cost=846 steps=464
+  s=27 n=229 target=157 marg=7 words=10200 best_cost=1154 steps=368
+  s=22 n=234 target=161 marg=6 words=10200 best_cost=1525 steps=320
+  s=21 n=235 target=161 marg=5 words=10200 best_cost=772 steps=464
+  s=16 n=240 target=165 marg=4 words=10200 best_cost=1063 steps=384
+  s=11 n=245 target=169 marg=3 words=2040 best_cost=1490 steps=384
+  s=6 n=250 target=173 marg=2 words=2040 best_cost=2103 steps=352
+  s=1 n=255 target=177 marg=1 words=2040 best_cost=3060 steps=592
+BASE q=4 k=9 n0=255 lam=1 d0=176 A_d0=1020(proj) lb[n0]=176 line=100 cand_s=0..33 maxm=9 (0.0s) h=2200232331  ext_mu=0
+  s=33 n=222 target=153 marg=9 words=13940 best_cost=1345 steps=304
+  s=32 n=223 target=153 marg=8 words=13940 best_cost=666 steps=480
+  s=31 n=224 target=153 marg=7 words=13940 best_cost=223 steps=880
+  s=26 n=229 target=157 marg=6 words=9180 best_cost=360 steps=688
+  s=21 n=234 target=161 marg=5 words=9180 best_cost=532 steps=544
+  s=20 n=235 target=161 marg=4 words=9180 best_cost=188 steps=1056
+  s=15 n=240 target=165 marg=3 words=7140 best_cost=293 steps=848
+  s=10 n=245 target=169 marg=2 words=1020 best_cost=420 steps=800
+  s=5 n=250 target=173 marg=1 words=1020 best_cost=620 steps=640
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=1020(proj) lb[n0]=176 line=102 cand_s=0..33 maxm=9 (0.0s) h=2200232331  ext_mu=2
+  s=33 n=223 target=153 marg=9 words=13940 best_cost=652 steps=480
+  s=32 n=224 target=153 marg=8 words=13940 best_cost=228 steps=880
+  s=27 n=229 target=157 marg=7 words=9180 best_cost=364 steps=688
+  s=22 n=234 target=161 marg=6 words=9180 best_cost=536 steps=544
+  s=21 n=235 target=161 marg=5 words=9180 best_cost=194 steps=1056
+  s=16 n=240 target=165 marg=4 words=9180 best_cost=293 steps=848
+  s=11 n=245 target=169 marg=3 words=1020 best_cost=423 steps=800
+  s=6 n=250 target=173 marg=2 words=1020 best_cost=620 steps=624
+  s=1 n=255 target=177 marg=1 words=1020 best_cost=1020 steps=1696
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=255(proj) lb[n0]=176 line=108 cand_s=0..32 maxm=9 (0.0s) h=2221321201  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=21845 best_cost=759 steps=512
+  s=31 n=224 target=153 marg=8 words=15725 best_cost=335 steps=816
+  s=26 n=229 target=157 marg=7 words=5355 best_cost=512 steps=640
+  s=21 n=234 target=161 marg=6 words=5355 best_cost=736 steps=512
+  s=20 n=235 target=161 marg=5 words=5355 best_cost=321 steps=848
+  s=15 n=240 target=165 marg=4 words=5355 best_cost=465 steps=672
+  s=10 n=245 target=169 marg=3 words=1275 best_cost=679 steps=608
+  s=5 n=250 target=173 marg=2 words=1275 best_cost=988 steps=528
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=1275(proj) lb[n0]=176 line=109 cand_s=0..33 maxm=9 (0.0s) h=2221321201  ext_mu=1
+  s=33 n=223 target=153 marg=9 words=21845 best_cost=754 steps=496
+  s=32 n=224 target=153 marg=8 words=21845 best_cost=332 steps=816
+  s=27 n=229 target=157 marg=7 words=5355 best_cost=509 steps=640
+  s=22 n=234 target=161 marg=6 words=5355 best_cost=730 steps=528
+  s=21 n=235 target=161 marg=5 words=5355 best_cost=316 steps=848
+  s=16 n=240 target=165 marg=4 words=5355 best_cost=465 steps=672
+  s=11 n=245 target=169 marg=3 words=1275 best_cost=679 steps=608
+  s=6 n=250 target=173 marg=2 words=1275 best_cost=988 steps=528
+  s=1 n=255 target=177 marg=1 words=1275 best_cost=1530 steps=1104
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=2040(proj) lb[n0]=176 line=112 cand_s=0..32 maxm=9 (0.0s) h=3233333131  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=24140 best_cost=1948 steps=320
+  s=31 n=224 target=153 marg=8 words=18020 best_cost=1101 steps=400
+  s=26 n=229 target=157 marg=7 words=3060 best_cost=1597 steps=336
+  s=21 n=234 target=161 marg=6 words=3060 best_cost=2276 steps=304
+  s=20 n=235 target=161 marg=5 words=3060 best_cost=1251 steps=352
+  s=15 n=240 target=165 marg=4 words=3060 best_cost=1828 steps=288
+  s=10 n=245 target=169 marg=3 words=3060 best_cost=2592 steps=256
+  s=5 n=250 target=173 marg=2 words=3060 best_cost=3615 steps=256
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=3060(proj) lb[n0]=176 line=114 cand_s=0..33 maxm=9 (0.0s) h=3233333131  ext_mu=2
+  s=33 n=223 target=153 marg=9 words=24140 best_cost=1948 steps=320
+  s=32 n=224 target=153 marg=8 words=24140 best_cost=1101 steps=400
+  s=27 n=229 target=157 marg=7 words=3060 best_cost=1597 steps=336
+  s=22 n=234 target=161 marg=6 words=3060 best_cost=2276 steps=288
+  s=21 n=235 target=161 marg=5 words=3060 best_cost=1322 steps=336
+  s=16 n=240 target=165 marg=4 words=3060 best_cost=1828 steps=288
+  s=11 n=245 target=169 marg=3 words=3060 best_cost=2592 steps=256
+  s=6 n=250 target=173 marg=2 words=3060 best_cost=3598 steps=256
+  s=1 n=255 target=177 marg=1 words=3060 best_cost=5100 steps=400
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=2550(proj) lb[n0]=176 line=124 cand_s=0..32 maxm=9 (0.0s) h=1321012301  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=22950 best_cost=2585 steps=288
+  s=31 n=224 target=153 marg=8 words=16830 best_cost=1582 steps=352
+  s=26 n=229 target=157 marg=7 words=3570 best_cost=2144 steps=288
+  s=21 n=234 target=161 marg=6 words=3570 best_cost=2884 steps=256
+  s=20 n=235 target=161 marg=5 words=3570 best_cost=1657 steps=288
+  s=15 n=240 target=165 marg=4 words=3570 best_cost=2268 steps=240
+  s=10 n=245 target=169 marg=3 words=3570 best_cost=3108 steps=208
+  s=5 n=250 target=173 marg=2 words=3570 best_cost=4353 steps=224
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=3570(proj) lb[n0]=176 line=125 cand_s=0..33 maxm=9 (0.0s) h=1321012301  ext_mu=1
+  s=33 n=223 target=153 marg=9 words=22950 best_cost=2562 steps=288
+  s=32 n=224 target=153 marg=8 words=22950 best_cost=1548 steps=336
+  s=27 n=229 target=157 marg=7 words=3570 best_cost=2138 steps=304
+  s=22 n=234 target=161 marg=6 words=3570 best_cost=2846 steps=256
+  s=21 n=235 target=161 marg=5 words=3570 best_cost=1668 steps=304
+  s=16 n=240 target=165 marg=4 words=3570 best_cost=2294 steps=256
+  s=11 n=245 target=169 marg=3 words=3570 best_cost=3117 steps=224
+  s=6 n=250 target=173 marg=2 words=3570 best_cost=4217 steps=208
+  s=1 n=255 target=177 marg=1 words=3570 best_cost=6024 steps=336
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=2040(proj) lb[n0]=176 line=144 cand_s=0..32 maxm=9 (0.0s) h=1311021021  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=23460 best_cost=2001 steps=336
+  s=31 n=224 target=153 marg=8 words=17340 best_cost=1153 steps=416
+  s=26 n=229 target=157 marg=7 words=3060 best_cost=1649 steps=352
+  s=21 n=234 target=161 marg=6 words=3060 best_cost=2291 steps=288
+  s=20 n=235 target=161 marg=5 words=3060 best_cost=1296 steps=368
+  s=15 n=240 target=165 marg=4 words=3060 best_cost=1835 steps=288
+  s=10 n=245 target=169 marg=3 words=3060 best_cost=2587 steps=256
+  s=5 n=250 target=173 marg=2 words=3060 best_cost=3598 steps=256
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=3060(proj) lb[n0]=176 line=147 cand_s=0..33 maxm=9 (0.0s) h=1311021021  ext_mu=3
+  s=33 n=223 target=153 marg=9 words=23460 best_cost=2001 steps=336
+  s=32 n=224 target=153 marg=8 words=23460 best_cost=1153 steps=400
+  s=27 n=229 target=157 marg=7 words=3060 best_cost=1649 steps=352
+  s=22 n=234 target=161 marg=6 words=3060 best_cost=2291 steps=304
+  s=21 n=235 target=161 marg=5 words=3060 best_cost=1296 steps=352
+  s=16 n=240 target=165 marg=4 words=3060 best_cost=1835 steps=288
+  s=11 n=245 target=169 marg=3 words=3060 best_cost=2587 steps=256
+  s=6 n=250 target=173 marg=2 words=3060 best_cost=3598 steps=240
+  s=1 n=255 target=177 marg=1 words=3060 best_cost=5100 steps=384
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=561(proj) lb[n0]=176 line=156 cand_s=0..32 maxm=9 (0.0s) h=1203100331  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=18224 best_cost=212 steps=480
+  s=31 n=224 target=153 marg=8 words=18224 best_cost=190 steps=1136
+  s=26 n=229 target=157 marg=7 words=18224 best_cost=378 steps=736
+  s=21 n=234 target=161 marg=6 words=18224 best_cost=679 steps=496
+  s=20 n=235 target=161 marg=5 words=18224 best_cost=319 steps=816
+  s=15 n=240 target=165 marg=4 words=13056 best_cost=352 steps=688
+  s=10 n=245 target=169 marg=3 words=816 best_cost=628 steps=816
+  s=5 n=250 target=173 marg=2 words=816 best_cost=973 steps=880
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=816(proj) lb[n0]=176 line=157 cand_s=0..33 maxm=9 (0.0s) h=1203100331  ext_mu=1
+  s=33 n=223 target=153 marg=9 words=18224 best_cost=212 steps=496
+  s=32 n=224 target=153 marg=8 words=18224 best_cost=190 steps=1200
+  s=27 n=229 target=157 marg=7 words=18224 best_cost=272 steps=768
+  s=22 n=234 target=161 marg=6 words=18224 best_cost=646 steps=512
+  s=21 n=235 target=161 marg=5 words=18224 best_cost=271 steps=816
+  s=16 n=240 target=165 marg=4 words=18224 best_cost=165 steps=640
+  s=11 n=245 target=169 marg=3 words=816 best_cost=628 steps=816
+  s=6 n=250 target=173 marg=2 words=816 best_cost=973 steps=896
+  s=1 n=255 target=177 marg=1 words=816 best_cost=1377 steps=2208
+BASE q=4 k=9 n0=255 lam=1 d0=175 A_d0=255(proj) lb[n0]=176 line=184 cand_s=0..32 maxm=9 (0.0s) h=1333333331  ext_mu=0
+  s=32 n=223 target=153 marg=9 words=15555 best_cost=1079 steps=384
+  s=31 n=224 target=153 marg=8 words=15555 best_cost=511 steps=592
+  s=26 n=229 target=157 marg=7 words=7395 best_cost=745 steps=448
+  s=21 n=234 target=161 marg=6 words=7395 best_cost=1066 steps=368
+  s=20 n=235 target=161 marg=5 words=5355 best_cost=469 steps=608
+  s=15 n=240 target=165 marg=4 words=3315 best_cost=672 steps=464
+  s=10 n=245 target=169 marg=3 words=3315 best_cost=952 steps=352
+  s=5 n=250 target=173 marg=2 words=3315 best_cost=1288 steps=272
+BASE q=4 k=9 n0=256 lam=1 d0=176 A_d0=1275(proj) lb[n0]=176 line=185 cand_s=0..33 maxm=9 (0.0s) h=1333333331  ext_mu=1
+  s=33 n=223 target=153 marg=9 words=15555 best_cost=1103 steps=384
+  s=32 n=224 target=153 marg=8 words=15555 best_cost=523 steps=576
+  s=27 n=229 target=157 marg=7 words=7395 best_cost=753 steps=464
+  s=22 n=234 target=161 marg=6 words=7395 best_cost=1064 steps=368
+  s=21 n=235 target=161 marg=5 words=5355 best_cost=466 steps=592
+  s=16 n=240 target=165 marg=4 words=5355 best_cost=672 steps=448
+  s=11 n=245 target=169 marg=3 words=3315 best_cost=952 steps=336
+  s=6 n=250 target=173 marg=2 words=3315 best_cost=1288 steps=272
+  s=1 n=255 target=177 marg=1 words=1275 best_cost=1530 steps=1088
+BASE q=4 k=9 n0=255 lam=1 d0=168 A_d0=3400(proj) lb[n0]=176 line=196 cand_s=0..5 maxm=9 (0.0s) h=3232320221  ext_mu=0
+  s=5 n=250 target=173 marg=9 words=3400 best_cost=28200 steps=576
+BASE q=4 k=9 n0=256 lam=1 d0=168 A_d0=3400(proj) lb[n0]=176 line=197 cand_s=0..1 maxm=9 (0.0s) h=3232320221  ext_mu=1
+  s=1 n=255 target=177 marg=9 words=3400 best_cost=30600 steps=608
+BASE q=4 k=9 n0=255 lam=1 d0=168 A_d0=425(proj) lb[n0]=176 line=200 cand_s=0..5 maxm=9 (0.0s) h=3213311321  ext_mu=0
+  s=5 n=250 target=173 marg=9 words=4165 best_cost=11439 steps=304
+BASE q=4 k=9 n0=256 lam=1 d0=168 A_d0=425(proj) lb[n0]=176 line=201 cand_s=0..1 maxm=9 (0.0s) h=3213311321  ext_mu=1
+  s=1 n=255 target=177 marg=9 words=4165 best_cost=13005 steps=288
+DONE hits=0 skipped=148 dups=22

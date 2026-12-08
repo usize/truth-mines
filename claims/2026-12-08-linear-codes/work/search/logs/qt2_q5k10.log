@@ -1,0 +1,345 @@
+INSTANCE q=5 k=10 m=62 lam=1 line=0 dbase=36 H=73191 wcut=43 nfac=4 lb2m=89 theta_all=88 h=13211323031  (prep 0.1s)
+  done m=62 line=0 cands=2441406 survivors=0 fullchecked=0 time=4.5s
+INSTANCE q=5 k=10 m=62 lam=1 line=1 dbase=37 H=72478 wcut=43 nfac=4 lb2m=89 theta_all=88 h=40133200041  (prep 0.1s)
+  done m=62 line=1 cands=2441406 survivors=0 fullchecked=0 time=2.9s
+INSTANCE q=5 k=10 m=62 lam=1 line=2 dbase=25 H=68944 wcut=43 nfac=4 lb2m=89 theta_all=88 h=44131111301  (prep 0.1s)
+  done m=62 line=2 cands=2441406 survivors=0 fullchecked=0 time=2.8s
+INSTANCE q=5 k=10 m=62 lam=1 line=3 dbase=31 H=75795 wcut=43 nfac=4 lb2m=89 theta_all=88 h=14444011021  (prep 0.2s)
+  done m=62 line=3 cands=2441406 survivors=0 fullchecked=0 time=2.7s
+INSTANCE q=5 k=10 m=62 lam=1 line=4 dbase=32 H=70153 wcut=43 nfac=4 lb2m=89 theta_all=88 h=13411434301  (prep 0.1s)
+  done m=62 line=4 cands=2441406 survivors=0 fullchecked=0 time=3.0s
+INSTANCE q=5 k=10 m=62 lam=1 line=5 dbase=25 H=71331 wcut=43 nfac=4 lb2m=89 theta_all=88 h=42423210411  (prep 0.1s)
+  done m=62 line=5 cands=2441406 survivors=0 fullchecked=0 time=2.8s
+INSTANCE q=5 k=10 m=62 lam=1 line=6 dbase=25 H=65627 wcut=43 nfac=4 lb2m=89 theta_all=88 h=11040314341  (prep 0.1s)
+  done m=62 line=6 cands=2441406 survivors=0 fullchecked=0 time=2.7s
+INSTANCE q=5 k=10 m=62 lam=1 line=7 dbase=30 H=63457 wcut=43 nfac=4 lb2m=89 theta_all=88 h=43242442441  (prep 0.1s)
+  done m=62 line=7 cands=2441406 survivors=0 fullchecked=0 time=2.6s
+INSTANCE q=5 k=10 m=62 lam=1 line=8 dbase=31 H=72447 wcut=43 nfac=4 lb2m=89 theta_all=88 h=13043220421  (prep 0.1s)
+  done m=62 line=8 cands=2441406 survivors=0 fullchecked=0 time=2.8s
+INSTANCE q=5 k=10 m=62 lam=1 line=9 dbase=32 H=76601 wcut=43 nfac=4 lb2m=89 theta_all=88 h=13203441331  (prep 0.1s)
+  done m=62 line=9 cands=2441406 survivors=0 fullchecked=0 time=3.2s
+INSTANCE q=5 k=10 m=62 lam=1 line=10 dbase=32 H=63085 wcut=43 nfac=4 lb2m=89 theta_all=88 h=41324314021  (prep 0.2s)
+  done m=62 line=10 cands=2441406 survivors=0 fullchecked=0 time=3.8s
+INSTANCE q=5 k=10 m=62 lam=1 line=11 dbase=36 H=74989 wcut=43 nfac=4 lb2m=89 theta_all=88 h=13103142211  (prep 0.1s)
+  done m=62 line=11 cands=2441406 survivors=0 fullchecked=0 time=4.1s
+INSTANCE q=5 k=10 m=56 lam=1 line=12 dbase=16 H=57713 wcut=38 nfac=6 lb2m=77 theta_all=78 h=12233424401  (prep 0.1s)
+  done m=56 line=12 cands=2441406 survivors=0 fullchecked=0 time=2.8s
+INSTANCE q=5 k=10 m=56 lam=1 line=13 dbase=28 H=58056 wcut=38 nfac=6 lb2m=77 theta_all=78 h=32041020111  (prep 0.1s)
+  done m=56 line=13 cands=2441406 survivors=0 fullchecked=0 time=2.8s
+INSTANCE q=5 k=10 m=56 lam=1 line=14 dbase=21 H=98306 wcut=39 nfac=6 lb2m=77 theta_all=78 h=13321041041  (prep 0.2s)
+  done m=56 line=14 cands=2441406 survivors=0 fullchecked=0 time=2.8s
+INSTANCE q=5 k=10 m=56 lam=1 line=15 dbase=16 H=57713 wcut=38 nfac=6 lb2m=77 theta_all=78 h=40011241121  (prep 0.1s)
+  done m=56 line=15 cands=2441406 survivors=0 fullchecked=0 time=2.6s
+INSTANCE q=5 k=10 m=56 lam=1 line=16 dbase=16 H=57713 wcut=38 nfac=6 lb2m=77 theta_all=78 h=42411241001  (prep 0.1s)
+  done m=56 line=16 cands=2441406 survivors=0 fullchecked=0 time=2.6s
+INSTANCE q=5 k=10 m=56 lam=1 line=17 dbase=8 H=81541 wcut=39 nfac=6 lb2m=77 theta_all=78 h=44220002211  (prep 0.1s)
+  done m=56 line=17 cands=2441406 survivors=0 fullchecked=0 time=2.6s
+INSTANCE q=5 k=10 m=56 lam=1 line=18 dbase=26 H=56152 wcut=38 nfac=6 lb2m=77 theta_all=78 h=20431033301  (prep 0.1s)
+  done m=56 line=18 cands=2441406 survivors=0 fullchecked=0 time=3.6s
+INSTANCE q=5 k=10 m=56 lam=1 line=19 dbase=28 H=58056 wcut=38 nfac=6 lb2m=77 theta_all=78 h=34201024031  (prep 0.2s)
+  done m=56 line=19 cands=2441406 survivors=0 fullchecked=0 time=3.7s
+INSTANCE q=5 k=10 m=56 lam=1 line=20 dbase=20 H=91264 wcut=39 nfac=6 lb2m=77 theta_all=78 h=21142302131  (prep 0.2s)
+  done m=56 line=20 cands=2441406 survivors=0 fullchecked=0 time=3.6s
+INSTANCE q=5 k=10 m=56 lam=1 line=21 dbase=16 H=91957 wcut=39 nfac=6 lb2m=77 theta_all=78 h=33223330011  (prep 0.1s)
+  done m=56 line=21 cands=2441406 survivors=0 fullchecked=0 time=3.4s
+INSTANCE q=5 k=10 m=56 lam=1 line=22 dbase=21 H=98306 wcut=39 nfac=6 lb2m=77 theta_all=78 h=42021014241  (prep 0.1s)
+  done m=56 line=22 cands=2441406 survivors=0 fullchecked=0 time=3.7s
+INSTANCE q=5 k=10 m=56 lam=1 line=23 dbase=20 H=91264 wcut=39 nfac=6 lb2m=77 theta_all=78 h=34310412331  (prep 0.1s)
+  done m=56 line=23 cands=2441406 survivors=0 fullchecked=0 time=3.2s
+INSTANCE q=5 k=10 m=52 lam=1 line=24 dbase=24 H=98410 wcut=36 nfac=3 lb2m=69 theta_all=70 h=22113444221  (prep 0.2s)
+  done m=52 line=24 cands=2441406 survivors=0 fullchecked=0 time=5.2s
+INSTANCE q=5 k=10 m=52 lam=1 line=25 dbase=24 H=45175 wcut=35 nfac=3 lb2m=69 theta_all=70 h=33442143311  (prep 0.1s)
+  done m=52 line=25 cands=2441406 survivors=0 fullchecked=0 time=3.2s
+INSTANCE q=5 k=10 m=52 lam=1 line=26 dbase=27 H=50219 wcut=35 nfac=3 lb2m=69 theta_all=70 h=31204324041  (prep 0.1s)
+  done m=52 line=26 cands=2441406 survivors=0 fullchecked=0 time=15.2s
+INSTANCE q=5 k=10 m=52 lam=1 line=27 dbase=29 H=49010 wcut=35 nfac=3 lb2m=69 theta_all=70 h=33212121101  (prep 0.1s)
+  done m=52 line=27 cands=2441406 survivors=0 fullchecked=0 time=17.1s
+INSTANCE q=5 k=10 m=52 lam=1 line=28 dbase=24 H=49389 wcut=35 nfac=3 lb2m=69 theta_all=70 h=40310020041  (prep 0.2s)
+  done m=52 line=28 cands=2441406 survivors=0 fullchecked=0 time=5.4s
+INSTANCE q=5 k=10 m=52 lam=1 line=29 dbase=27 H=46397 wcut=35 nfac=3 lb2m=69 theta_all=70 h=24102433411  (prep 0.1s)
+  done m=52 line=29 cands=2441406 survivors=0 fullchecked=0 time=11.2s
+INSTANCE q=5 k=10 m=52 lam=1 line=30 dbase=24 H=99673 wcut=36 nfac=3 lb2m=69 theta_all=70 h=43421031241  (prep 0.2s)
+  done m=52 line=30 cands=2441406 survivors=0 fullchecked=0 time=5.0s
+INSTANCE q=5 k=10 m=52 lam=1 line=31 dbase=26 H=48297 wcut=35 nfac=3 lb2m=69 theta_all=70 h=40434441321  (prep 0.2s)
+  done m=52 line=31 cands=2441406 survivors=0 fullchecked=0 time=9.9s
+INSTANCE q=5 k=10 m=52 lam=1 line=32 dbase=26 H=48297 wcut=35 nfac=3 lb2m=69 theta_all=70 h=10430221121  (prep 0.2s)
+  done m=52 line=32 cands=2441406 survivors=0 fullchecked=0 time=9.9s
+INSTANCE q=5 k=10 m=52 lam=1 line=33 dbase=27 H=50219 wcut=35 nfac=3 lb2m=69 theta_all=70 h=31442031411  (prep 0.2s)
+  done m=52 line=33 cands=2441406 survivors=0 fullchecked=0 time=15.4s
+INSTANCE q=5 k=10 m=52 lam=1 line=34 dbase=24 H=77272 wcut=35 nfac=3 lb2m=69 theta_all=70 h=20314012241  (prep 0.1s)
+  done m=52 line=34 cands=2441406 survivors=0 fullchecked=0 time=5.4s
+INSTANCE q=5 k=10 m=52 lam=1 line=35 dbase=24 H=53027 wcut=35 nfac=3 lb2m=69 theta_all=70 h=20140320021  (prep 0.2s)
+  done m=52 line=35 cands=2441406 survivors=0 fullchecked=0 time=5.8s
+INSTANCE q=5 k=10 m=52 lam=4 line=36 dbase=24 H=95942 wcut=36 nfac=1 lb2m=69 theta_all=70 h=31223013111  (prep 0.2s)
+  done m=52 line=36 cands=2441406 survivors=0 fullchecked=0 time=5.6s
+INSTANCE q=5 k=10 m=52 lam=4 line=37 dbase=16 H=21166 wcut=35 nfac=1 lb2m=69 theta_all=70 h=30301020401  (prep 0.2s)
+  done m=52 line=37 cands=2441406 survivors=0 fullchecked=0 time=3.6s
+INSTANCE q=5 k=10 m=52 lam=4 line=38 dbase=26 H=43500 wcut=35 nfac=1 lb2m=69 theta_all=70 h=21444121311  (prep 0.2s)
+  done m=52 line=38 cands=2441406 survivors=0 fullchecked=0 time=7.2s
+INSTANCE q=5 k=10 m=52 lam=4 line=39 dbase=26 H=43500 wcut=35 nfac=1 lb2m=69 theta_all=70 h=30132242301  (prep 0.1s)
+  done m=52 line=39 cands=2441406 survivors=0 fullchecked=0 time=6.5s
+INSTANCE q=5 k=10 m=52 lam=4 line=40 dbase=26 H=51222 wcut=35 nfac=1 lb2m=69 theta_all=70 h=33211304211  (prep 0.1s)
+  done m=52 line=40 cands=2441406 survivors=0 fullchecked=0 time=15.6s
+INSTANCE q=5 k=10 m=52 lam=4 line=41 dbase=26 H=47218 wcut=35 nfac=1 lb2m=69 theta_all=70 h=23202431041  (prep 0.1s)
+  done m=52 line=41 cands=2441406 survivors=0 fullchecked=0 time=4.4s
+INSTANCE q=5 k=10 m=52 lam=4 line=42 dbase=26 H=46698 wcut=35 nfac=1 lb2m=69 theta_all=70 h=30003121231  (prep 0.1s)
+  done m=52 line=42 cands=2441406 survivors=0 fullchecked=0 time=9.1s
+INSTANCE q=5 k=10 m=52 lam=4 line=43 dbase=26 H=46698 wcut=35 nfac=1 lb2m=69 theta_all=70 h=31032302201  (prep 0.1s)
+  done m=52 line=43 cands=2441406 survivors=0 fullchecked=0 time=9.9s
+INSTANCE q=5 k=10 m=52 lam=4 line=44 dbase=26 H=51222 wcut=35 nfac=1 lb2m=69 theta_all=70 h=30343222131  (prep 0.1s)
+  done m=52 line=44 cands=2441406 survivors=0 fullchecked=0 time=11.5s
+INSTANCE q=5 k=10 m=52 lam=4 line=45 dbase=26 H=46698 wcut=35 nfac=1 lb2m=69 theta_all=70 h=32411410001  (prep 0.1s)
+  done m=52 line=45 cands=2441406 survivors=0 fullchecked=0 time=9.1s
+INSTANCE q=5 k=10 m=52 lam=4 line=46 dbase=26 H=47218 wcut=35 nfac=1 lb2m=69 theta_all=70 h=23214344041  (prep 0.1s)
+  done m=52 line=46 cands=2441406 survivors=0 fullchecked=0 time=3.8s
+INSTANCE q=5 k=10 m=52 lam=4 line=47 dbase=26 H=51222 wcut=35 nfac=1 lb2m=69 theta_all=70 h=34344240101  (prep 0.1s)
+  done m=52 line=47 cands=2441406 survivors=0 fullchecked=0 time=11.1s
+INSTANCE q=5 k=10 m=48 lam=1 line=48 dbase=12 H=53435 wcut=32 nfac=9 lb2m=63 theta_all=63 h=24003220101  (prep 0.1s)
+  done m=48 line=48 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=48 lam=1 line=49 dbase=20 H=48888 wcut=32 nfac=9 lb2m=63 theta_all=63 h=41404210441  (prep 0.1s)
+  done m=48 line=49 cands=2441406 survivors=0 fullchecked=0 time=2.4s
+INSTANCE q=5 k=10 m=48 lam=1 line=50 dbase=19 H=50726 wcut=32 nfac=9 lb2m=63 theta_all=63 h=13022123301  (prep 0.1s)
+  done m=48 line=50 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=48 lam=1 line=51 dbase=20 H=50319 wcut=32 nfac=9 lb2m=63 theta_all=63 h=22324040441  (prep 0.1s)
+  done m=48 line=51 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=48 lam=1 line=52 dbase=12 H=39376 wcut=32 nfac=14 lb2m=63 theta_all=63 h=44022343431  (prep 0.1s)
+  done m=48 line=52 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=48 lam=1 line=53 dbase=12 H=70864 wcut=33 nfac=9 lb2m=63 theta_all=63 h=11240334421  (prep 0.1s)
+  done m=48 line=53 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=48 lam=1 line=54 dbase=20 H=52143 wcut=32 nfac=9 lb2m=63 theta_all=63 h=21134412321  (prep 0.1s)
+  done m=48 line=54 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=48 lam=1 line=55 dbase=12 H=95049 wcut=33 nfac=9 lb2m=63 theta_all=63 h=42234021221  (prep 0.1s)
+  done m=48 line=55 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=48 lam=1 line=56 dbase=8 H=90123 wcut=32 nfac=1 lb2m=63 theta_all=64 h=44402220111  (prep 0.1s)
+  done m=48 line=56 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=48 lam=1 line=57 dbase=16 H=51291 wcut=32 nfac=9 lb2m=63 theta_all=63 h=21333232411  (prep 0.1s)
+  done m=48 line=57 cands=2441406 survivors=0 fullchecked=0 time=2.6s
+INSTANCE q=5 k=10 m=48 lam=1 line=58 dbase=16 H=51291 wcut=32 nfac=9 lb2m=63 theta_all=63 h=30414120241  (prep 0.1s)
+  done m=48 line=58 cands=2441406 survivors=0 fullchecked=0 time=2.6s
+INSTANCE q=5 k=10 m=48 lam=1 line=59 dbase=12 H=87688 wcut=32 nfac=1 lb2m=63 theta_all=64 h=22234321031  (prep 0.1s)
+  done m=48 line=59 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=44 lam=1 line=60 dbase=21 H=73480 wcut=29 nfac=0 lb2m=56 theta_all=57 h=20334122101  (prep 0.1s)
+  done m=44 line=60 cands=2441406 survivors=0 fullchecked=0 time=3.3s
+INSTANCE q=5 k=10 m=44 lam=1 line=61 dbase=18 H=74800 wcut=29 nfac=0 lb2m=56 theta_all=57 h=31100314231  (prep 0.1s)
+  done m=44 line=61 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=44 lam=1 line=62 dbase=18 H=74800 wcut=29 nfac=0 lb2m=56 theta_all=57 h=21432100221  (prep 0.1s)
+  done m=44 line=62 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=44 lam=1 line=63 dbase=21 H=73480 wcut=29 nfac=0 lb2m=56 theta_all=57 h=22343441121  (prep 0.1s)
+  done m=44 line=63 cands=2441406 survivors=0 fullchecked=0 time=3.4s
+INSTANCE q=5 k=10 m=42 lam=1 line=64 dbase=14 H=73496 wcut=28 nfac=6 lb2m=53 theta_all=53 h=42110004431  (prep 0.1s)
+  done m=42 line=64 cands=2441406 survivors=0 fullchecked=0 time=11.4s
+INSTANCE q=5 k=10 m=42 lam=1 line=65 dbase=14 H=81255 wcut=28 nfac=2 lb2m=53 theta_all=54 h=10330303301  (prep 0.1s)
+  done m=42 line=65 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=42 lam=1 line=66 dbase=12 H=82361 wcut=28 nfac=2 lb2m=53 theta_all=54 h=11223332211  (prep 0.1s)
+  done m=42 line=66 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=42 lam=1 line=67 dbase=6 H=76660 wcut=28 nfac=6 lb2m=53 theta_all=53 h=42310004231  (prep 0.1s)
+  done m=42 line=67 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=42 lam=1 line=68 dbase=14 H=73496 wcut=28 nfac=6 lb2m=53 theta_all=53 h=44311044211  (prep 0.1s)
+  done m=42 line=68 cands=2441406 survivors=0 fullchecked=0 time=11.4s
+INSTANCE q=5 k=10 m=42 lam=1 line=69 dbase=14 H=76835 wcut=28 nfac=6 lb2m=53 theta_all=53 h=40331042201  (prep 0.1s)
+  done m=42 line=69 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=42 lam=1 line=70 dbase=14 H=81255 wcut=28 nfac=2 lb2m=53 theta_all=54 h=14402420441  (prep 0.1s)
+  done m=42 line=70 cands=2441406 survivors=0 fullchecked=0 time=2.4s
+INSTANCE q=5 k=10 m=42 lam=1 line=71 dbase=14 H=76835 wcut=28 nfac=6 lb2m=53 theta_all=53 h=41332032241  (prep 0.1s)
+  done m=42 line=71 cands=2441406 survivors=0 fullchecked=0 time=2.5s
+INSTANCE q=5 k=10 m=42 lam=1 line=72 dbase=6 H=93586 wcut=29 nfac=6 lb2m=53 theta_all=53 h=40040001001  (prep 0.1s)
+  done m=42 line=72 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=42 lam=2 line=73 dbase=14 H=77874 wcut=28 nfac=2 lb2m=53 theta_all=54 h=32112144321  (prep 0.1s)
+  done m=42 line=73 cands=2441406 survivors=0 fullchecked=0 time=3.0s
+INSTANCE q=5 k=10 m=42 lam=2 line=74 dbase=19 H=71366 wcut=28 nfac=2 lb2m=53 theta_all=54 h=34443411241  (prep 0.1s)
+  done m=42 line=74 cands=2441406 survivors=0 fullchecked=0 time=6.0s
+INSTANCE q=5 k=10 m=42 lam=2 line=75 dbase=15 H=65906 wcut=28 nfac=2 lb2m=53 theta_all=54 h=32431122221  (prep 0.1s)
+  done m=42 line=75 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=42 lam=2 line=76 dbase=19 H=71366 wcut=28 nfac=2 lb2m=53 theta_all=54 h=30113414301  (prep 0.1s)
+  done m=42 line=76 cands=2441406 survivors=0 fullchecked=0 time=6.4s
+INSTANCE q=5 k=10 m=42 lam=2 line=77 dbase=14 H=73170 wcut=28 nfac=2 lb2m=53 theta_all=54 h=34202140141  (prep 0.1s)
+  done m=42 line=77 cands=2441406 survivors=0 fullchecked=0 time=2.7s
+INSTANCE q=5 k=10 m=42 lam=2 line=78 dbase=20 H=71618 wcut=28 nfac=2 lb2m=53 theta_all=54 h=34200300141  (prep 0.1s)
+  done m=42 line=78 cands=2441406 survivors=0 fullchecked=0 time=12.8s
+INSTANCE q=5 k=10 m=42 lam=2 line=79 dbase=14 H=77874 wcut=28 nfac=2 lb2m=53 theta_all=54 h=34042341041  (prep 0.1s)
+  done m=42 line=79 cands=2441406 survivors=0 fullchecked=0 time=3.2s
+INSTANCE q=5 k=10 m=42 lam=2 line=80 dbase=20 H=71618 wcut=28 nfac=2 lb2m=53 theta_all=54 h=33203110131  (prep 0.1s)
+  done m=42 line=80 cands=2441406 survivors=0 fullchecked=0 time=16.6s
+INSTANCE q=5 k=10 m=42 lam=2 line=81 dbase=15 H=65906 wcut=28 nfac=2 lb2m=53 theta_all=54 h=34104330341  (prep 0.1s)
+  done m=42 line=81 cands=2441406 survivors=0 fullchecked=0 time=3.3s
+INSTANCE q=5 k=10 m=39 lam=1 line=82 dbase=16 H=83632 wcut=26 nfac=1 lb2m=50 theta_all=49 h=12221422011  (prep 0.1s)
+  done m=39 line=82 cands=2441406 survivors=0 fullchecked=0 time=2.5s
+INSTANCE q=5 k=10 m=39 lam=1 line=83 dbase=18 H=95553 wcut=26 nfac=1 lb2m=50 theta_all=49 h=13111302301  (prep 0.2s)
+  done m=39 line=83 cands=2441406 survivors=0 fullchecked=0 time=29.7s
+INSTANCE q=5 k=10 m=39 lam=1 line=84 dbase=18 H=95553 wcut=26 nfac=1 lb2m=50 theta_all=49 h=13234013411  (prep 0.1s)
+  done m=39 line=84 cands=2441406 survivors=0 fullchecked=0 time=30.3s
+INSTANCE q=5 k=10 m=39 lam=1 line=85 dbase=16 H=83398 wcut=26 nfac=1 lb2m=50 theta_all=49 h=13100040341  (prep 0.1s)
+  done m=39 line=85 cands=2441406 survivors=156 fullchecked=40 time=45.5s
+INSTANCE q=5 k=10 m=39 lam=1 line=86 dbase=16 H=83632 wcut=26 nfac=1 lb2m=50 theta_all=49 h=14003303301  (prep 0.2s)
+  done m=39 line=86 cands=2441406 survivors=0 fullchecked=0 time=2.7s
+INSTANCE q=5 k=10 m=39 lam=1 line=87 dbase=16 H=83398 wcut=26 nfac=1 lb2m=50 theta_all=49 h=13113004041  (prep 0.2s)
+  done m=39 line=87 cands=2441406 survivors=156 fullchecked=40 time=44.7s
+INSTANCE q=5 k=10 m=39 lam=1 line=88 dbase=19 H=96528 wcut=26 nfac=1 lb2m=50 theta_all=49 h=13344440141  (prep 0.1s)
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  done m=39 line=88 cands=2441406 survivors=39 fullchecked=39 time=29.9s
+INSTANCE q=5 k=10 m=39 lam=1 line=89 dbase=16 H=83398 wcut=26 nfac=1 lb2m=50 theta_all=49 h=10243443131  (prep 0.1s)
+  done m=39 line=89 cands=2441406 survivors=156 fullchecked=40 time=35.7s
+INSTANCE q=5 k=10 m=39 lam=1 line=90 dbase=14 H=92043 wcut=26 nfac=1 lb2m=50 theta_all=49 h=13220202231  (prep 0.1s)
+  done m=39 line=90 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=39 lam=1 line=91 dbase=18 H=81253 wcut=26 nfac=1 lb2m=50 theta_all=49 h=12323312241  (prep 0.1s)
+  done m=39 line=91 cands=2441406 survivors=0 fullchecked=0 time=17.1s
+INSTANCE q=5 k=10 m=39 lam=1 line=92 dbase=19 H=96528 wcut=26 nfac=1 lb2m=50 theta_all=49 h=12120113421  (prep 0.1s)
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  done m=39 line=92 cands=2441406 survivors=39 fullchecked=39 time=27.1s
+INSTANCE q=5 k=10 m=39 lam=1 line=93 dbase=18 H=95553 wcut=26 nfac=1 lb2m=50 theta_all=49 h=10320311131  (prep 0.2s)
+  done m=39 line=93 cands=2441406 survivors=0 fullchecked=0 time=29.0s
+INSTANCE q=5 k=10 m=38 lam=1 line=94 dbase=16 H=60610 wcut=25 nfac=1 lb2m=48 theta_all=47 h=41201441431  (prep 0.1s)
+  done m=38 line=94 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=38 lam=1 line=95 dbase=16 H=60610 wcut=25 nfac=1 lb2m=48 theta_all=47 h=43111440311  (prep 0.1s)
+  done m=38 line=95 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=36 lam=1 line=96 dbase=8 H=45668 wcut=23 nfac=6 lb2m=44 theta_all=45 h=42200100321  (prep 0.2s)
+  done m=36 line=96 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=36 lam=1 line=97 dbase=8 H=99558 wcut=24 nfac=6 lb2m=44 theta_all=45 h=24311433201  (prep 0.1s)
+  done m=36 line=97 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=36 lam=1 line=98 dbase=4 H=41817 wcut=23 nfac=6 lb2m=44 theta_all=45 h=31000000031  (prep 0.1s)
+  done m=36 line=98 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=36 lam=1 line=99 dbase=8 H=89715 wcut=23 nfac=6 lb2m=44 theta_all=45 h=22044011011  (prep 0.2s)
+  done m=36 line=99 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=36 lam=1 line=100 dbase=8 H=85497 wcut=24 nfac=6 lb2m=44 theta_all=45 h=34042034021  (prep 0.1s)
+  done m=36 line=100 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=36 lam=1 line=101 dbase=8 H=99189 wcut=24 nfac=6 lb2m=44 theta_all=45 h=20441441421  (prep 0.2s)
+  done m=36 line=101 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=36 lam=1 line=102 dbase=8 H=94757 wcut=24 nfac=6 lb2m=44 theta_all=45 h=42013013021  (prep 0.1s)
+  done m=36 line=102 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=36 lam=1 line=103 dbase=8 H=40808 wcut=23 nfac=6 lb2m=44 theta_all=45 h=44311433211  (prep 0.1s)
+  done m=36 line=103 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=36 lam=1 line=104 dbase=8 H=40808 wcut=23 nfac=6 lb2m=44 theta_all=45 h=44322144211  (prep 0.2s)
+  done m=36 line=104 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=36 lam=1 line=105 dbase=8 H=91488 wcut=23 nfac=2 lb2m=44 theta_all=45 h=12213421311  (prep 0.1s)
+  done m=36 line=105 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=36 lam=1 line=106 dbase=4 H=41817 wcut=23 nfac=6 lb2m=44 theta_all=45 h=33000000011  (prep 0.1s)
+  done m=36 line=106 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=36 lam=1 line=107 dbase=8 H=89715 wcut=23 nfac=6 lb2m=44 theta_all=45 h=32023023041  (prep 0.1s)
+  done m=36 line=107 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=36 lam=4 line=108 dbase=10 H=98318 wcut=24 nfac=2 lb2m=44 theta_all=45 h=31042044041  (prep 0.1s)
+  done m=36 line=108 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=36 lam=4 line=109 dbase=10 H=36516 wcut=23 nfac=2 lb2m=44 theta_all=45 h=31112424231  (prep 0.1s)
+  done m=36 line=109 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=36 lam=4 line=110 dbase=10 H=98318 wcut=24 nfac=2 lb2m=44 theta_all=45 h=31004030041  (prep 0.1s)
+  done m=36 line=110 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=36 lam=4 line=111 dbase=10 H=74228 wcut=24 nfac=2 lb2m=44 theta_all=45 h=23331304121  (prep 0.1s)
+  done m=36 line=111 cands=2441406 survivors=0 fullchecked=0 time=2.6s
+INSTANCE q=5 k=10 m=36 lam=4 line=112 dbase=10 H=36516 wcut=23 nfac=2 lb2m=44 theta_all=45 h=31124100231  (prep 0.2s)
+  done m=36 line=112 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=36 lam=4 line=113 dbase=10 H=36516 wcut=23 nfac=2 lb2m=44 theta_all=45 h=33400133311  (prep 0.1s)
+  done m=36 line=113 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=36 lam=4 line=114 dbase=10 H=39458 wcut=23 nfac=2 lb2m=44 theta_all=45 h=33021004031  (prep 0.1s)
+  done m=36 line=114 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=36 lam=4 line=115 dbase=10 H=74226 wcut=24 nfac=2 lb2m=44 theta_all=45 h=20123143201  (prep 0.1s)
+  done m=36 line=115 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=36 lam=4 line=116 dbase=10 H=36516 wcut=23 nfac=2 lb2m=44 theta_all=45 h=21434342221  (prep 0.2s)
+  done m=36 line=116 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=36 lam=4 line=117 dbase=9 H=40276 wcut=23 nfac=2 lb2m=44 theta_all=45 h=20012011001  (prep 0.1s)
+  done m=36 line=117 cands=2441406 survivors=0 fullchecked=0 time=2.2s
+INSTANCE q=5 k=10 m=36 lam=4 line=118 dbase=10 H=39458 wcut=23 nfac=2 lb2m=44 theta_all=45 h=21030024011  (prep 0.2s)
+  done m=36 line=118 cands=2441406 survivors=0 fullchecked=0 time=2.3s
+INSTANCE q=5 k=10 m=36 lam=4 line=119 dbase=10 H=74228 wcut=24 nfac=2 lb2m=44 theta_all=45 h=23340233121  (prep 0.1s)
+  done m=36 line=119 cands=2441406 survivors=0 fullchecked=0 time=2.1s
+INSTANCE q=5 k=10 m=33 lam=1 line=120 dbase=12 H=58938 wcut=21 nfac=0 lb2m=40 theta_all=41 h=13043141211  (prep 0.1s)
+  done m=33 line=120 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=33 lam=1 line=121 dbase=12 H=58938 wcut=21 nfac=0 lb2m=40 theta_all=41 h=11214134031  (prep 0.1s)
+  done m=33 line=121 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=32 lam=1 line=122 dbase=4 H=90234 wcut=20 nfac=1 lb2m=39 theta_all=39 h=10200000301  (prep 0.1s)
+  done m=32 line=122 cands=2441406 survivors=0 fullchecked=0 time=1.7s
+INSTANCE q=5 k=10 m=32 lam=1 line=123 dbase=4 H=81272 wcut=21 nfac=3 lb2m=39 theta_all=38 h=41200000231  (prep 0.1s)
+  done m=32 line=123 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=32 lam=1 line=124 dbase=4 H=90234 wcut=20 nfac=3 lb2m=39 theta_all=38 h=20200000101  (prep 0.1s)
+  done m=32 line=124 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=32 lam=1 line=125 dbase=4 H=81272 wcut=21 nfac=3 lb2m=39 theta_all=38 h=14300000231  (prep 0.2s)
+  done m=32 line=125 cands=2441406 survivors=0 fullchecked=0 time=2.0s
+INSTANCE q=5 k=10 m=32 lam=1 line=126 dbase=4 H=90234 wcut=20 nfac=3 lb2m=39 theta_all=38 h=30300000101  (prep 0.1s)
+  done m=32 line=126 cands=2441406 survivors=0 fullchecked=0 time=1.8s
+INSTANCE q=5 k=10 m=32 lam=1 line=127 dbase=4 H=90234 wcut=20 nfac=1 lb2m=39 theta_all=39 h=10300000201  (prep 0.1s)
+  done m=32 line=127 cands=2441406 survivors=0 fullchecked=0 time=1.9s
+INSTANCE q=5 k=10 m=31 lam=1 line=128 dbase=15 H=78399 wcut=20 nfac=4 lb2m=38 theta_all=37 h=14104130321  (prep 0.1s)
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0
+  survivor passed full check: best gain over table 0

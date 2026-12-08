@@ -1,0 +1,4 @@
+BASE q=4 k=14 n0=255 lam=1 d0=172 A_d0=1028160(proj) lb[n0]=172 line=0 cand_s=0..59 maxm=7 (10.6s) h=201101030203201  ext_mu=0
+  s=41 n=214 target=135 marg=3 words=1028160 best_cost=0 steps=9734
+FOUND found4/q4_n214_k14_d135_punct_n0255_510486.txt
+DONE hits=1 skipped=0 dups=0

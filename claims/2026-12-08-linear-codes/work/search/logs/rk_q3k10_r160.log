@@ -1,0 +1,54 @@
+BASE q=3 k=10 n0=182 lam=1 d0=104 A_d0=91(proj) lb[n0]=108 line=57 cand_s=0..10 maxm=8 (0.0s) h=20001210201  ext_mu=0
+  s=10 n=172 target=103 marg=8 words=1820 best_cost=2731 steps=352
+  s=7 n=175 target=105 marg=7 words=1820 best_cost=3050 steps=352
+  s=5 n=177 target=106 marg=6 words=1820 best_cost=2691 steps=416
+  s=1 n=181 target=109 marg=5 words=1820 best_cost=3805 steps=752
+BASE q=3 k=10 n0=183 lam=1 d0=105 A_d0=91(proj) lb[n0]=108 line=58 cand_s=0..11 maxm=8 (0.0s) h=20001210201  ext_mu=1
+  s=11 n=172 target=103 marg=8 words=1820 best_cost=2731 steps=368
+  s=8 n=175 target=105 marg=7 words=1820 best_cost=3050 steps=368
+  s=6 n=177 target=106 marg=6 words=1820 best_cost=2691 steps=416
+  s=2 n=181 target=109 marg=5 words=1820 best_cost=3805 steps=704
+  s=1 n=182 target=109 marg=4 words=1820 best_cost=2730 steps=736
+BASE q=3 k=10 n0=182 lam=1 d0=101 A_d0=182(proj) lb[n0]=108 line=63 cand_s=0..1 maxm=8 (0.0s) h=21022001201  ext_mu=0
+  s=1 n=181 target=109 marg=8 words=2912 best_cost=5907 steps=544
+BASE q=3 k=10 n0=183 lam=1 d0=102 A_d0=182(proj) lb[n0]=108 line=65 cand_s=0..2 maxm=8 (0.0s) h=21022001201  ext_mu=2
+  s=2 n=181 target=109 marg=8 words=2912 best_cost=5907 steps=624
+  s=1 n=182 target=109 marg=7 words=2912 best_cost=4186 steps=544
+BASE q=3 k=10 n0=182 lam=1 d0=104 A_d0=819(proj) lb[n0]=108 line=66 cand_s=0..10 maxm=8 (0.0s) h=22201102221  ext_mu=0
+  s=10 n=172 target=103 marg=8 words=3094 best_cost=4742 steps=352
+  s=7 n=175 target=105 marg=7 words=3094 best_cost=5029 steps=384
+  s=5 n=177 target=106 marg=6 words=2548 best_cost=4679 steps=480
+  s=1 n=181 target=109 marg=5 words=1456 best_cost=5578 steps=928
+BASE q=3 k=10 n0=183 lam=1 d0=105 A_d0=819(proj) lb[n0]=108 line=67 cand_s=0..11 maxm=8 (0.0s) h=22201102221  ext_mu=1
+  s=11 n=172 target=103 marg=8 words=3094 best_cost=4691 steps=320
+  s=8 n=175 target=105 marg=7 words=3094 best_cost=5010 steps=416
+  s=6 n=177 target=106 marg=6 words=3094 best_cost=4677 steps=448
+  s=2 n=181 target=109 marg=5 words=1456 best_cost=5578 steps=848
+  s=1 n=182 target=109 marg=4 words=1456 best_cost=4732 steps=816
+BASE q=3 k=10 n0=182 lam=1 d0=104 A_d0=91(proj) lb[n0]=108 line=72 cand_s=0..10 maxm=8 (0.0s) h=21220222101  ext_mu=0
+  s=10 n=172 target=103 marg=8 words=2912 best_cost=2044 steps=432
+  s=7 n=175 target=105 marg=7 words=2912 best_cost=2175 steps=432
+  s=5 n=177 target=106 marg=6 words=2366 best_cost=1870 steps=448
+  s=1 n=181 target=109 marg=5 words=910 best_cost=2355 steps=1936
+BASE q=3 k=10 n0=183 lam=1 d0=105 A_d0=91(proj) lb[n0]=108 line=73 cand_s=0..11 maxm=8 (0.0s) h=21220222101  ext_mu=1
+  s=11 n=172 target=103 marg=8 words=2912 best_cost=1906 steps=384
+  s=8 n=175 target=105 marg=7 words=2912 best_cost=2019 steps=384
+  s=6 n=177 target=106 marg=6 words=2912 best_cost=1735 steps=416
+  s=2 n=181 target=109 marg=5 words=910 best_cost=2253 steps=2048
+  s=1 n=182 target=109 marg=4 words=910 best_cost=1718 steps=2064
+BASE q=3 k=10 n0=164 lam=2 d0=93 A_d0=656(proj) lb[n0]=97 line=102 cand_s=0..14 maxm=8 (0.0s) h=20100101011  ext_mu=0
+  s=14 n=150 target=88 marg=8 words=1804 best_cost=2494 steps=544
+  s=10 n=154 target=91 marg=7 words=1804 best_cost=3254 steps=624
+  s=3 n=161 target=97 marg=6 words=1804 best_cost=6056 steps=656
+  s=2 n=162 target=97 marg=5 words=1476 best_cost=5148 steps=928
+  s=1 n=163 target=97 marg=4 words=1476 best_cost=4296 steps=1104
+BASE q=3 k=10 n0=164 lam=2 d0=96 A_d0=1312(proj) lb[n0]=97 line=105 cand_s=0..20 maxm=8 (0.0s) h=22222101101  ext_mu=0
+  s=20 n=144 target=85 marg=8 words=5248 best_cost=1380 steps=608
+  s=19 n=145 target=85 marg=7 words=5248 best_cost=882 steps=560
+  s=15 n=149 target=88 marg=6 words=5248 best_cost=1347 steps=592
+  s=14 n=150 target=88 marg=5 words=1640 best_cost=832 steps=592
+  s=10 n=154 target=91 marg=4 words=1640 best_cost=1344 steps=592
+  s=3 n=161 target=97 marg=3 words=1640 best_cost=3674 steps=848
+  s=2 n=162 target=97 marg=2 words=1312 best_cost=2848 steps=1456
+  s=1 n=163 target=97 marg=1 words=1312 best_cost=2080 steps=1472
+DONE hits=0 skipped=58 dups=0

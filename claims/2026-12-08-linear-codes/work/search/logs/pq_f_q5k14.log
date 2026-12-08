@@ -1,0 +1,4 @@
+BASE q=5 k=14 n0=126 lam=1 d0=75 A_d0=126(proj) lb[n0]=77 line=39 cand_s=0..1 maxm=3 (163.7s) h=113004212400311
+  s=1 n=125 target=78 marg=3 words=17829 best_cost=21037 steps=32
+BASE q=5 k=14 n0=126 lam=1 d0=74 A_d0=378(proj) lb[n0]=77 line=41 cand_s=0..0 maxm=3 (134.8s) h=143312434213341
+Terminated

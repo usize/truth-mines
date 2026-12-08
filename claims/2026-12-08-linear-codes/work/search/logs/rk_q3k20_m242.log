@@ -1,0 +1,4 @@
+BASE q=3 k=20 n0=242 lam=1 d0=123 A_d0=1210(proj) lb[n0]=132 line=1560 cand_s=0..9 maxm=9 (196.0s) h=102010011000210021001  ext_mu=0
+  s=9 n=233 target=124 marg=9 words=156574 best_cost=33129 steps=32
+BASE q=3 k=20 n0=242 lam=1 d0=123 A_d0=1210(proj) lb[n0]=132 line=1563 cand_s=0..9 maxm=9 (194.1s) h=102202221110012001101  ext_mu=0
+Terminated

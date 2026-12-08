@@ -1,0 +1,30 @@
+BASE q=5 k=6 n0=104 lam=1 d0=78 A_d0=940(proj) lb[n0]=78 line=0 cand_s=0..41 maxm=8 (0.0s) h=2021401  ext_mu=0
+  s=41 n=63 target=46 marg=8 words=2838 best_cost=259 steps=3072
+  s=40 n=64 target=46 marg=7 words=2838 best_cost=107 steps=5760
+  s=35 n=69 target=50 marg=6 words=2838 best_cost=125 steps=4736
+  s=32 n=72 target=52 marg=5 words=1798 best_cost=75 steps=46291
+  s=26 n=78 target=57 marg=4 words=1278 best_cost=101 steps=4224
+  s=21 n=83 target=61 marg=3 words=1278 best_cost=138 steps=3552
+  s=15 n=89 target=66 marg=2 words=1278 best_cost=217 steps=2432
+  s=9 n=95 target=71 marg=1 words=1148 best_cost=293 steps=1840
+  s=3 n=101 target=76 marg=0 words=940 best_cost=381 steps=1456
+BASE q=5 k=6 n0=124 lam=1 d0=95 A_d0=1860(proj) lb[n0]=-1 line=1 cand_s=1..52 maxm=8 (0.0s) h=2220431  ext_mu=0
+  s=52 n=72 target=52 marg=8 words=2666 best_cost=44 steps=48149
+  s=46 n=78 target=57 marg=7 words=2666 best_cost=66 steps=37243
+  s=41 n=83 target=61 marg=6 words=2666 best_cost=71 steps=34993
+  s=35 n=89 target=66 marg=5 words=2666 best_cost=101 steps=3936
+  s=29 n=95 target=71 marg=4 words=1860 best_cost=131 steps=2528
+  s=23 n=101 target=76 marg=3 words=1860 best_cost=189 steps=2192
+  s=17 n=107 target=81 marg=2 words=1860 best_cost=342 steps=1584
+  s=16 n=108 target=81 marg=1 words=1860 best_cost=56 steps=33444
+  s=13 n=111 target=83 marg=0 words=1860 best_cost=5 steps=46581
+BASE q=5 k=6 n0=126 lam=2 d0=95 A_d0=1260(proj) lb[n0]=95 line=2 cand_s=0..43 maxm=8 (0.0s) h=3200031  ext_mu=0
+  s=43 n=83 target=61 marg=8 words=2016 best_cost=209 steps=2192
+  s=37 n=89 target=66 marg=7 words=2016 best_cost=337 steps=1664
+  s=31 n=95 target=71 marg=6 words=2016 best_cost=494 steps=1328
+  s=25 n=101 target=76 marg=5 words=2016 best_cost=678 steps=1136
+  s=19 n=107 target=81 marg=4 words=1260 best_cost=911 steps=1008
+  s=18 n=108 target=81 marg=3 words=1260 best_cost=435 steps=1280
+  s=15 n=111 target=83 marg=2 words=1260 best_cost=280 steps=1584
+  s=1 n=125 target=96 marg=1 words=1260 best_cost=2210 steps=4429
+DONE hits=0 skipped=0 dups=0

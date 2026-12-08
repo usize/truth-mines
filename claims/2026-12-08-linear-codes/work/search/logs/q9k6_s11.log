@@ -1,0 +1,81 @@
+INSTANCE q=9 k=6 m=40 lam=1 R=1763 nroots=0 dmin_block=20 h=3534031
+  n=80 ell=2 var=-1 delta=0 target=65 best_cost=92
+  n=120 ell=3 var=-1 delta=0 target=98 best_cost=60
+INSTANCE q=9 k=6 m=40 lam=1 R=1692 nroots=1 dmin_block=27 h=2128401
+  n=80 ell=2 var=-1 delta=0 target=65 best_cost=36
+  n=81 ell=2 var=3 delta=1 target=66 best_cost=36
+  n=82 ell=2 var=3 delta=2 target=67 best_cost=39
+  n=83 ell=2 var=3 delta=3 target=67 best_cost=12
+  n=120 ell=3 var=-1 delta=0 target=98 best_cost=3
+  n=121 ell=3 var=3 delta=1 target=99 best_cost=3
+  n=122 ell=3 var=3 delta=2 target=100 best_cost=3
+  n=123 ell=3 var=3 delta=3 target=101 best_cost=5
+INSTANCE q=9 k=6 m=48 lam=1 R=1499 nroots=2 dmin_block=16 h=3748581
+  n=96 ell=2 var=-1 delta=0 target=77 best_cost=92
+  n=97 ell=2 var=3 delta=1 target=78 best_cost=92
+  n=98 ell=2 var=3 delta=2 target=79 best_cost=92
+  n=99 ell=2 var=3 delta=3 target=80 best_cost=92
+  n=97 ell=2 var=6 delta=1 target=78 best_cost=92
+  n=98 ell=2 var=6 delta=2 target=79 best_cost=92
+  n=99 ell=2 var=6 delta=3 target=80 best_cost=92
+INSTANCE q=9 k=6 m=40 lam=1 R=1891 nroots=0 dmin_block=22 h=6653171
+  n=80 ell=2 var=-1 delta=0 target=65 best_cost=75
+  n=120 ell=3 var=-1 delta=0 target=98 best_cost=39
+INSTANCE q=9 k=6 m=48 lam=1 R=1726 nroots=0 dmin_block=24 h=4008561
+  n=96 ell=2 var=-1 delta=0 target=77 best_cost=96
+INSTANCE q=9 k=6 m=56 lam=1 R=1367 nroots=0 dmin_block=40 h=7422041
+  n=112 ell=2 var=-1 delta=0 target=91 best_cost=43
+INSTANCE q=9 k=6 m=40 lam=1 R=1686 nroots=0 dmin_block=24 h=2480441
+  n=80 ell=2 var=-1 delta=0 target=65 best_cost=74
+  n=120 ell=3 var=-1 delta=0 target=98 best_cost=27
+INSTANCE q=9 k=6 m=56 lam=1 R=1343 nroots=0 dmin_block=28 h=7713481
+  n=112 ell=2 var=-1 delta=0 target=91 best_cost=43
+INSTANCE q=9 k=6 m=56 lam=1 R=1224 nroots=1 dmin_block=35 h=2810661
+  n=112 ell=2 var=-1 delta=0 target=91 best_cost=19
+  n=113 ell=2 var=6 delta=1 target=92 best_cost=19
+  n=114 ell=2 var=6 delta=2 target=93 best_cost=19
+  n=115 ell=2 var=6 delta=3 target=94 best_cost=19
+INSTANCE q=9 k=6 m=40 lam=2 R=1683 nroots=1 dmin_block=27 h=7488551
+  n=80 ell=2 var=-1 delta=0 target=65 best_cost=22
+  n=81 ell=2 var=8 delta=1 target=66 best_cost=22
+  n=82 ell=2 var=8 delta=2 target=67 best_cost=26
+  n=83 ell=2 var=8 delta=3 target=67 best_cost=10
+  n=120 ell=3 var=-1 delta=0 target=98 best_cost=0
+FOUND found/q9_n120_k6_d98_qt_m40_181175.txt
+  n=121 ell=3 var=8 delta=1 target=99 best_cost=0
+FOUND found/q9_n121_k6_d99_qtx_m40_356924.txt
+  n=122 ell=3 var=8 delta=2 target=100 best_cost=0
+FOUND found/q9_n122_k6_d100_qtx_m40_184126.txt
+  n=123 ell=3 var=8 delta=3 target=101 best_cost=2
+INSTANCE q=9 k=6 m=52 lam=1 R=1322 nroots=1 dmin_block=26 h=1404141
+  n=104 ell=2 var=-1 delta=0 target=85 best_cost=112
+  n=105 ell=2 var=8 delta=1 target=85 best_cost=94
+  n=106 ell=2 var=8 delta=2 target=86 best_cost=94
+  n=107 ell=2 var=8 delta=3 target=87 best_cost=94
+INSTANCE q=9 k=6 m=60 lam=1 R=1220 nroots=0 dmin_block=20 h=4827411
+  n=120 ell=2 var=-1 delta=0 target=98 best_cost=97
+INSTANCE q=9 k=6 m=56 lam=1 R=1226 nroots=1 dmin_block=28 h=1170311
+  n=112 ell=2 var=-1 delta=0 target=91 best_cost=28
+  n=113 ell=2 var=2 delta=1 target=92 best_cost=28
+  n=114 ell=2 var=2 delta=2 target=93 best_cost=28
+  n=115 ell=2 var=2 delta=3 target=94 best_cost=28
+INSTANCE q=9 k=6 m=40 lam=1 R=1971 nroots=0 dmin_block=16 h=3187151
+  n=80 ell=2 var=-1 delta=0 target=65 best_cost=130
+  n=120 ell=3 var=-1 delta=0 target=98 best_cost=172
+INSTANCE q=9 k=6 m=24 lam=1 R=2898 nroots=0 dmin_block=8 h=2701401
+  n=48 ell=2 var=-1 delta=0 target=37 best_cost=45
+  n=72 ell=3 var=-1 delta=0 target=58 best_cost=72
+  n=96 ell=4 var=-1 delta=0 target=77 best_cost=22
+  n=120 ell=5 var=-1 delta=0 target=98 best_cost=34
+INSTANCE q=9 k=6 m=40 lam=1 R=1700 nroots=1 dmin_block=24 h=2025061
+  n=80 ell=2 var=-1 delta=0 target=65 best_cost=56
+  n=81 ell=2 var=1 delta=1 target=66 best_cost=57
+  n=82 ell=2 var=1 delta=2 target=67 best_cost=63
+  n=83 ell=2 var=1 delta=3 target=67 best_cost=26
+  n=120 ell=3 var=-1 delta=0 target=98 best_cost=22
+  n=121 ell=3 var=1 delta=1 target=99 best_cost=22
+  n=122 ell=3 var=1 delta=2 target=100 best_cost=22
+  n=123 ell=3 var=1 delta=3 target=101 best_cost=24
+INSTANCE q=9 k=6 m=30 lam=2 R=2252 nroots=3 dmin_block=16 h=2230621
+  n=60 ell=2 var=-1 delta=0 target=47 best_cost=48
+  n=61 ell=2 var=1 delta=1 target=48 best_cost=48

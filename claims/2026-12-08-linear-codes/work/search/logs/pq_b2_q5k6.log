@@ -1,0 +1,18 @@
+BASE q=5 k=6 n0=104 lam=1 d0=76 A_d0=208(proj) lb[n0]=78 line=0 cand_s=0..9 maxm=3 (0.0s) h=2422321
+  s=9 n=95 target=71 marg=3 words=836 best_cost=578 steps=1104
+  s=3 n=101 target=76 marg=2 words=628 best_cost=791 steps=1360
+BASE q=5 k=6 n0=104 lam=1 d0=78 A_d0=940(proj) lb[n0]=78 line=1 cand_s=0..21 maxm=3 (0.0s) h=2021401
+  s=21 n=83 target=61 marg=3 words=1278 best_cost=138 steps=1840
+  s=15 n=89 target=66 marg=2 words=1278 best_cost=217 steps=1264
+  s=9 n=95 target=71 marg=1 words=1148 best_cost=293 steps=944
+  s=3 n=101 target=76 marg=0 words=940 best_cost=381 steps=720
+BASE q=5 k=6 n0=124 lam=1 d0=95 A_d0=1860(proj) lb[n0]=-1 line=24 cand_s=1..23 maxm=3 (0.0s) h=2220431
+  s=23 n=101 target=76 marg=3 words=1860 best_cost=189 steps=800
+  s=17 n=107 target=81 marg=2 words=1860 best_cost=342 steps=640
+  s=16 n=108 target=81 marg=1 words=1860 best_cost=64 steps=12967
+  s=13 n=111 target=83 marg=0 words=1860 best_cost=5 steps=24298
+BASE q=5 k=6 n0=126 lam=2 d0=95 A_d0=1260(proj) lb[n0]=95 line=164 cand_s=0..18 maxm=3 (0.0s) h=3200031
+  s=18 n=108 target=81 marg=3 words=1260 best_cost=436 steps=656
+  s=15 n=111 target=83 marg=2 words=1260 best_cost=281 steps=800
+  s=1 n=125 target=96 marg=1 words=1260 best_cost=2210 steps=2064
+DONE hits=0 skipped=248 dups=44

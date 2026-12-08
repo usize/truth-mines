@@ -1,0 +1,9 @@
+BASE q=3 k=20 n0=242 lam=1 d0=132 A_d0=26862(proj) lb[n0]=132 line=0 cand_s=0..55 maxm=16 (264.0s) h=112002010010001222211  ext_mu=0
+  s=53 n=189 target=94 marg=14 words=27086697 best_cost=13 steps=784
+  s=50 n=192 target=96 marg=13 words=27086697 best_cost=20 steps=800
+  s=48 n=194 target=97 marg=12 words=27086697 best_cost=7 steps=816
+  s=47 n=195 target=97 marg=11 words=9836937 best_cost=0 steps=11
+FOUND found4/q3_n195_k20_d97_punct_n0242_219382.txt
+  s=46 n=196 target=98 marg=11 words=9836937 best_cost=0 steps=3052
+FOUND found4/q3_n196_k20_d98_punct_n0242_235359.txt
+  s=45 n=197 target=99 marg=11 words=9836937 best_cost=9 steps=2160

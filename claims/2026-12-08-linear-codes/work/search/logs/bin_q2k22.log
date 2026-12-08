@@ -1,0 +1,24 @@
+BASE q=2 k=22 n0=255 lam=1 d0=102 A_d0=6660(proj) lb[n0]=104 line=40 cand_s=0..12 maxm=6 (0.7s) h=10101110110010010101101  ext_mu=0
+  s=12 n=243 target=97 marg=6 words=32925 best_cost=3728 steps=96
+  s=11 n=244 target=97 marg=5 words=21705 best_cost=2354 steps=112
+  s=10 n=245 target=97 marg=4 words=21705 best_cost=1373 steps=128
+  s=7 n=248 target=99 marg=3 words=9975 best_cost=2577 steps=96
+BASE q=2 k=22 n0=255 lam=1 d0=98 A_d0=2040(proj) lb[n0]=104 line=42 cand_s=0..0 maxm=6 (0.6s) h=10111100100011000010011  ext_mu=0
+BASE q=2 k=22 n0=255 lam=1 d0=100 A_d0=1020(proj) lb[n0]=104 line=62 cand_s=0..10 maxm=6 (0.7s) h=10011000011111110101001  ext_mu=0
+  s=10 n=245 target=97 marg=6 words=20940 best_cost=1600 steps=192
+  s=7 n=248 target=99 marg=5 words=5895 best_cost=2747 steps=160
+BASE q=2 k=22 n0=255 lam=1 d0=102 A_d0=1050(proj) lb[n0]=104 line=64 cand_s=0..12 maxm=6 (0.8s) h=10001001011111001101101  ext_mu=0
+  s=12 n=243 target=97 marg=6 words=45930 best_cost=2385 steps=48
+  s=11 n=244 target=97 marg=5 words=45930 best_cost=1070 steps=96
+  s=10 n=245 target=97 marg=4 words=45930 best_cost=399 steps=208
+  s=7 n=248 target=99 marg=3 words=36750 best_cost=696 steps=96
+BASE q=2 k=22 n0=255 lam=1 d0=100 A_d0=2040(proj) lb[n0]=104 line=66 cand_s=0..10 maxm=6 (0.7s) h=10101000110011100010011  ext_mu=0
+  s=10 n=245 target=97 marg=6 words=18130 best_cost=2507 steps=128
+  s=7 n=248 target=99 marg=5 words=17365 best_cost=4034 steps=128
+BASE q=2 k=22 n0=255 lam=1 d0=98 A_d0=1020(proj) lb[n0]=104 line=104 cand_s=0..0 maxm=6 (0.6s) h=10100111111111111010011  ext_mu=0
+BASE q=2 k=22 n0=255 lam=1 d0=98 A_d0=510(proj) lb[n0]=104 line=122 cand_s=0..0 maxm=6 (0.7s) h=11111101101110100000001  ext_mu=0
+BASE q=2 k=22 n0=255 lam=1 d0=98 A_d0=1020(proj) lb[n0]=104 line=124 cand_s=0..0 maxm=6 (0.6s) h=11000000010000011010111  ext_mu=0
+BASE q=2 k=22 n0=255 lam=1 d0=98 A_d0=510(proj) lb[n0]=104 line=128 cand_s=0..0 maxm=6 (0.5s) h=10011001110010000110101  ext_mu=0
+BASE q=2 k=22 n0=255 lam=1 d0=98 A_d0=510(proj) lb[n0]=104 line=130 cand_s=0..0 maxm=6 (0.6s) h=10111100001011100011011  ext_mu=0
+BASE q=2 k=22 n0=255 lam=1 d0=98 A_d0=510(proj) lb[n0]=104 line=132 cand_s=0..0 maxm=6 (0.6s) h=11110111111000101000111  ext_mu=0
+DONE hits=0 skipped=88 dups=0

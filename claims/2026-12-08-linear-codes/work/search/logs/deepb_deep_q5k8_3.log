@@ -1,0 +1,32 @@
+BASE q=5 k=8 n0=126 lam=2 d0=95 A_d0=31500(proj) lb[n0]=-1 line=0 cand_s=3..53 maxm=8 (0.0s) h=120334041  ext_mu=0
+  s=53 n=73 target=51 marg=8 words=51030 best_cost=993 steps=496
+  s=52 n=74 target=51 marg=7 words=51030 best_cost=323 steps=1280
+  s=51 n=75 target=51 marg=6 words=51030 best_cost=64 steps=21145
+  s=47 n=79 target=54 marg=5 words=51030 best_cost=41 steps=25110
+  s=44 n=82 target=56 marg=4 words=31500 best_cost=12 steps=35183
+  s=39 n=87 target=60 marg=3 words=31500 best_cost=11 steps=30960
+  s=35 n=91 target=63 marg=2 words=31500 best_cost=0 steps=46639
+FOUND found4/q5_n91_k8_d63_punct_n0126_673440.txt
+  s=34 n=92 target=64 marg=2 words=31500 best_cost=6 steps=31843
+  s=21 n=105 target=76 marg=1 words=31500 best_cost=368 steps=736
+  s=20 n=106 target=76 marg=0 words=31500 best_cost=11 steps=21260
+BASE q=5 k=8 n0=124 lam=1 d0=93 A_d0=17860(proj) lb[n0]=-1 line=1 cand_s=1..51 maxm=8 (0.0s) h=133113211  ext_mu=0
+  s=51 n=73 target=51 marg=8 words=51030 best_cost=998 steps=432
+  s=50 n=74 target=51 marg=7 words=51030 best_cost=313 steps=1136
+  s=49 n=75 target=51 marg=6 words=50224 best_cost=66 steps=18976
+  s=45 n=79 target=54 marg=5 words=43776 best_cost=45 steps=26524
+  s=42 n=82 target=56 marg=4 words=31500 best_cost=12 steps=41633
+  s=37 n=87 target=60 marg=3 words=31500 best_cost=8 steps=38582
+  s=33 n=91 target=63 marg=2 words=31500 best_cost=0 steps=23315
+FOUND found4/q5_n91_k8_d63_punct_n0124_983549.txt
+  s=32 n=92 target=64 marg=2 words=31500 best_cost=6 steps=40029
+  s=19 n=105 target=76 marg=1 words=29640 best_cost=357 steps=608
+  s=18 n=106 target=76 marg=0 words=17860 best_cost=11 steps=21050
+BASE q=5 k=8 n0=104 lam=4 d0=72 A_d0=624(proj) lb[n0]=75 line=4 cand_s=0..30 maxm=8 (0.0s) h=121312101  ext_mu=0
+  s=30 n=74 target=51 marg=8 words=24648 best_cost=985 steps=704
+  s=29 n=75 target=51 marg=7 words=17992 best_cost=442 steps=1232
+  s=25 n=79 target=54 marg=6 words=12376 best_cost=454 steps=1216
+  s=22 n=82 target=56 marg=5 words=7904 best_cost=333 steps=1488
+  s=17 n=87 target=60 marg=4 words=5096 best_cost=465 steps=1216
+  s=13 n=91 target=63 marg=3 words=3536 best_cost=456 steps=1456
+DONE hits=2 skipped=0 dups=2

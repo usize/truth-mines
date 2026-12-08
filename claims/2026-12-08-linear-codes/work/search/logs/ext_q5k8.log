@@ -1,0 +1,15 @@
+BASE q=5 k=8 n0=125 lam=0 d0=94 A_d0=23750(proj) lb[n0]=-1 line=0 cand_s=2..38 maxm=3 (0.0s) h=000000000 ext/q5k8_m124l1_123221241_x3.txt
+  s=38 n=87 target=60 marg=3 words=31500 best_cost=10 steps=30922
+  s=34 n=91 target=63 marg=2 words=31500 best_cost=0 steps=251255
+FOUND found4/q5_n91_k8_d63_punct_n0125_76865.txt
+  s=33 n=92 target=64 marg=2 words=31500 best_cost=7 steps=27345
+  s=20 n=105 target=76 marg=1 words=31500 best_cost=361 steps=624
+  s=19 n=106 target=76 marg=0 words=23750 best_cost=11 steps=15292
+BASE q=5 k=8 n0=126 lam=0 d0=95 A_d0=31500(proj) lb[n0]=-1 line=2 cand_s=3..39 maxm=3 (0.0s) h=000000000 ext/q5k8_m124l1_123221241_x34.txt
+  s=39 n=87 target=60 marg=3 words=31500 best_cost=10 steps=25584
+  s=35 n=91 target=63 marg=2 words=31500 best_cost=0 steps=13895
+FOUND found4/q5_n91_k8_d63_punct_n0126_786700.txt
+  s=34 n=92 target=64 marg=2 words=31500 best_cost=7 steps=26428
+  s=21 n=105 target=76 marg=1 words=31500 best_cost=361 steps=464
+  s=20 n=106 target=76 marg=0 words=31500 best_cost=11 steps=16419
+DONE hits=2 skipped=0 dups=1

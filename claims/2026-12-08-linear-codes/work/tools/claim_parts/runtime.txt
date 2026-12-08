@@ -1,0 +1,1 @@
+about 18.5 minutes for all 61 files (1107 seconds, measured on this machine with nothing else running; single thread)

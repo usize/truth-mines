@@ -1,0 +1,6 @@
+BASE q=3 k=10 n0=244 lam=2 d0=147 A_d0=1220(proj) lb[n0]=-1 line=72 cand_s=1..22 maxm=10 (0.0s) h=21121122211  ext_mu=0
+  s=22 n=222 target=136 marg=10 words=6344 best_cost=3501 steps=256
+  s=12 n=232 target=145 marg=9 words=6344 best_cost=9829 steps=144
+  s=11 n=233 target=145 marg=8 words=3904 best_cost=8080 steps=192
+  s=1 n=243 target=154 marg=7 words=3904 best_cost=17287 steps=192
+DONE hits=0 skipped=36 dups=0

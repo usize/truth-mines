@@ -1,0 +1,22 @@
+BASE q=4 k=14 n0=255 lam=1 d0=172 A_d0=1028160(proj) lb[n0]=172 line=0 cand_s=0..59 maxm=7 (21.3s) h=201101030203201  ext_mu=0
+  s=59 n=196 target=121 marg=7 words=1875015 best_cost=0 steps=378
+FOUND found4/q4_n196_k14_d121_punct_n0255_690616.txt
+  s=58 n=197 target=122 marg=7 words=1875015 best_cost=3 steps=32489
+  s=54 n=201 target=125 marg=6 words=1875015 best_cost=3 steps=36919
+  s=51 n=204 target=127 marg=5 words=1875015 best_cost=0 steps=21
+FOUND found4/q4_n204_k14_d127_punct_n0255_377738.txt
+  s=50 n=205 target=128 marg=5 words=1875015 best_cost=1 steps=37810
+  s=46 n=209 target=131 marg=4 words=1875015 best_cost=0 steps=2234
+FOUND found4/q4_n209_k14_d131_punct_n0255_696544.txt
+  s=45 n=210 target=132 marg=4 words=1875015 best_cost=5 steps=6576
+  s=43 n=212 target=133 marg=3 words=1028160 best_cost=0 steps=8
+FOUND found4/q4_n212_k14_d133_punct_n0255_155524.txt
+  s=42 n=213 target=134 marg=3 words=1028160 best_cost=0 steps=57
+FOUND found4/q4_n213_k14_d134_punct_n0255_435982.txt
+  s=41 n=214 target=135 marg=3 words=1028160 best_cost=1 steps=52634
+  s=36 n=219 target=139 marg=2 words=1028160 best_cost=1 steps=46052
+  s=31 n=224 target=143 marg=1 words=1028160 best_cost=0 steps=5372
+FOUND found4/q4_n224_k14_d143_punct_n0255_127174.txt
+  s=30 n=225 target=144 marg=1 words=1028160 best_cost=5 steps=6657
+  s=24 n=231 target=149 marg=0 words=1028160 best_cost=4 steps=6272
+DONE hits=6 skipped=0 dups=0

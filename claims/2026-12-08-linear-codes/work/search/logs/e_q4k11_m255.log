@@ -1,0 +1,15 @@
+BASE q=4 k=11 n0=256 lam=1 d0=176 A_d0=33456(proj) lb[n0]=176 line=789 cand_s=0..34 maxm=3 (0.4s) h=223312112221  ext_mu=1
+  s=34 n=222 target=146 marg=3 words=33456 best_cost=0 steps=445
+FOUND found4/q4_n222_k11_d146_punct_n0256_643861.txt
+  s=33 n=223 target=147 marg=3 words=33456 best_cost=2 steps=85570
+  s=29 n=227 target=150 marg=2 words=33456 best_cost=0 steps=2116
+FOUND found4/q4_n227_k11_d150_punct_n0256_841484.txt
+  s=28 n=228 target=151 marg=2 words=33456 best_cost=4 steps=75544
+  s=24 n=232 target=154 marg=1 words=33456 best_cost=0 steps=66
+FOUND found4/q4_n232_k11_d154_punct_n0256_71635.txt
+  s=23 n=233 target=155 marg=1 words=33456 best_cost=2 steps=78869
+  s=17 n=239 target=160 marg=0 words=33456 best_cost=5 steps=5885
+BASE q=4 k=11 n0=256 lam=1 d0=174 A_d0=9180(proj) lb[n0]=176 line=807 cand_s=0..24 maxm=3 (0.3s) h=320010120201  ext_mu=1
+  s=24 n=232 target=154 marg=3 words=21216 best_cost=85 steps=416
+  s=17 n=239 target=160 marg=2 words=21216 best_cost=321 steps=208
+DONE hits=3 skipped=513 dups=0

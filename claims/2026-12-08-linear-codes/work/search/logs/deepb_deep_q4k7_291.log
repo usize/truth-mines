@@ -1,0 +1,13 @@
+BASE q=4 k=7 n0=256 lam=1 d0=188 A_d0=3840(proj) lb[n0]=-1 line=0 cand_s=1..52 maxm=8 (0.0s) h=30301001  ext_mu=1
+  s=52 n=204 target=145 marg=8 words=4180 best_cost=43 steps=17737
+  s=47 n=209 target=149 marg=7 words=4180 best_cost=58 steps=15403
+  s=46 n=210 target=149 marg=6 words=4180 best_cost=4 steps=32325
+  s=41 n=215 target=153 marg=5 words=4180 best_cost=6 steps=29846
+  s=36 n=220 target=157 marg=4 words=4180 best_cost=8 steps=28002
+  s=31 n=225 target=161 marg=3 words=3840 best_cost=8 steps=26900
+  s=28 n=228 target=163 marg=2 words=3840 best_cost=0 steps=180
+FOUND found4/q4_n228_k7_d163_punct_n0256_643054.txt
+  s=27 n=229 target=164 marg=2 words=3840 best_cost=1 steps=181522
+  s=21 n=235 target=169 marg=1 words=3840 best_cost=2 steps=141496
+  s=13 n=243 target=176 marg=0 words=3840 best_cost=6 steps=16623
+DONE hits=1 skipped=0 dups=0

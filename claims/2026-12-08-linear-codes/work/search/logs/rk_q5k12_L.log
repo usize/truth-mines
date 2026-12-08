@@ -1,0 +1,4 @@
+BASE q=5 k=12 n0=156 lam=2 d0=105 A_d0=394680(proj) lb[n0]=-1 line=7930 cand_s=26..31 maxm=9 (4.4s) h=3131323430131  ext_mu=0
+  s=31 n=125 target=84 marg=9 words=753480 best_cost=270431 steps=16
+  s=30 n=126 target=84 marg=8 words=753480 best_cost=152317 steps=16
+DONE hits=0 skipped=4793 dups=1

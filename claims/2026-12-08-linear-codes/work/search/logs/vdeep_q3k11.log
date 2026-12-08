@@ -1,0 +1,29 @@
+BASE q=3 k=11 n0=242 lam=1 d0=152 A_d0=18513(proj) lb[n0]=152 line=0 cand_s=0..61 maxm=14 (0.0s) h=222012002011  ext_mu=0
+  s=61 n=181 target=106 marg=14 words=59169 best_cost=40 steps=40335
+  s=57 n=185 target=109 marg=13 words=59169 best_cost=78 steps=30713
+  s=56 n=186 target=109 marg=12 words=59169 best_cost=12 steps=51626
+  s=54 n=188 target=110 marg=11 words=59169 best_cost=2 steps=248689
+  s=51 n=191 target=112 marg=10 words=59169 best_cost=1 steps=253572
+  s=47 n=195 target=115 marg=9 words=49247 best_cost=5 steps=56665
+  s=43 n=199 target=118 marg=8 words=29403 best_cost=13 steps=51738
+  s=41 n=201 target=119 marg=7 words=29403 best_cost=0 steps=280365
+FOUND found4/q3_n201_k11_d119_punct_n0242_725562.txt
+  s=40 n=202 target=120 marg=7 words=29403 best_cost=9 steps=65187
+  s=38 n=204 target=121 marg=6 words=29403 best_cost=0 steps=1106
+FOUND found4/q3_n204_k11_d121_punct_n0242_718386.txt
+  s=37 n=205 target=122 marg=6 words=29403 best_cost=5 steps=71824
+  s=32 n=210 target=126 marg=5 words=29403 best_cost=27 steps=47803
+  s=31 n=211 target=126 marg=4 words=29403 best_cost=0 steps=140
+FOUND found4/q3_n211_k11_d126_punct_n0242_933376.txt
+  s=30 n=212 target=127 marg=4 words=29403 best_cost=2 steps=323949
+  s=27 n=215 target=129 marg=3 words=29403 best_cost=0 steps=227
+FOUND found4/q3_n215_k11_d129_punct_n0242_440516.txt
+  s=26 n=216 target=130 marg=3 words=29403 best_cost=4 steps=94941
+  s=21 n=221 target=134 marg=2 words=29403 best_cost=20 steps=59814
+  s=19 n=223 target=135 marg=1 words=29403 best_cost=0 steps=175
+FOUND found4/q3_n223_k11_d135_punct_n0242_667854.txt
+  s=18 n=224 target=136 marg=1 words=29403 best_cost=1 steps=338498
+  s=13 n=229 target=140 marg=0 words=18513 best_cost=0 steps=7254
+FOUND found4/q3_n229_k11_d140_punct_n0242_876536.txt
+  s=12 n=230 target=141 marg=0 words=18513 best_cost=4 steps=47277
+DONE hits=6 skipped=0 dups=0

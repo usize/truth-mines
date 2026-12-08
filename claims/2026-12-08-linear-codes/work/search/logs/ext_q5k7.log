@@ -1,0 +1,6 @@
+BASE q=5 k=7 n0=125 lam=0 d0=95 A_d0=7750(proj) lb[n0]=-1 line=0 cand_s=2..24 maxm=3 (0.0s) h=00000000 ext/q5k7_m124l1_33030101_x4.txt ext_mu=0
+  s=24 n=101 target=75 marg=3 words=7750 best_cost=360 steps=336
+  s=22 n=103 target=76 marg=2 words=7750 best_cost=132 steps=720
+  s=18 n=107 target=79 marg=1 words=7750 best_cost=96 steps=864
+  s=15 n=110 target=81 marg=0 words=7750 best_cost=24 steps=16206
+DONE hits=0 skipped=0 dups=0

@@ -1,0 +1,11 @@
+BASE q=5 k=7 n0=124 lam=1 d0=94 A_d0=5890(proj) lb[n0]=-1 line=0 cand_s=1..52 maxm=8 (0.0s) h=33030101  ext_mu=0
+  s=52 n=72 target=51 marg=8 words=11780 best_cost=163 steps=1696
+  s=51 n=73 target=51 marg=7 words=11780 best_cost=6 steps=37933
+  s=46 n=78 target=55 marg=6 words=11780 best_cost=5 steps=36386
+  s=41 n=83 target=59 marg=5 words=10974 best_cost=8 steps=41316
+  s=37 n=87 target=62 marg=4 words=7750 best_cost=2 steps=308091
+  s=23 n=101 target=75 marg=3 words=7750 best_cost=566 steps=608
+  s=21 n=103 target=76 marg=2 words=7750 best_cost=189 steps=1248
+  s=17 n=107 target=79 marg=1 words=7750 best_cost=132 steps=1792
+  s=14 n=110 target=81 marg=0 words=5890 best_cost=24 steps=31483
+DONE hits=0 skipped=0 dups=0

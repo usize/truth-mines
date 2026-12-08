@@ -1,0 +1,4 @@
+BASE q=4 k=14 n0=256 lam=1 d0=171 A_d0=408768(proj) lb[n0]=172 line=12414 cand_s=0..32 maxm=3 (17.8s) h=220203020101021  ext_mu=1
+  s=32 n=224 target=143 marg=3 words=604608 best_cost=281 steps=144
+  s=25 n=231 target=149 marg=2 words=604608 best_cost=849 steps=64
+DONE hits=0 skipped=4174 dups=1

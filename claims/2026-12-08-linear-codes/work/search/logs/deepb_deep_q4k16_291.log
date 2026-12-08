@@ -1,0 +1,5 @@
+BASE q=4 k=16 n0=255 lam=1 d0=170 A_d0=4235328(proj) lb[n0]=170 line=0 cand_s=0..66 maxm=8 (276.4s) h=31012330201312031  ext_mu=0
+  too many min-weight words (4235328)
+BASE q=4 k=16 n0=256 lam=1 d0=171 A_d0=6340608(proj) lb[n0]=171 line=1 cand_s=0..67 maxm=8 (294.2s) h=31012330201312031  ext_mu=1
+  too many min-weight words (6340608)
+DONE hits=0 skipped=0 dups=0

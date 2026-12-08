@@ -1,0 +1,31 @@
+BASE q=4 k=10 n0=255 lam=1 d0=176 A_d0=15555(proj) lb[n0]=176 line=0 cand_s=0..44 maxm=8 (0.0s) h=13330111231  ext_mu=0
+  s=44 n=211 target=141 marg=8 words=86003 best_cost=113 steps=976
+  s=43 n=212 target=141 marg=7 words=28883 best_cost=5 steps=25781
+  s=41 n=214 target=142 marg=6 words=28883 best_cost=0 steps=510
+FOUND found4/q4_n214_k10_d142_punct_n0255_284817.txt
+  s=40 n=215 target=143 marg=6 words=28883 best_cost=0 steps=2097
+FOUND found4/q4_n215_k10_d143_punct_n0255_477815.txt
+  s=39 n=216 target=144 marg=6 words=28883 best_cost=5 steps=31582
+  s=37 n=218 target=145 marg=5 words=28883 best_cost=0 steps=95
+FOUND found4/q4_n218_k10_d145_punct_n0255_39355.txt
+  s=36 n=219 target=146 marg=5 words=28883 best_cost=0 steps=66923
+FOUND found4/q4_n219_k10_d146_punct_n0255_896368.txt
+  s=35 n=220 target=147 marg=5 words=28883 best_cost=5 steps=31017
+  s=32 n=223 target=149 marg=4 words=28883 best_cost=0 steps=169
+FOUND found4/q4_n223_k10_d149_punct_n0255_888124.txt
+  s=31 n=224 target=150 marg=4 words=28883 best_cost=1 steps=143943
+  s=23 n=232 target=157 marg=3 words=15555 best_cost=39 steps=7905
+  s=14 n=241 target=165 marg=2 words=15555 best_cost=564 steps=160
+  s=9 n=246 target=169 marg=1 words=15555 best_cost=1856 steps=112
+  s=8 n=247 target=169 marg=0 words=15555 best_cost=336 steps=304
+BASE q=4 k=10 n0=255 lam=1 d0=176 A_d0=10455(proj) lb[n0]=176 line=1 cand_s=0..44 maxm=8 (0.0s) h=20322022131  ext_mu=0
+  s=44 n=211 target=141 marg=8 words=54383 best_cost=169 steps=1136
+  s=43 n=212 target=141 marg=7 words=54383 best_cost=34 steps=17573
+  s=41 n=214 target=142 marg=6 words=54383 best_cost=6 steps=27966
+  s=37 n=218 target=145 marg=5 words=54383 best_cost=5 steps=28614
+  s=32 n=223 target=149 marg=4 words=54383 best_cost=12 steps=23579
+  s=23 n=232 target=157 marg=3 words=10455 best_cost=224 steps=912
+  s=14 n=241 target=165 marg=2 words=10455 best_cost=1332 steps=224
+  s=9 n=246 target=169 marg=1 words=10455 best_cost=1832 steps=192
+  s=8 n=247 target=169 marg=0 words=10455 best_cost=328 steps=368
+DONE hits=5 skipped=0 dups=0
