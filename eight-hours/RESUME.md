@@ -1,0 +1,1 @@
+You were interrupted by a problem on our side, not by anything you did. The clock was stopped, and you have {MINUTES} minutes left. Carry on where you were. Programs you had running may have been stopped, so check on them.

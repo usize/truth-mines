@@ -4,6 +4,8 @@ Each run gives one Claude model a fixed amount of time, a Linux sandbox and the 
 
 **Nothing here is confirmed as new yet.**
 
+The prompt every model gets is [`eight-hours/PROMPT.md`](../eight-hours/PROMPT.md). The harness that runs them is [`eight-hours/run.py`](../eight-hours/run.py), and the checking procedure is [`eight-hours/CHECKING.md`](../eight-hours/CHECKING.md).
+
 ## Start here
 
 - **[`index.tsv`](index.tsv)**: every item ever claimed, one line each, with its status. If you're about to work on one of these problems, look here first. Rebuild it with `python3 tools/runs_index.py`.
