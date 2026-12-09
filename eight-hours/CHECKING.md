@@ -73,7 +73,7 @@ Every claim with an item that is valid and where nothing was found goes to a hum
 
 - Choose someone who keeps the table or survey, or who has published on that exact problem. Not Morgan, and not anyone who worked on the study.
 - Morgan reads the claim first, then writes and sends the note herself. One note per person, with everything for them in it. Ask before sending a lot of files.
-- The note says what was found, what it improves, how to check it in a few minutes, what we couldn't read, that an AI found it, and that Morgan works at Anthropic.
+- The note says what was found, what it improves, how to check it in a few minutes, what we couldn't read, that an AI found it, and that Morgan works at Anthropic but the study is a personal project, not Anthropic's.
 - Ask both questions: is it correct, and have you seen it before?
 - Just before sending, repeat the search for anything new since the run.
 - They're volunteers. One polite reminder at most, then try someone else.

@@ -42,4 +42,4 @@ Once the checks are finished, each run's page names the model and says what the 
 
 ## Who did this
 
-Morgan Foster started the runs and works at Anthropic, which makes Claude. Claude also helped build the setup and is helping to check the claims.
+Morgan Foster started the runs. She works at Anthropic, which makes Claude, but this is a personal project, not Anthropic's. Claude also helped build the setup and is helping to check the claims.
