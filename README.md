@@ -31,7 +31,7 @@ larger.
 |---|---|---|
 | `degree-diameter/` | Largest known graph with a given maximum degree and diameter | 2026-11-17: the 624-vertex graph above. The same afternoon: bipartite graphs that tie or fall short of the public state of the art, and exact negative results in several other cells. No second record. |
 | `linear-codes/` | Best known minimum distance of linear codes over small fields (codetables.de) | 2026-11-17: a search and an independent checker, built and calibrated. The search ties the table and does not beat it in the regions tried. No result. |
-| `claims/` | Results found by Claude models working alone | Posted before checking, as a dated record. None is confirmed yet. |
+| `runs/` | Results found by Claude models working alone, one folder per date and run, with the blind checks of each claim. `runs/index.tsv` lists every item claimed | Posted before checking, as a dated record. None is confirmed as new yet. |
 | `docs/` | The explainer page | Plain HTML, CSS and JavaScript, no dependencies. `node docs/js/test-core.js` checks its arithmetic against the repository. |
 | `tools/` | Small helpers | `token_cost.py` adds up token usage from session logs; `hide-email.sh` rewrites the author address in the history. |
 

@@ -1,0 +1,10 @@
+tests/damaged/C_range_gf3_n223_k20_d116.txt: entry 3 out of range
+tests/damaged/C_range_gf3_n229_k11_d140.txt: entry 3 out of range
+tests/damaged/C_range_gf4_n229_k15_d146.txt: entry 4 out of range
+tests/damaged/C_range_gf4_n235_k7_d169.txt: entry 4 out of range
+tests/damaged/C_range_gf5_n94_k12_d57.txt: entry 5 out of range
+tests/damaged/D_short_gf3_n223_k20_d116.txt: expected 4460 entries, got 4459
+tests/damaged/D_short_gf3_n229_k11_d140.txt: expected 2519 entries, got 2518
+tests/damaged/D_short_gf4_n229_k15_d146.txt: expected 3435 entries, got 3434
+tests/damaged/D_short_gf4_n235_k7_d169.txt: expected 1645 entries, got 1644
+tests/damaged/D_short_gf5_n94_k12_d57.txt: expected 1128 entries, got 1127

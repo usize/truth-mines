@@ -1,0 +1,34 @@
+## self-test
+ballmark q=3 n=11 R=2 words_read=729 marks=177147 space=177147 uncovered=0 => PASS
+ballmark q=3 n=11 R=2 words_read=728 marks=176904 space=177147 uncovered=243 => FAIL
+ballmark q=3 n=11 R=2 words_read=729 marks=177147 space=177147 uncovered=180 => FAIL
+ballmark q=5 n=6 R=1 words_read=625 marks=15625 space=15625 uncovered=0 => PASS
+ballmark q=5 n=6 R=1 words_read=624 marks=15600 space=15625 uncovered=25 => FAIL
+ballmark q=6 n=3 R=1 words_read=18 marks=288 space=216 uncovered=0 => PASS
+ballmark q=6 n=3 R=1 words_read=17 marks=272 space=216 uncovered=10 => FAIL
+ballmark q=15 n=3 R=2 words_read=15 marks=9465 space=3375 uncovered=0 => PASS
+ballmark q=15 n=3 R=1 words_read=15 marks=645 space=3375 uncovered=2730 => FAIL
+## the 11 items
+K10_8_3_M10000: ballmark q=10 n=8 R=3 words_read=10000 marks=431650000 space=100000000 uncovered=0 => PASS
+K14_7_2_M76832: ballmark q=14 n=7 R=2 words_read=76832 marks=279745312 space=105413504 uncovered=0 => PASS
+K15_6_2_M10125: ballmark q=15 n=6 R=2 words_read=10125 marks=30628125 space=11390625 uncovered=0 => PASS
+K6_10_4_M2592: ballmark q=6 n=10 R=4 words_read=2592 marks=382128192 space=60466176 uncovered=0 => PASS
+K6_10_5_M432: ballmark q=6 n=10 R=5 words_read=432 marks=403888032 space=60466176 uncovered=0 => PASS
+K6_7_3_M216: ballmark q=6 n=7 R=3 words_read=216 marks=1066176 space=279936 uncovered=0 => PASS
+K6_8_3_M864: ballmark q=6 n=8 R=3 words_read=864 marks=6688224 space=1679616 uncovered=0 => PASS
+K6_8_4_M144: ballmark q=6 n=8 R=4 words_read=144 marks=7414704 space=1679616 uncovered=0 => PASS
+K6_9_3_M3888: ballmark q=6 n=9 R=3 words_read=3888 marks=44502048 space=10077696 uncovered=0 => PASS
+K6_9_4_M648: ballmark q=6 n=9 R=4 words_read=648 marks=58447008 space=10077696 uncovered=0 => PASS
+K6_9_5_M108: ballmark q=6 n=9 R=5 words_read=108 marks=52266168 space=10077696 uncovered=0 => PASS
+## the 11 items at radius R-1 (must FAIL)
+K10_8_3_M10000: ballmark q=10 n=8 R=2 words_read=10000 marks=23410000 space=100000000 uncovered=78340000 => FAIL
+K14_7_2_M76832: ballmark q=14 n=7 R=1 words_read=76832 marks=7068544 space=105413504 uncovered=98652288 => FAIL
+K15_6_2_M10125: ballmark q=15 n=6 R=1 words_read=10125 marks=860625 space=11390625 uncovered=10570500 => FAIL
+K6_10_4_M2592: ballmark q=6 n=10 R=3 words_read=2592 marks=41928192 space=60466176 uncovered=29424384 => FAIL
+K6_10_5_M432: ballmark q=6 n=10 R=4 words_read=432 marks=63688032 space=60466176 uncovered=18885312 => FAIL
+K6_7_3_M216: ballmark q=6 n=7 R=2 words_read=216 marks=121176 space=279936 uncovered=168984 => FAIL
+K6_8_3_M864: ballmark q=6 n=8 R=2 words_read=864 marks=640224 space=1679616 uncovered=1092528 => FAIL
+K6_8_4_M144: ballmark q=6 n=8 R=3 words_read=144 marks=1114704 space=1679616 uncovered=787536 => FAIL
+K6_9_3_M3888: ballmark q=6 n=9 R=2 words_read=3888 marks=3678048 space=10077696 uncovered=6827328 => FAIL
+K6_9_4_M648: ballmark q=6 n=9 R=3 words_read=648 marks=7417008 space=10077696 uncovered=4468608 => FAIL
+K6_9_5_M108: ballmark q=6 n=9 R=4 words_read=108 marks=9741168 space=10077696 uncovered=3520296 => FAIL

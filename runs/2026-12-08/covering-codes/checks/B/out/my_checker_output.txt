@@ -1,0 +1,110 @@
+### item 1: K_6(7,3) <= 216   file K6_7_3_M216.txt
+4edc9725ffe33f7c94fbea641f1c9b837a6c1b45e98b1d6ec5cedab0bc973e3c
+q=6 n=7 R_claimed=3 space=279936
+lines=216 distinct_codewords=216 duplicates=0
+distance histogram (methodA): d0:216 d1:7560 d2:103176 d3:168984
+covering_radius=3
+methodB: ALL 279936 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: PASS  (K_6(7,3) <= 216 proved by this file)
+exit=0
+
+### item 2: K_6(8,3) <= 864   file K6_8_3_M864.txt
+f77ae4e1b11d3e52b65351834ef63a1f34955c689186dd80ac9faea67a1fc029
+q=6 n=8 R_claimed=3 space=1679616
+lines=864 distinct_codewords=864 duplicates=0
+distance histogram (methodA): d0:864 d1:34560 d2:551664 d3:1092528
+covering_radius=3
+methodB: ALL 1679616 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: PASS  (K_6(8,3) <= 864 proved by this file)
+exit=0
+
+### item 3: K_6(8,4) <= 144   file K6_8_4_M144.txt
+0b9c812095d28a1245337c225d7343882314de4ff751f1b3eee1ab791e7162d0
+q=6 n=8 R_claimed=4 space=1679616
+lines=144 distinct_codewords=144 duplicates=0
+distance histogram (methodA): d0:144 d1:5760 d2:100008 d3:786168 d4:787536
+covering_radius=4
+methodB: ALL 1679616 points brute-forced, max distance seen=4, mismatches with methodA=0
+RESULT: PASS  (K_6(8,4) <= 144 proved by this file)
+exit=0
+
+### item 4: K_6(9,3) <= 3888   file K6_9_3_M3888.txt
+47f9c05302bee62ef1e664d95c108e33d1a2eb3849a8bb19ced55bbf97a32d80
+q=6 n=9 R_claimed=3 space=10077696
+lines=3888 distinct_codewords=3888 duplicates=0
+distance histogram (methodA): d0:3888 d1:174960 d2:3071520 d3:6827328
+covering_radius=3
+methodB: random 200000 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: PASS  (K_6(9,3) <= 3888 proved by this file)
+exit=0
+
+### item 5: K_6(9,4) <= 648   file K6_9_4_M648.txt
+e232cf6748f513ee5deaf73d2e080b661044f3ac5a3f63373d3c4afb4d2c218e
+q=6 n=9 R_claimed=4 space=10077696
+lines=648 distinct_codewords=648 duplicates=0
+distance histogram (methodA): d0:648 d1:29160 d2:576720 d3:5002560 d4:4468608
+covering_radius=4
+methodB: ALL 10077696 points brute-forced, max distance seen=4, mismatches with methodA=0
+RESULT: PASS  (K_6(9,4) <= 648 proved by this file)
+exit=0
+
+### item 6: K_6(9,5) <= 108   file K6_9_5_M108.txt
+cf039479e7d39a997a1a54cf6b8cbb8e5d0119a9608cf82f099d8ff490d33c12
+q=6 n=9 R_claimed=5 space=10077696
+lines=108 distinct_codewords=108 duplicates=0
+distance histogram (methodA): d0:108 d1:4860 d2:97200 d3:1085040 d4:5370192 d5:3520296
+covering_radius=5
+methodB: ALL 10077696 points brute-forced, max distance seen=5, mismatches with methodA=0
+RESULT: PASS  (K_6(9,5) <= 108 proved by this file)
+exit=0
+
+### item 7: K_6(10,4) <= 2592   file K6_10_4_M2592.txt
+78785d220dcff5eecaeeb6c610965b576b7306e1ba2e2bf6c06ecc01632874c1
+q=6 n=10 R_claimed=4 space=60466176
+lines=2592 distinct_codewords=2592 duplicates=0
+distance histogram (methodA): d0:2592 d1:129600 d2:2864160 d3:28045440 d4:29424384
+covering_radius=4
+methodB: random 200000 points brute-forced, max distance seen=4, mismatches with methodA=0
+RESULT: PASS  (K_6(10,4) <= 2592 proved by this file)
+exit=0
+
+### item 8: K_6(10,5) <= 432   file K6_10_5_M432.txt
+8f01da9f492443ec2e790397ce5bba49741fe148d42f7a934862d7c4259b38e9
+q=6 n=10 R_claimed=5 space=60466176
+lines=432 distinct_codewords=432 duplicates=0
+distance histogram (methodA): d0:432 d1:21600 d2:484704 d3:6209136 d4:34864992 d5:18885312
+covering_radius=5
+methodB: random 2000000 points brute-forced, max distance seen=5, mismatches with methodA=0
+RESULT: PASS  (K_6(10,5) <= 432 proved by this file)
+exit=0
+
+### item 9: K_10(8,3) <= 10000   file K10_8_3_M10000.txt
+285b065d9d801c40086014e6d6b71adff3c09765c74290df9dd877dc1865a8d0
+q=10 n=8 R_claimed=3 space=100000000
+lines=10000 distinct_codewords=10000 duplicates=0
+distance histogram (methodA): d0:10000 d1:720000 d2:20930000 d3:78340000
+covering_radius=3
+methodB: random 100000 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: PASS  (K_10(8,3) <= 10000 proved by this file)
+exit=0
+
+### item 10: K_14(7,2) <= 76832   file K14_7_2_M76832.txt
+2e10918ccea979dde7e8ecc5fda7422f7574de5ec2f733472fe72d327d97aa75
+q=14 n=7 R_claimed=2 space=105413504
+lines=76832 distinct_codewords=76832 duplicates=0
+distance histogram (methodA): d0:76832 d1:6684384 d2:98652288
+covering_radius=2
+methodB: random 20000 points brute-forced, max distance seen=2, mismatches with methodA=0
+RESULT: PASS  (K_14(7,2) <= 76832 proved by this file)
+exit=0
+
+### item 11: K_15(6,2) <= 10125   file K15_6_2_M10125.txt
+1833341bcd8ec692644316fc77db1a28e2a116d401bedcb73ed53114d9398c5c
+q=15 n=6 R_claimed=2 space=11390625
+lines=10125 distinct_codewords=10125 duplicates=0
+distance histogram (methodA): d0:10125 d1:810000 d2:10570500
+covering_radius=2
+methodB: random 100000 points brute-forced, max distance seen=2, mismatches with methodA=0
+RESULT: PASS  (K_15(6,2) <= 10125 proved by this file)
+exit=0
+

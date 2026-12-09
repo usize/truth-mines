@@ -1,0 +1,5 @@
+extra codes loaded: 2488
+live table only, trivial derivations: claimed cells already reached: 0 []; claimed cells where merged bound > table: 0
+live table only, + juxtaposition: claimed cells already reached: 0 []; claimed cells where merged bound > table: 0
+live + external, trivial derivations: claimed cells already reached: 0 []; claimed cells where merged bound > table: 0
+live + external, + juxtaposition: claimed cells already reached: 0 []; claimed cells where merged bound > table: 0

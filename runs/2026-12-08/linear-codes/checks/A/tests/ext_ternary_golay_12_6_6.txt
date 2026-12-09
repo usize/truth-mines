@@ -1,0 +1,8 @@
+# extended ternary Golay code [12,6,6], standard generator matrix [I | A]
+3 12 6 6
+1 0 0 0 0 0 0 1 1 1 1 1
+0 1 0 0 0 0 1 0 1 2 2 1
+0 0 1 0 0 0 1 1 0 1 2 2
+0 0 0 1 0 0 1 2 1 0 1 2
+0 0 0 0 1 0 1 2 2 1 0 1
+0 0 0 0 0 1 1 1 2 2 1 0

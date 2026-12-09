@@ -1,0 +1,94 @@
+### covcheck 3 11 2 golay3_11_2_M729.txt -1
+q=3 n=11 R_claimed=2 space=177147
+lines=729 distinct_codewords=729 duplicates=0
+distance histogram (methodA): d0:729 d1:16038 d2:160380
+covering_radius=2
+methodB: ALL 177147 points brute-forced, max distance seen=2, mismatches with methodA=0
+RESULT: PASS  (K_3(11,2) <= 729 proved by this file)
+exit=0
+### covcheck 3 11 2 golay3_11_2_DAMAGED_missing1.txt -1
+q=3 n=11 R_claimed=2 space=177147
+lines=728 distinct_codewords=728 duplicates=0
+distance histogram (methodA): d0:728 d1:16016 d2:160160 d3:220 d4:22 d5:1
+covering_radius=5
+methodB: ALL 177147 points brute-forced, max distance seen=5, mismatches with methodA=0
+RESULT: FAIL  (K_3(11,2) <= 728 NOT proved by this file)
+exit=1
+### covcheck 3 11 2 golay3_11_2_DAMAGED_onesymbol.txt -1
+q=3 n=11 R_claimed=2 space=177147
+lines=729 distinct_codewords=729 duplicates=0
+distance histogram (methodA): d0:729 d1:16038 d2:160200 d3:180
+covering_radius=3
+methodB: ALL 177147 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: FAIL  (K_3(11,2) <= 729 NOT proved by this file)
+exit=1
+### covcheck 5 6 1 hamming5_6_1_M625.txt -1
+q=5 n=6 R_claimed=1 space=15625
+lines=625 distinct_codewords=625 duplicates=0
+distance histogram (methodA): d0:625 d1:15000
+covering_radius=1
+methodB: ALL 15625 points brute-forced, max distance seen=1, mismatches with methodA=0
+RESULT: PASS  (K_5(6,1) <= 625 proved by this file)
+exit=0
+### covcheck 5 6 1 hamming5_6_1_DAMAGED_missing1.txt -1
+q=5 n=6 R_claimed=1 space=15625
+lines=624 distinct_codewords=624 duplicates=0
+distance histogram (methodA): d0:624 d1:14976 d2:24 d3:1
+covering_radius=3
+methodB: ALL 15625 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: FAIL  (K_5(6,1) <= 624 NOT proved by this file)
+exit=1
+### covcheck 3 4 1 hamming3_4_1_M9.txt -1
+q=3 n=4 R_claimed=1 space=81
+lines=9 distinct_codewords=9 duplicates=0
+distance histogram (methodA): d0:9 d1:72
+covering_radius=1
+methodB: ALL 81 points brute-forced, max distance seen=1, mismatches with methodA=0
+RESULT: PASS  (K_3(4,1) <= 9 proved by this file)
+exit=0
+### covcheck 6 3 1 ks6_3_1_M18.txt -1
+q=6 n=3 R_claimed=1 space=216
+lines=18 distinct_codewords=18 duplicates=0
+distance histogram (methodA): d0:18 d1:198
+covering_radius=1
+methodB: ALL 216 points brute-forced, max distance seen=1, mismatches with methodA=0
+RESULT: PASS  (K_6(3,1) <= 18 proved by this file)
+exit=0
+### covcheck 6 3 1 ks6_3_1_DAMAGED_missing1.txt -1
+q=6 n=3 R_claimed=1 space=216
+lines=17 distinct_codewords=17 duplicates=0
+distance histogram (methodA): d0:17 d1:189 d2:10
+covering_radius=2
+methodB: ALL 216 points brute-forced, max distance seen=2, mismatches with methodA=0
+RESULT: FAIL  (K_6(3,1) <= 17 NOT proved by this file)
+exit=1
+### covcheck 15 3 2 rep15_3_2_M15.txt -1
+q=15 n=3 R_claimed=2 space=3375
+lines=15 distinct_codewords=15 duplicates=0
+distance histogram (methodA): d0:15 d1:630 d2:2730
+covering_radius=2
+methodB: ALL 3375 points brute-forced, max distance seen=2, mismatches with methodA=0
+RESULT: PASS  (K_15(3,2) <= 15 proved by this file)
+exit=0
+### covcheck 15 3 2 rep15_3_2_DAMAGED_missing1.txt -1
+q=15 n=3 R_claimed=2 space=3375
+lines=14 distinct_codewords=14 duplicates=0
+distance histogram (methodA): d0:14 d1:588 d2:2772 d3:1
+covering_radius=3
+methodB: ALL 3375 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: FAIL  (K_15(3,2) <= 14 NOT proved by this file)
+exit=1
+### covcheck 15 3 1 rep15_3_2_M15.txt -1
+q=15 n=3 R_claimed=1 space=3375
+lines=15 distinct_codewords=15 duplicates=0
+distance histogram (methodA): d0:15 d1:630 d2:2730
+covering_radius=2
+methodB: ALL 3375 points brute-forced, max distance seen=2, mismatches with methodA=0
+RESULT: FAIL  (K_15(3,1) <= 15 NOT proved by this file)
+exit=1
+### covcheck 6 3 1 BADFORMAT_symbol.txt -1
+FORMAT ERROR: line 2 symbol '6' not in alphabet of size 6
+exit=3
+### covcheck 6 3 1 BADFORMAT_length.txt -1
+FORMAT ERROR: line 2 has length 2, expected 3
+exit=3

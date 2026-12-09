@@ -1,0 +1,4 @@
+# Reed-Solomon [4,2,3] over GF(5): evaluations of 1 and x at 1,2,3,4
+5 4 2 3
+1 1 1 1
+1 2 3 4

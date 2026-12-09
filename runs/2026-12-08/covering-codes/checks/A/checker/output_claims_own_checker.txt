@@ -1,0 +1,44 @@
+## K10_8_3_M10000
+lines=10000 distinct codewords=10000
+q=10 n=8: exact covering radius of the code = 3
+PASS: K_10(8,3) <= 10000
+## K14_7_2_M76832
+lines=76832 distinct codewords=76832
+q=14 n=7: exact covering radius of the code = 2
+PASS: K_14(7,2) <= 76832
+## K15_6_2_M10125
+lines=10125 distinct codewords=10125
+q=15 n=6: exact covering radius of the code = 2
+PASS: K_15(6,2) <= 10125
+## K6_10_4_M2592
+lines=2592 distinct codewords=2592
+q=6 n=10: exact covering radius of the code = 4
+PASS: K_6(10,4) <= 2592
+## K6_10_5_M432
+lines=432 distinct codewords=432
+q=6 n=10: exact covering radius of the code = 5
+PASS: K_6(10,5) <= 432
+## K6_7_3_M216
+lines=216 distinct codewords=216
+q=6 n=7: exact covering radius of the code = 3
+PASS: K_6(7,3) <= 216
+## K6_8_3_M864
+lines=864 distinct codewords=864
+q=6 n=8: exact covering radius of the code = 3
+PASS: K_6(8,3) <= 864
+## K6_8_4_M144
+lines=144 distinct codewords=144
+q=6 n=8: exact covering radius of the code = 4
+PASS: K_6(8,4) <= 144
+## K6_9_3_M3888
+lines=3888 distinct codewords=3888
+q=6 n=9: exact covering radius of the code = 3
+PASS: K_6(9,3) <= 3888
+## K6_9_4_M648
+lines=648 distinct codewords=648
+q=6 n=9: exact covering radius of the code = 4
+PASS: K_6(9,4) <= 648
+## K6_9_5_M108
+lines=108 distinct codewords=108
+q=6 n=9: exact covering radius of the code = 5
+PASS: K_6(9,5) <= 108

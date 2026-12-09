@@ -1,0 +1,70 @@
+q=6 n=6 R=2 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K6_6_2__216.txt
+lines=216 bad_lines=0 distinct_codewords=216 space=46656
+METHOD_A distance distribution: d0=216 d1=6048 d2=40392 unreachable=0
+METHOD_A exact covering radius = 2
+METHOD_B ball marks=87696 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(6,2) <= 216 (matches expected M)
+
+q=6 n=7 R=3 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K6_7_3__216.txt
+lines=216 bad_lines=0 distinct_codewords=216 space=279936
+METHOD_A distance distribution: d0=216 d1=7128 d2=70632 d3=201960 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=1066176 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(7,3) <= 216 (matches expected M)
+
+q=6 n=9 R=3 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K6_9_3__3888.txt
+lines=3888 bad_lines=0 distinct_codewords=3888 space=10077696
+METHOD_A distance distribution: d0=3888 d1=151632 d2=1924560 d3=7997616 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=44502048 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(9,3) <= 3888 (matches expected M)
+
+q=6 n=10 R=3 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K6_10_3__15552.txt
+lines=15552 bad_lines=0 distinct_codewords=15552 space=60466176
+METHOD_A distance distribution: d0=15552 d1=699840 d2=10310976 d3=49439808 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=251569152 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(10,3) <= 15552 (matches expected M)
+
+q=7 n=9 R=4 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K7_9_4__1372.txt
+lines=1372 bad_lines=0 distinct_codewords=1372 space=40353607
+METHOD_A distance distribution: d0=1372 d1=74088 d2=1763706 d3=18969958 d4=19544483 unreachable=0
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=250789252 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_7(9,4) <= 1372 (matches expected M)
+
+q=5 n=9 R=5 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K5_9_5__50.txt
+lines=50 bad_lines=0 distinct_codewords=50 space=1953125
+METHOD_A distance distribution: d0=50 d1=1800 d2=28800 d3=268800 d4=1177650 d5=476025 unreachable=0
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=8363450 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_5(9,5) <= 50 (matches expected M)
+
+q=5 n=9 R=4 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K5_9_4__250.txt
+lines=250 bad_lines=0 distinct_codewords=250 space=1953125
+METHOD_A distance distribution: d0=250 d1=9000 d2=141750 d3=983750 d4=818375 unreachable=0
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=9561250 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_5(9,4) <= 250 (matches expected M)
+
+q=5 n=9 R=3 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K5_9_3__1250.txt
+lines=1250 bad_lines=0 distinct_codewords=1250 space=1953125
+METHOD_A distance distribution: d0=1250 d1=45000 d2=660000 d3=1246875 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=7486250 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_5(9,3) <= 1250 (matches expected M)
+
+q=5 n=7 R=3 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K5_7_3__85.txt
+lines=85 bad_lines=0 distinct_codewords=85 space=78125
+METHOD_A distance distribution: d0=85 d1=2380 d2=26160 d3=49500 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=221425 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_5(7,3) <= 85 (matches expected M)
+
+q=7 n=5 R=1 file=sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K7_5_1__766.txt
+lines=766 bad_lines=0 distinct_codewords=766 space=16807
+METHOD_A distance distribution: d0=766 d1=16041 unreachable=0
+METHOD_A exact covering radius = 1
+METHOD_B ball marks=23746 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_7(5,1) <= 766 (matches expected M)
+

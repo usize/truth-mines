@@ -1,0 +1,11 @@
+q=10 n=8 R=3 M=10000 samples=600 max distance seen=3 -> all sampled words covered
+q=14 n=7 R=2 M=76832 samples=78 max distance seen=2 -> all sampled words covered
+q=15 n=6 R=2 M=10125 samples=592 max distance seen=2 -> all sampled words covered
+q=6 n=10 R=4 M=2592 samples=2314 max distance seen=4 -> all sampled words covered
+q=6 n=10 R=5 M=432 samples=3000 max distance seen=5 -> all sampled words covered
+q=6 n=7 R=3 M=216 samples=3000 max distance seen=3 -> all sampled words covered
+q=6 n=8 R=3 M=864 samples=3000 max distance seen=3 -> all sampled words covered
+q=6 n=8 R=4 M=144 samples=3000 max distance seen=4 -> all sampled words covered
+q=6 n=9 R=3 M=3888 samples=1543 max distance seen=3 -> all sampled words covered
+q=6 n=9 R=4 M=648 samples=3000 max distance seen=4 -> all sampled words covered
+q=6 n=9 R=5 M=108 samples=3000 max distance seen=5 -> all sampled words covered

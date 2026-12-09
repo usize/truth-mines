@@ -1,0 +1,6 @@
+# GF(5) Hamming code [6,4,3] (dual of the [6,2,5] simplex code with generator rows (1 1 1 1 1 0),(0 1 2 3 4 1)); MDS, A_3 = 80
+5 6 4 3
+1 0 0 0 4 4
+0 1 0 0 4 3
+0 0 1 0 4 2
+0 0 0 1 4 1

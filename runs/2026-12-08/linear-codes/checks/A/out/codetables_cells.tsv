@@ -1,0 +1,62 @@
+q	n	k	claimed_d	table_lb	table_ub	last_modified	first_construction_step	Brouwer_Lb_reference
+3	195	20	97	96	113	2001-12-17	[14, 7, 6] Linear Code over GF(3) / Extend the QRCode over GF(3)of length 13	X6a
+3	196	20	98	97	114	2001-12-17	[14, 7, 6] Linear Code over GF(3) / Extend the QRCode over GF(3)of length 13	X6a
+3	199	20	100	99	116	2001-12-17	[14, 7, 6] Linear Code over GF(3) / Extend the QRCode over GF(3)of length 13	X6a
+3	200	20	100	99	116	2001-12-17	[14, 7, 6] Linear Code over GF(3) / Extend the QRCode over GF(3)of length 13	X6a
+3	201	11	119	118	126	2004-08-22	[242, 11, 152] "BCH code (d = 152, b = 91)" Linear Code over GF(3) / BCHCode with parameters 242 152 91	MSY
+3	201	20	100	99	117	2001-12-17	[14, 7, 6] Linear Code over GF(3) / Extend the QRCode over GF(3)of length 13	X6a
+3	202	20	101	100	118	2004-04-13	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	BZ
+3	203	20	102	101	118	2008-05-17	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	BZ
+3	204	11	121	120	128	2004-08-22	[242, 11, 152] "BCH code (d = 152, b = 91)" Linear Code over GF(3) / BCHCode with parameters 242 152 91	MSY
+3	204	20	103	102	119	2004-04-13	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	BZ
+3	205	20	103	102	120	2001-12-17	[23, 1, 23] Cyclic Linear Code over GF(3) / RepetitionCode of length 23	BZ
+3	206	20	104	103	121	2014-04-19	[208, 20, 105] Linear Code over GF(3) / QuasiTwistedCyclicCode of length 208 and constant 2 with gen	BZ
+3	207	20	105	104	121	2014-04-19	[208, 20, 105] Linear Code over GF(3) / QuasiTwistedCyclicCode of length 208 and constant 2 with gen	DaH
+3	209	20	106	105	122	2014-04-19	[208, 20, 105] Linear Code over GF(3) / QuasiTwistedCyclicCode of length 208 and constant 2 with gen	DaH
+3	210	20	106	105	123	2004-02-05	[210, 20, 105] Linear Code over GF(3) / QuasiTwistedCyclicCode of length 210 and constant 2 with gen	DaH
+3	211	11	126	125	133	2004-08-22	[242, 11, 152] "BCH code (d = 152, b = 91)" Linear Code over GF(3) / BCHCode with parameters 242 152 91	MSY
+3	211	20	107	106	123	2008-05-17	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	BZ
+3	212	20	108	107	124	2008-05-17	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	BZ
+3	213	20	109	108	125	2004-04-09	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	BZ
+3	214	20	109	108	125	2008-05-17	[24, 1, 24] Cyclic Linear Code over GF(3) / RepetitionCode of length 24	BZ
+3	215	11	129	128	136	2004-08-19	[242, 11, 152] "BCH code (d = 152, b = 91)" Linear Code over GF(3) / BCHCode with parameters 242 152 91	Ma
+3	215	20	109	108	126	2008-05-17	[24, 1, 24] Cyclic Linear Code over GF(3) / RepetitionCode of length 24	BZ
+3	216	20	110	109	127	2012-01-20	[217, 20, 110] Linear Code over GF(3) / Code found by Grassl and Han via greedy extension	BZ
+3	217	20	111	110	127	2012-01-20	[217, 20, 110] Linear Code over GF(3) / Code found by Grassl and Han via greedy extension	BZ
+3	218	20	111	110	128	2008-05-17	[121, 116, 3] "Hamming code (r = 5)" Linear Code over GF(3) / 5-th order HammingCode over GF( 3)	XBC
+3	219	20	112	111	128	2008-05-17	[121, 116, 3] "Hamming code (r = 5)" Linear Code over GF(3) / 5-th order HammingCode over GF( 3)	XBC
+3	220	20	113	112	129	2008-05-17	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	XBC
+3	221	20	114	113	130	2008-05-17	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	XBC
+3	222	20	115	114	130	2008-05-17	[6, 1, 6] Cyclic Linear Code over GF(3) / RepetitionCode of length 6	XBC
+3	223	11	135	134	141	2003-11-25	[242, 11, 152] "BCH code (d = 152, b = 91)" Linear Code over GF(3) / BCHCode with parameters 242 152 91	MSY
+3	223	20	116	115	131	2008-05-17	[242, 31, 122] Cyclic Linear Code over GF(3) / CyclicCode of length 242 with generating polynomial x^211 + 	XBC
+3	229	11	140	139	145	2001-12-17	[1, 1, 1] Cyclic Linear Code over GF(3) / RepetitionCode of length 1	XBC
+4	180	14	109	108	122	2002-11-18	[36, 1, 36] Cyclic Linear Code over GF(2^2) / RepetitionCode of length 36	BZ
+4	196	14	121	120	134	2002-05-17	[195, 181, 5] Cyclic Linear Code over GF(2^2) / CyclicCode of length 195 with generating polynomial x^14 + w	DaH
+4	198	15	121	120	134	2002-10-19	[1, 1, 1] Cyclic Linear Code over GF(2^2) / RepetitionCode of length 1	GW1
+4	199	15	122	121	135	2003-03-16	[255, 16, 170] "BCH code (d = 170, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 170	GW1
+4	203	15	125	124	138	2003-03-16	[255, 16, 170] "BCH code (d = 170, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 170	GW1
+4	204	14	127	126	140	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	205	14	128	127	141	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	209	14	131	130	144	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	212	14	133	132	146	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	213	14	134	133	147	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	214	10	142	141	153	2008-05-17	[255, 10, 176] "BCH code (d = 176, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 176 0	MSY
+4	214	14	135	134	148	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	215	10	143	142	153	2008-05-17	[255, 10, 176] "BCH code (d = 176, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 176 0	MSY
+4	218	10	145	144	156	2008-05-17	[255, 10, 176] "BCH code (d = 176, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 176 0	MSY
+4	218	11	143	142	154	2008-05-17	[255, 11, 175] "BCH code (d = 175, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 175	MSY
+4	219	10	146	145	156	2008-05-17	[255, 10, 176] "BCH code (d = 176, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 176 0	MSY
+4	219	14	139	138	151	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	222	11	146	145	157	2008-05-17	[255, 11, 175] "BCH code (d = 175, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 175	MSY
+4	223	10	149	148	159	2008-05-17	[255, 10, 176] "BCH code (d = 176, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 176 0	GW1
+4	223	15	141	140	152	2008-05-17	[255, 16, 170] "BCH code (d = 170, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 170	GW1
+4	224	14	143	142	155	2008-05-17	[255, 14, 172] "BCH code (d = 172, b = 255)" Linear Code over GF(2^2) / BCHCode with parameters 255 172 0	GW1
+4	227	11	150	149	160	2008-05-17	[255, 11, 175] "BCH code (d = 175, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 175	MSY
+4	228	7	163	162	167	2002-10-21	[234, 7, 168] Quasicyclic of degree 2 Linear Code over GF(2^2) / QuasiCyclicCode of length 234 with generating polynomials: w	DaH
+4	229	7	164	163	168	2002-10-21	[234, 7, 168] Quasicyclic of degree 2 Linear Code over GF(2^2) / QuasiCyclicCode of length 234 with generating polynomials: w	DaH
+4	229	15	146	145	157	2008-05-17	[255, 16, 170] "BCH code (d = 170, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 170	XBC
+4	232	11	154	153	164	2008-05-17	[255, 11, 175] "BCH code (d = 175, b = 1)" Linear Code over GF(2^2) / BCHCode with parameters 255 175	GW1
+4	235	7	169	168	172	2002-10-15	[240, 7, 173] Linear Code over GF(2^2) / Construction from a stored generator matrix:	Ma
+5	91	8	63	62	67	2003-07-07	[126, 8, 95] Constacyclic by 2 Linear Code over GF(5) / ConstaCyclicCode generated by x^125 + 2*x^124 + 2*x^123 + 3*	MSY
+5	94	12	57	56	65	2008-05-17	[19, 1, 19] Cyclic Linear Code over GF(5) / RepetitionCode of length 19	MSY

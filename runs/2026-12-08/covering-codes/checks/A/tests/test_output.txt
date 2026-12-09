@@ -1,0 +1,101 @@
+q=2 n=7 R=1 file=tests/hamming_2_7_1_M16.txt
+lines=16 bad_lines=0 distinct_codewords=16 space=128
+METHOD_A distance distribution: d0=16 d1=112 unreachable=0
+METHOD_A exact covering radius = 1
+METHOD_B ball marks=128 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_2(7,1) <= 16 (matches expected M)
+exit=0
+
+q=3 n=4 R=1 file=tests/hamming_3_4_1_M9.txt
+lines=9 bad_lines=0 distinct_codewords=9 space=81
+METHOD_A distance distribution: d0=9 d1=72 unreachable=0
+METHOD_A exact covering radius = 1
+METHOD_B ball marks=81 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_3(4,1) <= 9 (matches expected M)
+exit=0
+
+q=3 n=11 R=2 file=tests/golay_3_11_2_M729.txt
+lines=729 bad_lines=0 distinct_codewords=729 space=177147
+METHOD_A distance distribution: d0=729 d1=16038 d2=160380 unreachable=0
+METHOD_A exact covering radius = 2
+METHOD_B ball marks=177147 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_3(11,2) <= 729 (matches expected M)
+exit=0
+
+q=2 n=23 R=3 file=tests/golay_2_23_3_M4096.txt
+lines=4096 bad_lines=0 distinct_codewords=4096 space=8388608
+METHOD_A distance distribution: d0=4096 d1=94208 d2=1036288 d3=7254016 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=8388608 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_2(23,3) <= 4096 (matches expected M)
+exit=0
+
+q=6 n=3 R=2 file=tests/rep_6_3_2_M6.txt
+lines=6 bad_lines=0 distinct_codewords=6 space=216
+METHOD_A distance distribution: d0=6 d1=90 d2=120 unreachable=0
+METHOD_A exact covering radius = 2
+METHOD_B ball marks=546 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(3,2) <= 6 (matches expected M)
+exit=0
+
+q=6 n=2 R=1 file=tests/diag_6_2_1_M6.txt
+lines=6 bad_lines=0 distinct_codewords=6 space=36
+METHOD_A distance distribution: d0=6 d1=30 unreachable=0
+METHOD_A exact covering radius = 1
+METHOD_B ball marks=66 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(2,1) <= 6 (matches expected M)
+exit=0
+
+q=14 n=2 R=1 file=tests/diag_14_2_1_M14.txt
+lines=14 bad_lines=0 distinct_codewords=14 space=196
+METHOD_A distance distribution: d0=14 d1=182 unreachable=0
+METHOD_A exact covering radius = 1
+METHOD_B ball marks=378 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_14(2,1) <= 14 (matches expected M)
+exit=0
+
+q=6 n=3 R=1 file=tests/rep_6_3_2_M6.txt
+lines=6 bad_lines=0 distinct_codewords=6 space=216
+METHOD_A distance distribution: d0=6 d1=90 d2=120 unreachable=0
+METHOD_A exact covering radius = 2
+METHOD_B ball marks=96 uncovered_words=120 A/B_mismatches=0
+first uncovered word: 210
+RESULT: FAIL  K_6(3,1) <= 6 (matches expected M)
+exit=1
+
+q=3 n=11 R=2 file=tests/DAMAGED_golay_3_11_2_missing1.txt
+lines=728 bad_lines=0 distinct_codewords=728 space=177147
+METHOD_A distance distribution: d0=728 d1=16016 d2=160160 d3=220 d4=22 d5=1 unreachable=0
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=176904 uncovered_words=243 A/B_mismatches=0
+first uncovered word: 00001101000
+RESULT: FAIL  K_3(11,2) <= 728 (matches expected M)
+exit=1
+
+q=2 n=23 R=3 file=tests/DAMAGED_golay_2_23_3_missing1.txt
+lines=4095 bad_lines=0 distinct_codewords=4095 space=8388608
+METHOD_A distance distribution: d0=4095 d1=94185 d2=1036035 d3=7252245 d4=1771 d5=253 d6=23 d7=1 unreachable=0
+METHOD_A exact covering radius = 7
+METHOD_B ball marks=8386560 uncovered_words=2048 A/B_mismatches=0
+first uncovered word: 00000110001100000000000
+RESULT: FAIL  K_2(23,3) <= 4095 (matches expected M)
+exit=1
+
+q=14 n=2 R=1 file=tests/DAMAGED_diag_14_missing1.txt
+lines=13 bad_lines=0 distinct_codewords=13 space=196
+METHOD_A distance distribution: d0=13 d1=182 d2=1 unreachable=0
+METHOD_A exact covering radius = 2
+METHOD_B ball marks=351 uncovered_words=1 A/B_mismatches=0
+first uncovered word: 22
+RESULT: FAIL  K_14(2,1) <= 13 (matches expected M)
+exit=1
+
+q=2 n=7 R=1 file=tests/DAMAGED_hamming_dup.txt
+lines=16 bad_lines=0 distinct_codewords=15 space=128
+METHOD_A distance distribution: d0=15 d1=105 d2=7 d3=1 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=120 uncovered_words=8 A/B_mismatches=0
+first uncovered word: 0110010
+RESULT: FAIL  K_2(7,1) <= 15 (DIFFERS from expected M)
+exit=1
+

@@ -1,0 +1,9 @@
+K6_7_3_M216.txt: |C|=216, translation subgroup |H|=36 (closed under + on sample: True), cosets=6.0
+K6_8_3_M864.txt: |C|=864, translation subgroup |H|=216 (closed under + on sample: True), cosets=4.0
+K6_8_4_M144.txt: |C|=144, translation subgroup |H|=36 (closed under + on sample: True), cosets=4.0
+K6_9_3_M3888.txt: |C|=3888, translation subgroup |H|=1296 (closed under + on sample: True), cosets=3.0
+K6_9_4_M648.txt: |C|=648, translation subgroup |H|=216 (closed under + on sample: True), cosets=3.0
+K6_9_5_M108.txt: |C|=108, translation subgroup |H|=36 (closed under + on sample: True), cosets=3.0
+K6_10_5_M432.txt: |C|=432, translation subgroup |H|=216 (closed under + on sample: True), cosets=2.0
+K6_10_4_M2592.txt: |C|=2592, translation subgroup |H|=1296 (closed under + on sample: True), cosets=2.0
+K15_6_2_M10125.txt: |C|=10125, translation subgroup |H|=10125 (closed under + on sample: True), cosets=1.0

@@ -1,0 +1,3 @@
+tests/vivas_gf5_98_12_60.txt: minimum-weight (60) words up to scalars: 173 (x4 = 692)
+4-subsets of coordinates: 3612280; those not contained in the support of any minimum-weight word: 0
+  => every 4-fold puncturing of this code has minimum distance exactly 56: an [94,12,57] code is NOT obtained by puncturing it

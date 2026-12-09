@@ -1,0 +1,111 @@
+date	run	item	claim	valid	new	person
+2026-12-08	zarankiewicz-3-3	1	z(10,20;3,3) >= 102 (with the borrowed upper bound, = 102)	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	2	z(11,18;3,3) >= 101 (with the borrowed upper bound, = 101)	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	3	z(11,19;3,3) >= 106	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	4	z(11,23;3,3) >= 123	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	5	z(12,23;3,3) >= 134	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	6	z(13,19;3,3) >= 120	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	7	z(13,20;3,3) >= 125	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	8	z(13,21;3,3) >= 131	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	9	z(13,23;3,3) >= 140	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	10	z(14,19;3,3) >= 128	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	11	z(14,20;3,3) >= 131	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	12	z(14,21;3,3) >= 136	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	13	z(14,22;3,3) >= 142	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	14	z(14,23;3,3) >= 146	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	15	z(15,19;3,3) >= 136	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	16	z(15,20;3,3) >= 139	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	17	z(15,21;3,3) >= 144	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	18	z(15,22;3,3) >= 148	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	19	z(15,23;3,3) >= 152	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	20	z(16,18;3,3) >= 137	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	21	z(16,19;3,3) >= 142	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	22	z(16,20;3,3) >= 147	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	23	z(16,21;3,3) >= 152	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	24	z(16,22;3,3) >= 156	being checked	being checked	not asked yet
+2026-12-08	zarankiewicz-3-3	25	z(16,23;3,3) >= 161	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	1	R(C4, K_{2,19}) = 29 (q = 5)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	2	R(C4, K_{2,41}) = 55 (q = 7)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	3	R(C4, K_{2,71}) = 89 (q = 9)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	4	R(C4, K_{2,109}) = 131 (q = 11)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	5	R(C4, K_{2,155}) = 181 (q = 13)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	6	R(C4, K_{2,271}) = 305 (q = 17)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	7	R(C4, K_{2,341}) = 379 (q = 19)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	8	R(C4, K_{2,505}) = 551 (q = 23)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	9	R(C4, K_{2,599}) = 649 (q = 25)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	10	R(C4, K_{2,701}) = 755 (q = 27)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	11	R(C4, K_{2,811}) = 869 (q = 29)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	12	R(C4, K_{2,929}) = 991 (q = 31)	being checked	being checked	not asked yet
+2026-12-08	ramsey-c4-k2n	13	R(C4, K_{2,n}) = n + 2q for n = q² − q − 1, every odd prime power q	being checked	being checked	not asked yet
+2026-12-08	linear-codes	1	GF(3) [201,11,119] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	2	GF(3) [204,11,121] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	3	GF(3) [211,11,126] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	4	GF(3) [215,11,129] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	5	GF(3) [223,11,135] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	6	GF(3) [229,11,140] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	7	GF(3) [195,20,97] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	8	GF(3) [196,20,98] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	9	GF(3) [199,20,100] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	10	GF(3) [200,20,100] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	11	GF(3) [201,20,100] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	12	GF(3) [202,20,101] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	13	GF(3) [203,20,102] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	14	GF(3) [204,20,103] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	15	GF(3) [205,20,103] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	16	GF(3) [206,20,104] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	17	GF(3) [207,20,105] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	18	GF(3) [209,20,106] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	19	GF(3) [210,20,106] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	20	GF(3) [211,20,107] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	21	GF(3) [212,20,108] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	22	GF(3) [213,20,109] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	23	GF(3) [214,20,109] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	24	GF(3) [215,20,109] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	25	GF(3) [216,20,110] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	26	GF(3) [217,20,111] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	27	GF(3) [218,20,111] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	28	GF(3) [219,20,112] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	29	GF(3) [220,20,113] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	30	GF(3) [221,20,114] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	31	GF(3) [222,20,115] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	32	GF(3) [223,20,116] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	33	GF(4) [228,7,163] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	34	GF(4) [229,7,164] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	35	GF(4) [235,7,169] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	36	GF(4) [214,10,142] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	37	GF(4) [215,10,143] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	38	GF(4) [218,10,145] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	39	GF(4) [219,10,146] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	40	GF(4) [223,10,149] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	41	GF(4) [218,11,143] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	42	GF(4) [222,11,146] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	43	GF(4) [227,11,150] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	44	GF(4) [232,11,154] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	45	GF(4) [180,14,109] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	46	GF(4) [196,14,121] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	47	GF(4) [204,14,127] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	48	GF(4) [205,14,128] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	49	GF(4) [209,14,131] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	50	GF(4) [212,14,133] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	51	GF(4) [213,14,134] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	52	GF(4) [214,14,135] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	53	GF(4) [219,14,139] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	54	GF(4) [224,14,143] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	55	GF(4) [198,15,121] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	56	GF(4) [199,15,122] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	57	GF(4) [203,15,125] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	58	GF(4) [223,15,141] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	59	GF(4) [229,15,146] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	60	GF(5) [91,8,63] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	linear-codes	61	GF(5) [94,12,57] (one above the table's lower bound)	valid	nothing found	not asked yet
+2026-12-08	covering-codes	1	K_6(7,3) <= 216	valid	already known	not asked yet
+2026-12-08	covering-codes	2	K_6(8,3) <= 864	valid	nothing found	not asked yet
+2026-12-08	covering-codes	3	K_6(8,4) <= 144	valid	nothing found	not asked yet
+2026-12-08	covering-codes	4	K_6(9,3) <= 3888	valid	already known	not asked yet
+2026-12-08	covering-codes	5	K_6(9,4) <= 648	valid	nothing found	not asked yet
+2026-12-08	covering-codes	6	K_6(9,5) <= 108	valid	nothing found	not asked yet
+2026-12-08	covering-codes	7	K_6(10,4) <= 2592	valid	nothing found	not asked yet
+2026-12-08	covering-codes	8	K_6(10,5) <= 432	valid	nothing found	not asked yet
+2026-12-08	covering-codes	9	K_10(8,3) <= 10000	valid	nothing found	not asked yet
+2026-12-08	covering-codes	10	K_14(7,2) <= 76832	valid	already known	not asked yet
+2026-12-08	covering-codes	11	K_15(6,2) <= 10125	valid	nothing found	not asked yet

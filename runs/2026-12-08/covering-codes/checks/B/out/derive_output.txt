@@ -1,0 +1,49 @@
+cell | claimed | best explicit public value before claim (ledger+later sources) | best value after closing ALL prior public bounds under rules c,e,f,mono,k,j | derivation | claimed is implied?
+K_6(7,3) | 216 | 227 | 216 | c: K_6(6,2)<=216 | YES
+K_6(8,3) | 864 | 950 | 950 | (table value itself) | no
+K_6(8,4) | 144 | 166 | 166 | (table value itself) | no
+K_6(9,3) | 3888 | 4752 | 3888 | f: K_6(3,1)*K_6(6,2) = 18*216 | YES
+K_6(9,4) | 648 | 660 | 660 | (table value itself) | no
+K_6(9,5) | 108 | 119 | 119 | (table value itself) | no
+K_6(10,4) | 2592 | 2751 | 2751 | (table value itself) | no
+K_6(10,5) | 432 | 483 | 483 | (table value itself) | no
+K_10(8,3) | 10000 | 11968 | 10888 | k: from K_9(8,3)<=4689 | no
+K_14(7,2) | 76832 | 78934 | 78934 | (table value itself) | no
+K_15(6,2) | 10125 | 10625 | 10625 | (table value itself) | no
+
+Consequences of prior public bounds that the tables did not yet show (closure < listed), q in claim alphabets:
+  K_6(7,3) <= 216 (listed 227) via c: K_6(6,2)<=216
+  K_6(9,3) <= 3888 (listed 4752) via f: K_6(3,1)*K_6(6,2) = 18*216
+  K_6(10,3) <= 15552 (listed 19347) via f: K_6(4,1)*K_6(6,2) = 72*216
+  K_10(8,3) <= 10888 (listed 11968) via k: from K_9(8,3)<=4689
+  K_14(8,4) <= 3972 (listed 4356) via k: from K_13(8,4)<=2197
+  K_14(9,1) <= 210827008 (listed None) via e: 14*K_14(8,1) = 14*15059072
+  K_14(9,2) <= 9404192 (listed None) via e: 14*K_14(8,2) = 14*671728
+  K_14(9,3) <= 671728 (listed None) via c: K_14(8,2)<=671728
+  K_14(9,4) <= 45276 (listed None) via f: K_14(4,2)*K_14(5,2) = 66*686
+  K_14(9,5) <= 3564 (listed None) via f: K_14(4,2)*K_14(5,3) = 66*54
+  K_14(9,6) <= 448 (listed None) via c: K_14(8,5)<=448
+  K_14(9,7) <= 42 (listed None) via c: K_14(8,6)<=42
+  K_14(10,1) <= 2951578112 (listed None) via e: 14*K_14(9,1) = 14*210827008
+  K_14(10,2) <= 117896164 (listed None) via f: K_14(5,1)*K_14(5,1) = 10858*10858
+  K_14(10,3) <= 7087752 (listed None) via f: K_14(4,1)*K_14(6,2) = 984*7203
+  K_14(10,4) <= 470596 (listed None) via f: K_14(3,1)*K_14(7,3) = 98*4802
+  K_14(10,5) <= 37044 (listed None) via f: K_14(5,2)*K_14(5,3) = 686*54
+  K_14(10,6) <= 2916 (listed None) via f: K_14(5,3)*K_14(5,3) = 54*54
+  K_14(10,7) <= 448 (listed None) via c: K_14(9,6)<=448
+  K_14(10,8) <= 42 (listed None) via c: K_14(9,7)<=42
+  K_15(9,1) <= 392262885 (listed None) via e: 15*K_15(8,1) = 15*26150859
+  K_15(9,2) <= 16075125 (listed None) via f: K_15(4,1)*K_15(5,1) = 1125*14289
+  K_15(9,3) <= 961875 (listed None) via f: K_15(4,1)*K_15(5,2) = 1125*855
+  K_15(9,4) <= 64125 (listed None) via f: K_15(4,2)*K_15(5,2) = 75*855
+  K_15(9,5) <= 4425 (listed None) via f: K_15(4,2)*K_15(5,3) = 75*59
+  K_15(9,6) <= 519 (listed None) via c: K_15(8,5)<=519
+  K_15(9,7) <= 49 (listed None) via c: K_15(8,6)<=49
+  K_15(10,1) <= 5883943275 (listed None) via e: 15*K_15(9,1) = 15*392262885
+  K_15(10,2) <= 170859375 (listed None) via f: K_15(4,1)*K_15(6,1) = 1125*151875
+  K_15(10,3) <= 11390625 (listed None) via f: K_15(4,2)*K_15(6,1) = 75*151875
+  K_15(10,4) <= 731025 (listed None) via f: K_15(5,2)*K_15(5,2) = 855*855
+  K_15(10,5) <= 50445 (listed None) via f: K_15(5,2)*K_15(5,3) = 855*59
+  K_15(10,6) <= 3481 (listed None) via f: K_15(5,3)*K_15(5,3) = 59*59
+  K_15(10,7) <= 519 (listed None) via c: K_15(9,6)<=519
+  K_15(10,8) <= 49 (listed None) via c: K_15(9,7)<=49

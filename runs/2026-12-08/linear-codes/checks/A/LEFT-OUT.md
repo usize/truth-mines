@@ -1,0 +1,1 @@
+Left out of this folder: downloaded pages, papers and other people's data, copies of the claim's own checker, and compiled programs. 724 files, in: `mycheck`, `out/`, `puncture_test`, `theirs/`, `web/`.

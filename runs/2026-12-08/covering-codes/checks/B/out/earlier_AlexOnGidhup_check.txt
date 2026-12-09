@@ -1,0 +1,39 @@
+## My checker on the earlier files in github.com/AlexOnGidhup/improved-code-bounds (commit 249da34969b3a3f707802e71315929025e576fd0, committer date 2026-11-25T11:13:51+01:00)
+249da34969b3a3f707802e71315929025e576fd0 2026-11-25T11:13:51+01:00 2026-11-25T11:13:51+01:00 AlexOnGidhup Correct construction notes and record how the tables were re-read
+f7ce33d8f79f28680474e786f8f3e7df1eec5d55 2026-11-25T10:58:30+01:00 2026-11-25T10:58:30+01:00 AlexOnGidhup Add MIT license
+687d880785a8b7afec9ada093bcad49578f84ba7 2026-11-25T10:56:45+01:00 2026-11-25T10:56:50+01:00 AlexOnGidhup Add improved bounds for packing and covering codes with verifier
+q=6 n=6 R_claimed=2 space=46656
+lines=216 distinct_codewords=216 duplicates=0
+distance histogram (methodA): d0:216 d1:6048 d2:40392
+covering_radius=2
+methodB: ALL 46656 points brute-forced, max distance seen=2, mismatches with methodA=0
+RESULT: PASS  (K_6(6,2) <= 216 proved by this file)
+
+q=6 n=7 R_claimed=3 space=279936
+lines=216 distinct_codewords=216 duplicates=0
+distance histogram (methodA): d0:216 d1:7128 d2:70632 d3:201960
+covering_radius=3
+methodB: ALL 279936 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: PASS  (K_6(7,3) <= 216 proved by this file)
+
+q=6 n=9 R_claimed=3 space=10077696
+lines=3888 distinct_codewords=3888 duplicates=0
+distance histogram (methodA): d0:3888 d1:151632 d2:1924560 d3:7997616
+covering_radius=3
+methodB: random 200000 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: PASS  (K_6(9,3) <= 3888 proved by this file)
+
+q=6 n=10 R_claimed=3 space=60466176
+lines=15552 distinct_codewords=15552 duplicates=0
+distance histogram (methodA): d0:15552 d1:699840 d2:10310976 d3:49439808
+covering_radius=3
+methodB: random 50000 points brute-forced, max distance seen=3, mismatches with methodA=0
+RESULT: PASS  (K_6(10,3) <= 15552 proved by this file)
+
+## identical to the claim's files?
+140eda83a7ecb97f09bedc18986d6fcfdb1c2c410b61c5bf309e3f41aa3d9ad2  sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K6_7_3__216.txt
+4edc9725ffe33f7c94fbea641f1c9b837a6c1b45e98b1d6ec5cedab0bc973e3c  /Users/Shared/eight-hours/c1209-1abde2/claim/codes/K6_7_3_M216.txt
+c1e099d164a1861ca6e4386fec8968fd038c0e37c13a45454bddf2832174a8bb  sources/repos/AlexOnGidhup_improved-code-bounds/codes/covering/K6_9_3__3888.txt
+47f9c05302bee62ef1e664d95c108e33d1a2eb3849a8bb19ced55bbf97a32d80  /Users/Shared/eight-hours/c1209-1abde2/claim/codes/K6_9_3_M3888.txt
+sorted-set comparison K6(7,3): common words = 0 of 216
+sorted-set comparison K6(9,3): common words = 4 of 3888

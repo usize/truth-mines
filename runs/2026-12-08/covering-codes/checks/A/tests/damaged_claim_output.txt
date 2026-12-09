@@ -1,0 +1,132 @@
+## K10_8_3_M10000 delete line 5000
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=431606835 uncovered_words=533 A/B_mismatches=0
+RESULT: FAIL  K_10(8,3) <= 9999 (matches expected M)
+## K10_8_3_M10000 mutate first word
+lines=10000 bad_lines=0 distinct_codewords=10000 space=100000000
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=431650000 uncovered_words=202 A/B_mismatches=0
+RESULT: FAIL  K_10(8,3) <= 10000 (matches expected M)
+## K10_8_3_M10000 with R-1
+METHOD_B ball marks=23410000 uncovered_words=78340000 A/B_mismatches=0
+RESULT: FAIL  K_10(8,2) <= 10000 (matches expected M)
+## K14_7_2_M76832 delete line 38416
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=279741671 uncovered_words=336 A/B_mismatches=0
+RESULT: FAIL  K_14(7,2) <= 76831 (matches expected M)
+## K14_7_2_M76832 mutate first word
+lines=76832 bad_lines=0 distinct_codewords=76832 space=105413504
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=279745312 uncovered_words=204 A/B_mismatches=0
+RESULT: FAIL  K_14(7,2) <= 76832 (matches expected M)
+## K14_7_2_M76832 with R-1
+METHOD_B ball marks=7068544 uncovered_words=98652288 A/B_mismatches=0
+RESULT: FAIL  K_14(7,1) <= 76832 (matches expected M)
+## K15_6_2_M10125 delete line 5063
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=30625100 uncovered_words=204 A/B_mismatches=0
+RESULT: FAIL  K_15(6,2) <= 10124 (matches expected M)
+## K15_6_2_M10125 mutate first word
+lines=10125 bad_lines=0 distinct_codewords=10125 space=11390625
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=30628125 uncovered_words=96 A/B_mismatches=0
+RESULT: FAIL  K_15(6,2) <= 10125 (matches expected M)
+## K15_6_2_M10125 with R-1
+METHOD_B ball marks=860625 uncovered_words=10570500 A/B_mismatches=0
+RESULT: FAIL  K_15(6,1) <= 10125 (matches expected M)
+## K6_10_4_M2592 delete line 1296
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=381980766 uncovered_words=77 A/B_mismatches=0
+RESULT: FAIL  K_6(10,4) <= 2591 (matches expected M)
+## K6_10_4_M2592 mutate first word
+lines=2592 bad_lines=0 distinct_codewords=2592 space=60466176
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=382128192 uncovered_words=25 A/B_mismatches=0
+RESULT: FAIL  K_6(10,4) <= 2592 (matches expected M)
+## K6_10_4_M2592 with R-1
+METHOD_B ball marks=41928192 uncovered_words=29424384 A/B_mismatches=0
+RESULT: FAIL  K_6(10,3) <= 2592 (matches expected M)
+## K6_10_5_M432 delete line 216
+METHOD_A exact covering radius = 6
+METHOD_B ball marks=402953106 uncovered_words=163 A/B_mismatches=0
+RESULT: FAIL  K_6(10,5) <= 431 (matches expected M)
+## K6_10_5_M432 mutate first word
+lines=432 bad_lines=0 distinct_codewords=432 space=60466176
+METHOD_A exact covering radius = 6
+METHOD_B ball marks=403888032 uncovered_words=37 A/B_mismatches=0
+RESULT: FAIL  K_6(10,5) <= 432 (matches expected M)
+## K6_10_5_M432 with R-1
+METHOD_B ball marks=63688032 uncovered_words=18885312 A/B_mismatches=0
+RESULT: FAIL  K_6(10,4) <= 432 (matches expected M)
+## K6_7_3_M216 delete line 108
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=1061240 uncovered_words=38 A/B_mismatches=0
+RESULT: FAIL  K_6(7,3) <= 215 (matches expected M)
+## K6_7_3_M216 mutate first word
+lines=216 bad_lines=0 distinct_codewords=216 space=279936
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=1066176 uncovered_words=8 A/B_mismatches=0
+RESULT: FAIL  K_6(7,3) <= 216 (matches expected M)
+## K6_7_3_M216 with R-1
+METHOD_B ball marks=121176 uncovered_words=168984 A/B_mismatches=0
+RESULT: FAIL  K_6(7,2) <= 216 (matches expected M)
+## K6_8_3_M864 delete line 432
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=6680483 uncovered_words=52 A/B_mismatches=0
+RESULT: FAIL  K_6(8,3) <= 863 (matches expected M)
+## K6_8_3_M864 mutate first word
+lines=864 bad_lines=0 distinct_codewords=864 space=1679616
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=6688224 uncovered_words=27 A/B_mismatches=0
+RESULT: FAIL  K_6(8,3) <= 864 (matches expected M)
+## K6_8_3_M864 with R-1
+METHOD_B ball marks=640224 uncovered_words=1092528 A/B_mismatches=0
+RESULT: FAIL  K_6(8,2) <= 864 (matches expected M)
+## K6_8_4_M144 delete line 72
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=7363213 uncovered_words=165 A/B_mismatches=0
+RESULT: FAIL  K_6(8,4) <= 143 (matches expected M)
+## K6_8_4_M144 mutate first word
+lines=144 bad_lines=0 distinct_codewords=144 space=1679616
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=7414704 uncovered_words=43 A/B_mismatches=0
+RESULT: FAIL  K_6(8,4) <= 144 (matches expected M)
+## K6_8_4_M144 with R-1
+METHOD_B ball marks=1114704 uncovered_words=787536 A/B_mismatches=0
+RESULT: FAIL  K_6(8,3) <= 144 (matches expected M)
+## K6_9_3_M3888 delete line 1944
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=44490602 uncovered_words=38 A/B_mismatches=0
+RESULT: FAIL  K_6(9,3) <= 3887 (matches expected M)
+## K6_9_3_M3888 mutate first word
+lines=3888 bad_lines=0 distinct_codewords=3888 space=10077696
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=44502048 uncovered_words=32 A/B_mismatches=0
+RESULT: FAIL  K_6(9,3) <= 3888 (matches expected M)
+## K6_9_3_M3888 with R-1
+METHOD_B ball marks=3678048 uncovered_words=6827328 A/B_mismatches=0
+RESULT: FAIL  K_6(9,2) <= 3888 (matches expected M)
+## K6_9_4_M648 delete line 324
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=58356812 uncovered_words=86 A/B_mismatches=0
+RESULT: FAIL  K_6(9,4) <= 647 (matches expected M)
+## K6_9_4_M648 mutate first word
+lines=648 bad_lines=0 distinct_codewords=648 space=10077696
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=58447008 uncovered_words=26 A/B_mismatches=0
+RESULT: FAIL  K_6(9,4) <= 648 (matches expected M)
+## K6_9_4_M648 with R-1
+METHOD_B ball marks=7417008 uncovered_words=4468608 A/B_mismatches=0
+RESULT: FAIL  K_6(9,3) <= 648 (matches expected M)
+## K6_9_5_M108 delete line 54
+METHOD_A exact covering radius = 6
+METHOD_B ball marks=51782222 uncovered_words=746 A/B_mismatches=0
+RESULT: FAIL  K_6(9,5) <= 107 (matches expected M)
+## K6_9_5_M108 mutate first word
+lines=108 bad_lines=0 distinct_codewords=108 space=10077696
+METHOD_A exact covering radius = 6
+METHOD_B ball marks=52266168 uncovered_words=172 A/B_mismatches=0
+RESULT: FAIL  K_6(9,5) <= 108 (matches expected M)
+## K6_9_5_M108 with R-1
+METHOD_B ball marks=9741168 uncovered_words=3520296 A/B_mismatches=0
+RESULT: FAIL  K_6(9,4) <= 108 (matches expected M)

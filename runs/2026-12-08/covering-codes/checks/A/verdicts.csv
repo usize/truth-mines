@@ -1,0 +1,12 @@
+item,valid,new,note
+1,valid,already known,"K_6(7,3)<=216: code verified by own checker. Same bound with an explicit code public since 2026-11-25 in github.com/AlexOnGidhup/improved-code-bounds (from its K_6(6,2)<=216 by appending a coordinate); that file also passes my checker"
+2,valid,nothing found,"K_6(8,3)<=864: verified. Best earlier public value found is 950 (Mapika/coldcore docs/cosets.md, 2026-10-15, size only), not 1005 as the claim says; 864 is not implied by earlier public bounds under the standard rules"
+3,valid,nothing found,"K_6(8,4)<=144: verified. Best earlier 166 (Marosi arXiv:2608.19872v3); not implied by earlier public bounds under the standard rules"
+4,valid,already known,"K_6(9,3)<=3888: verified. Same bound with an explicit code public since 2026-11-25 in github.com/AlexOnGidhup/improved-code-bounds (direct sum K_6(3,1)=18 x K_6(6,2)<=216); also announced without code by Quantavane (2026-11-15/19)"
+5,valid,nothing found,"K_6(9,4)<=648: verified. Best earlier 660 (Marosi); not implied by earlier public bounds under the standard rules"
+6,valid,nothing found,"K_6(9,5)<=108: verified. Best earlier 119 (Marosi); not implied by earlier public bounds under the standard rules"
+7,valid,nothing found,"K_6(10,4)<=2592: verified. Best earlier 2751 (Marosi); not implied by earlier public bounds under the standard rules"
+8,valid,nothing found,"K_6(10,5)<=432: verified. Best earlier 484 (Marosi); not implied by earlier public bounds under the standard rules"
+9,valid,nothing found,"K_10(8,3)<=10000: verified. Best earlier 11968 (Keri 2011, direct sum); not implied by earlier public bounds under the standard rules"
+10,valid,already known,"K_14(7,2)<=76832: verified. The identical bound was publicly announced before the claim by Quantavane: quantavane.com/achievements/covering-codes/cov-14-7-2/ (dated 2026-11-15) and github.com/arhancanli/quantavane-records data/records.csv (commit 2026-11-19, pushed by 2026-11-21), marked 'certificate: not yet public'. No earlier public code found; if only verifiable prior codes count this would be 'nothing found'"
+11,valid,nothing found,"K_15(6,2)<=10125: verified. Best earlier 10625 (Keri 2011, key j = 625*K_3(6,2) with K_3(6,2)<=17 still standing); not implied by earlier public bounds under the standard rules"

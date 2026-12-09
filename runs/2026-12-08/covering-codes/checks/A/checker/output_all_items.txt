@@ -1,0 +1,88 @@
+q=10 n=8 R=3 file=claim/codes/K10_8_3_M10000.txt
+lines=10000 bad_lines=0 distinct_codewords=10000 space=100000000
+METHOD_A distance distribution: d0=10000 d1=720000 d2=20930000 d3=78340000 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=431650000 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_10(8,3) <= 10000 (matches expected M)
+exit=0
+
+q=14 n=7 R=2 file=claim/codes/K14_7_2_M76832.txt
+lines=76832 bad_lines=0 distinct_codewords=76832 space=105413504
+METHOD_A distance distribution: d0=76832 d1=6684384 d2=98652288 unreachable=0
+METHOD_A exact covering radius = 2
+METHOD_B ball marks=279745312 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_14(7,2) <= 76832 (matches expected M)
+exit=0
+
+q=15 n=6 R=2 file=claim/codes/K15_6_2_M10125.txt
+lines=10125 bad_lines=0 distinct_codewords=10125 space=11390625
+METHOD_A distance distribution: d0=10125 d1=810000 d2=10570500 unreachable=0
+METHOD_A exact covering radius = 2
+METHOD_B ball marks=30628125 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_15(6,2) <= 10125 (matches expected M)
+exit=0
+
+q=6 n=10 R=4 file=claim/codes/K6_10_4_M2592.txt
+lines=2592 bad_lines=0 distinct_codewords=2592 space=60466176
+METHOD_A distance distribution: d0=2592 d1=129600 d2=2864160 d3=28045440 d4=29424384 unreachable=0
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=382128192 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(10,4) <= 2592 (matches expected M)
+exit=0
+
+q=6 n=10 R=5 file=claim/codes/K6_10_5_M432.txt
+lines=432 bad_lines=0 distinct_codewords=432 space=60466176
+METHOD_A distance distribution: d0=432 d1=21600 d2=484704 d3=6209136 d4=34864992 d5=18885312 unreachable=0
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=403888032 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(10,5) <= 432 (matches expected M)
+exit=0
+
+q=6 n=7 R=3 file=claim/codes/K6_7_3_M216.txt
+lines=216 bad_lines=0 distinct_codewords=216 space=279936
+METHOD_A distance distribution: d0=216 d1=7560 d2=103176 d3=168984 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=1066176 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(7,3) <= 216 (matches expected M)
+exit=0
+
+q=6 n=8 R=3 file=claim/codes/K6_8_3_M864.txt
+lines=864 bad_lines=0 distinct_codewords=864 space=1679616
+METHOD_A distance distribution: d0=864 d1=34560 d2=551664 d3=1092528 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=6688224 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(8,3) <= 864 (matches expected M)
+exit=0
+
+q=6 n=8 R=4 file=claim/codes/K6_8_4_M144.txt
+lines=144 bad_lines=0 distinct_codewords=144 space=1679616
+METHOD_A distance distribution: d0=144 d1=5760 d2=100008 d3=786168 d4=787536 unreachable=0
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=7414704 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(8,4) <= 144 (matches expected M)
+exit=0
+
+q=6 n=9 R=3 file=claim/codes/K6_9_3_M3888.txt
+lines=3888 bad_lines=0 distinct_codewords=3888 space=10077696
+METHOD_A distance distribution: d0=3888 d1=174960 d2=3071520 d3=6827328 unreachable=0
+METHOD_A exact covering radius = 3
+METHOD_B ball marks=44502048 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(9,3) <= 3888 (matches expected M)
+exit=0
+
+q=6 n=9 R=4 file=claim/codes/K6_9_4_M648.txt
+lines=648 bad_lines=0 distinct_codewords=648 space=10077696
+METHOD_A distance distribution: d0=648 d1=29160 d2=576720 d3=5002560 d4=4468608 unreachable=0
+METHOD_A exact covering radius = 4
+METHOD_B ball marks=58447008 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(9,4) <= 648 (matches expected M)
+exit=0
+
+q=6 n=9 R=5 file=claim/codes/K6_9_5_M108.txt
+lines=108 bad_lines=0 distinct_codewords=108 space=10077696
+METHOD_A distance distribution: d0=108 d1=4860 d2=97200 d3=1085040 d4=5370192 d5=3520296 unreachable=0
+METHOD_A exact covering radius = 5
+METHOD_B ball marks=52266168 uncovered_words=0 A/B_mismatches=0
+RESULT: PASS  K_6(9,5) <= 108 (matches expected M)
+exit=0
+

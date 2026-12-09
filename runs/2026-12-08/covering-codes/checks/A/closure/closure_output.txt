@@ -1,0 +1,30 @@
+rounds: 2
+cells where the closure of public bounds beats the base table:
+  K_17(7,2): base 252735 -> 245208   via (a) q*K_17(6,2)=17*14424
+  K_20(7,2): base 563200 -> 560000   via (j) CAN(5,7,5)*K_4(7,2)=4375*128
+
+claimed cells:  claim | best public before claim (base) | closure of public bounds | verdict
+  K_6(7,3): 216 | 216 | 216 (-) | FOLLOWS/KNOWN (<= claim)
+  K_6(8,3): 864 | 950 | 950 (-) | not implied
+  K_6(8,4): 144 | 166 | 166 (-) | not implied
+  K_6(9,3): 3888 | 3888 | 3888 (-) | FOLLOWS/KNOWN (<= claim)
+  K_6(9,4): 648 | 660 | 660 (-) | not implied
+  K_6(9,5): 108 | 119 | 119 (-) | not implied
+  K_6(10,4): 2592 | 2751 | 2751 (-) | not implied
+  K_6(10,5): 432 | 484 | 484 (-) | not implied
+  K_10(8,3): 10000 | 11968 | 11968 (-) | not implied
+  K_14(7,2): 76832 | 76832 | 76832 (-) | FOLLOWS/KNOWN (<= claim)
+  K_15(6,2): 10125 | 10625 | 10625 (-) | not implied
+
+Is any claimed item implied by the other claimed items plus public bounds (rules a,b,c only)?
+  K_6(7,3) claim 216: best from others 216 via (b) K_6(6,2)=216  -> IMPLIED
+  K_6(8,3) claim 864: best from others 1080 via (c) K_6(4,1)*K_6(4,2)=72*15  -> independent
+  K_6(8,4) claim 144: best from others 216 via (a) 6*K_6(7,4)=36  -> independent
+  K_6(9,3) claim 3888: best from others 3888 via (c) K_6(3,1)*K_6(6,2)=18*216  -> IMPLIED
+  K_6(9,4) claim 648: best from others 738 via (c) K_6(3,1)*K_6(6,3)=18*41  -> independent
+  K_6(9,5) claim 108: best from others 144 via (b) K_6(8,4)=144  -> independent
+  K_6(10,4) claim 2592: best from others 2952 via (c) K_6(4,1)*K_6(6,3)=72*41  -> independent
+  K_6(10,5) claim 432: best from others 615 via (c) K_6(4,2)*K_6(6,3)=15*41  -> independent
+  K_10(8,3) claim 10000: best from others 11968 via (c) K_10(4,1)*K_10(4,2)=352*34  -> independent
+  K_14(7,2) claim 76832: best from others 96432 via (c) K_14(3,1)*K_14(4,1)=98*984  -> independent
+  K_15(6,2) claim 10125: best from others 12769 via (c) K_15(3,1)*K_15(3,1)=113*113  -> independent
