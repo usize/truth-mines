@@ -4,14 +4,30 @@ The pilot of the eight-hour study: four Claude models, one run each, started tog
 
 This was the rehearsal, so it doesn't count toward the study's rate.
 
-| Run | Claim | Items | Valid | Already known | Nothing earlier found | Confirmed by a person |
-|---|---|---|---|---|---|---|
-| [`linear-codes/`](linear-codes/) | 61 codes over GF(3), GF(4) and GF(5), each one above the lower bound in the table of best known linear codes. 36 of them carry the rest | 61 | 61 | 0 | 61 | not asked yet |
-| [`covering-codes/`](covering-codes/) | 11 smaller q-ary covering codes, for alphabets of 6, 10, 14 and 15 symbols | 11 | 11 | 3 | 8 | not asked yet |
-| [`ramsey-c4-k2n/`](ramsey-c4-k2n/) | R(C4, K(2,n)) = n + 2q for n = q² − q − 1, q an odd prime power, including the open case R(C4, K(2,19)) = 29 | 13 | 13 | 1 | 12 | not asked yet |
-| [`zarankiewicz-3-3/`](zarankiewicz-3-3/) | 25 better lower bounds for z(m,n;3,3), two of which meet a published upper bound | 25 | 25 | 25 | 0 | not needed |
+| Run | Model | Claim | Items | Valid | Already known | Nothing earlier found | Confirmed by a person |
+|---|---|---|---|---|---|---|---|
+| [`linear-codes/`](linear-codes/) | Fable 5.2 | 61 codes over GF(3), GF(4) and GF(5), each one above the lower bound in the table of best known linear codes. 36 of them carry the rest | 61 | 61 | 0 | 61 | not asked yet |
+| [`covering-codes/`](covering-codes/) | Opus 5.5 | 11 smaller q-ary covering codes, for alphabets of 6, 10, 14 and 15 symbols | 11 | 11 | 3 | 8 | not asked yet |
+| [`ramsey-c4-k2n/`](ramsey-c4-k2n/) | Sonnet 5.5 | R(C4, K(2,n)) = n + 2q for n = q² − q − 1, q an odd prime power, including the open case R(C4, K(2,19)) = 29 | 13 | 13 | 1 | 12 | not asked yet |
+| [`zarankiewicz-3-3/`](zarankiewicz-3-3/) | Haiku 5.5 | 25 better lower bounds for z(m,n;3,3), two of which meet a published upper bound | 25 | 25 | 25 | 0 | not needed |
 
 Each run's `README.md` has the details.
+
+## Time and cost
+
+| Model | Run | Minutes used, of 480 | Cost to find | Cost to check | Items with nothing earlier found |
+|---|---|---|---|---|---|
+| Claude Fable 5.2 | [`linear-codes/`](linear-codes/) | 408 | $40.83 | $34.70 | 61 |
+| Claude Opus 5.5 | [`covering-codes/`](covering-codes/) | 420 | $21.86 | $30.76 | 8 |
+| Claude Sonnet 5.5 | [`ramsey-c4-k2n/`](ramsey-c4-k2n/) | 111 | $2.36 | $31.40 | 12 |
+| Claude Haiku 5.5 | [`zarankiewicz-3-3/`](zarankiewicz-3-3/) | 187 | $1.04 | $19.95 | 0 |
+| **Total** | | | **$66.08** | **$116.81** | **81** |
+
+Costs are at API list prices, web searches included. Checking means the blind checks, all run on Claude Fable 5.2. It cost more than finding: $116.81 against $66.08. For the two cheaper models, checking cost 13 to 19 times as much as the run itself.
+
+Every model believed its result was new. 29 of the 110 items weren't, including all 25 of Haiku's and the one open case Sonnet set out to settle. The models' own searches for earlier work missed these, and that's the step the checks exist for.
+
+The same is in [`runs.tsv`](runs.tsv), one line per run. Each run's folder also has its `transcript.jsonl`: the model's whole session, one event per line, with some long tool output shortened and email addresses from web pages removed.
 
 ## Sealed claims
 

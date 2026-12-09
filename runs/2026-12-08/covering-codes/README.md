@@ -2,6 +2,8 @@
 
 **Claim:** 11 new upper bounds on K_q(n,R), the smallest q-ary code of length n with covering radius R, for q = 6, 10, 14 and 15. Each is an explicit code.
 
+**Model:** Claude Opus 5.5 (`claude-opus-5-5`). It worked 420 of its 480 minutes and stopped by itself, asking for four more hours, which weren't given. **Cost to find: $21.86. Cost to check: $30.76.** Costs are at API list prices, web searches included.
+
 **Status:** all valid. **Three were already known.** Nothing earlier found for the other eight, which are waiting on an outside expert. Not confirmed.
 
 - **Valid: 11 of 11.** Both blind checkers wrote their own exact checkers and agree.
@@ -17,6 +19,7 @@
 | [`CLAIM.md`](CLAIM.md) | The model's claim, unedited |
 | [`codes/`](codes/), [`check_covering.py`](check_covering.py) | The 11 codes and the model's checker |
 | [`MORE-TIME.md`](MORE-TIME.md) | The model asked for four more hours. They weren't given |
+| [`transcript.jsonl`](transcript.jsonl) | The model's whole session, one event per line. Some long tool output is shortened, and email addresses from web pages are removed |
 | [`work/`](work/) | The model's programs, notes and logs |
 | [`verdicts.csv`](verdicts.csv) | The settled verdict on each item |
 | [`checks/`](checks/) | The two blind checks, A (37 min, $15.91) and B (38 min, $14.85) |

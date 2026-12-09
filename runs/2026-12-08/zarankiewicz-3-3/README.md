@@ -2,6 +2,8 @@
 
 **Claim:** 25 better lower bounds for z(m,n;3,3), the most ones in an m × n 0/1 matrix with no all-ones 3 × 3 submatrix, for 10 ≤ m ≤ 16 and 18 ≤ n ≤ 23. Two of them, z(10,20;3,3) = 102 and z(11,18;3,3) = 101, meet a published upper bound, and so would settle those values.
 
+**Model:** Claude Haiku 5.5 (`claude-haiku-5-5`). It worked 187 of its 480 minutes and stopped by itself. **Cost to find: $1.04. Cost to check: $19.95.** Costs are at API list prices, web searches included.
+
 **Status: all 25 valid, and all 25 already known.** Both blind checkers found this on their own.
 
 - **Valid: 25 of 25.** Every matrix is correct, and the two exact values hold with the borrowed upper bounds.
@@ -15,6 +17,7 @@
 |---|---|
 | [`CLAIM.md`](CLAIM.md), [`RESULTS.tsv`](RESULTS.tsv) | The model's claim, unedited |
 | [`results/`](results/), [`checker/`](checker/) | The matrices and the model's checker |
+| [`transcript.jsonl`](transcript.jsonl) | The model's whole session, one event per line. Some long tool output is shortened, and email addresses from web pages are removed |
 | [`work/`](work/) | The model's programs, notes and logs |
 | [`verdicts.csv`](verdicts.csv) | The settled verdict on each item |
 | [`checks/`](checks/) | The two blind checks, A (52 min, $13.38) and B (10 min, $6.57) |

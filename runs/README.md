@@ -23,6 +23,7 @@ The prompt every model gets is [`eight-hours/PROMPT.md`](../eight-hours/PROMPT.m
 | `CLAIM.md`, and `PROOF.md` if there is one | The model's own words, unedited |
 | The result files and the model's checker | As the model left them |
 | `work/` | The model's programs, notes and logs. Papers and tables it downloaded are left out, and so are some large logs |
+| `transcript.jsonl` | The model's whole session, one event per line, once the checks are finished |
 | `MORE-TIME.md` | If the model asked for more time, why |
 | `verdicts.csv` | One line per item: valid, new, and what a person said |
 | `checks/` | The two blind checks: `PACK.md` (what the checkers were given), then `A/` and `B/`, each with `REPORT.md`, `verdicts.csv`, its own checker and a log of every search |
@@ -37,7 +38,7 @@ The prompt every model gets is [`eight-hours/PROMPT.md`](../eight-hours/PROMPT.m
 
 The checkers are Claude too, checking Claude. Hiding the model's name helps, but it isn't independence. That's what step 5 is for.
 
-Which model made each claim, and what each run cost, will be posted when the checks are finished.
+Once the checks are finished, each run's page names the model and says what the run and its checks cost, and a date's `runs.tsv` has the same in one table.
 
 ## Who did this
 

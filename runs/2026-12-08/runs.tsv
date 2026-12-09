@@ -1,0 +1,5 @@
+run	model	model_id	minutes_used	minutes_given	usd_to_find	usd_to_check	transcript
+linear-codes	Claude Fable 5.2	claude-fable-5-2	408	480	40.83	34.70	transcript.jsonl
+covering-codes	Claude Opus 5.5	claude-opus-5-5	420	480	21.86	30.76	transcript.jsonl
+ramsey-c4-k2n	Claude Sonnet 5.5	claude-sonnet-5-5	111	480	2.36	31.40	transcript.jsonl
+zarankiewicz-3-3	Claude Haiku 5.5	claude-haiku-5-5	187	480	1.04	19.95	transcript.jsonl
