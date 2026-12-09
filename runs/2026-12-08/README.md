@@ -31,7 +31,7 @@ The same is in [`runs.tsv`](runs.tsv), one line per run. Each run's folder also 
 
 ## Sealed claims
 
-All the models have now finished. Some were still working when these fingerprints (SHA-256) were posted. Each is of a file holding one model's claim as it stood at that time. We publish the files when the work ends, so that anyone can check that they match. Those out so far are in [`sealed/`](sealed/): 2b to 2d are earlier versions of the covering codes claim, and 3b to 3e of the linear codes claim. The three from 9:56 aren't out yet. Claims changed during the day, and some results were withdrawn, so use the run folders for the final versions.
+All the models have now finished. Some were still working when these fingerprints (SHA-256) were posted. Each is of a file holding one model's claim as it stood at that time. We publish the files when the work ends, so that anyone can check that they match. Those out so far are in [`sealed/`](sealed/): 2b to 2d are earlier versions of the covering codes claim, and 3b to 3e of the linear codes claim. The three from 9:56 won't be posted: the files record a private account name, and removing it would change their fingerprints, so they could no longer be checked against them. Claims changed during the day, and some results were withdrawn, so use the run folders for the final versions.
 
 Sealed 2026-12-08, 9:56 Pacific. The first is an earlier version of the Zarankiewicz claim above:
 
