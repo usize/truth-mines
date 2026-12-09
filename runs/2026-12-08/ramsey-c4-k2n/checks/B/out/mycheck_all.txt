@@ -1,0 +1,26 @@
+ACCEPT ../claim/graphs/q5_n19_N28.txt {'N': 28, 'n': 19, 'edges': 75, 'mindeg': 4, 'maxdeg': 6, 'max_common_neighbours': 1, 'max_common_nonneighbours': 18, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 1)}
+  => R(C4,K_2,19) >= 29
+ACCEPT ../claim/graphs/sa_n19_N28.txt {'N': 28, 'n': 19, 'edges': 75, 'mindeg': 4, 'maxdeg': 6, 'max_common_neighbours': 1, 'max_common_nonneighbours': 18, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 2), 'worst_pair_k2n': (0, 13)}
+  => R(C4,K_2,19) >= 29
+ACCEPT ../claim/graphs/q7_n41_N54.txt {'N': 54, 'n': 41, 'edges': 203, 'mindeg': 7, 'maxdeg': 8, 'max_common_neighbours': 1, 'max_common_nonneighbours': 40, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 7)}
+  => R(C4,K_2,41) >= 55
+ACCEPT ../claim/graphs/q9_n71_N88.txt {'N': 88, 'n': 71, 'edges': 423, 'mindeg': 8, 'maxdeg': 10, 'max_common_neighbours': 1, 'max_common_nonneighbours': 70, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 9)}
+  => R(C4,K_2,71) >= 89
+ACCEPT ../claim/graphs/q11_n109_N130.txt {'N': 130, 'n': 109, 'edges': 759, 'mindeg': 11, 'maxdeg': 12, 'max_common_neighbours': 1, 'max_common_nonneighbours': 108, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 1)}
+  => R(C4,K_2,109) >= 131
+ACCEPT ../claim/graphs/q13_n155_N180.txt {'N': 180, 'n': 155, 'edges': 1235, 'mindeg': 12, 'maxdeg': 14, 'max_common_neighbours': 1, 'max_common_nonneighbours': 154, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 27)}
+  => R(C4,K_2,155) >= 181
+ACCEPT ../claim/graphs/q17_n271_N304.txt {'N': 304, 'n': 271, 'edges': 2703, 'mindeg': 16, 'maxdeg': 18, 'max_common_neighbours': 1, 'max_common_nonneighbours': 270, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 135)}
+  => R(C4,K_2,271) >= 305
+ACCEPT ../claim/graphs/q19_n341_N378.txt {'N': 378, 'n': 341, 'edges': 3743, 'mindeg': 19, 'maxdeg': 20, 'max_common_neighbours': 1, 'max_common_nonneighbours': 340, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 77)}
+  => R(C4,K_2,341) >= 379
+ACCEPT ../claim/graphs/q23_n505_N550.txt {'N': 550, 'n': 505, 'edges': 6555, 'mindeg': 23, 'maxdeg': 24, 'max_common_neighbours': 1, 'max_common_nonneighbours': 504, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 47)}
+  => R(C4,K_2,505) >= 551
+ACCEPT ../claim/graphs/q25_n599_N648.txt {'N': 648, 'n': 599, 'edges': 8375, 'mindeg': 24, 'maxdeg': 26, 'max_common_neighbours': 1, 'max_common_nonneighbours': 598, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 25)}
+  => R(C4,K_2,599) >= 649
+ACCEPT ../claim/graphs/q27_n701_N754.txt {'N': 754, 'n': 701, 'edges': 10503, 'mindeg': 27, 'maxdeg': 28, 'max_common_neighbours': 1, 'max_common_nonneighbours': 700, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 297)}
+  => R(C4,K_2,701) >= 755
+ACCEPT ../claim/graphs/q29_n811_N868.txt {'N': 868, 'n': 811, 'edges': 12963, 'mindeg': 28, 'maxdeg': 30, 'max_common_neighbours': 1, 'max_common_nonneighbours': 810, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 116)}
+  => R(C4,K_2,811) >= 869
+ACCEPT ../claim/graphs/q31_n929_N990.txt {'N': 990, 'n': 929, 'edges': 15779, 'mindeg': 31, 'maxdeg': 32, 'max_common_neighbours': 1, 'max_common_nonneighbours': 928, 'c4_free': True, 'complement_K2n_free': True, 'worst_pair_c4': (0, 1), 'worst_pair_k2n': (0, 1)}
+  => R(C4,K_2,929) >= 991

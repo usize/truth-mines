@@ -1,0 +1,38 @@
+item  1  z(10,20;3,3)>=102  results/z33_10x20_102.txt  PASS  ones=102
+item  2  z(11,18;3,3)>=101  results/z33_11x18_101.txt  PASS  ones=101
+item  3  z(11,19;3,3)>=106  results/z33_11x19_106.txt  PASS  ones=106
+item  4  z(11,23;3,3)>=123  results/z33_11x23_123.txt  PASS  ones=123
+item  5  z(12,23;3,3)>=134  results/z33_12x23_134.txt  PASS  ones=134
+item  6  z(13,19;3,3)>=120  results/z33_13x19_120.txt  PASS  ones=120
+item  7  z(13,20;3,3)>=125  results/z33_13x20_125.txt  PASS  ones=125
+item  8  z(13,21;3,3)>=131  results/z33_13x21_131.txt  PASS  ones=131
+item  9  z(13,23;3,3)>=140  results/z33_13x23_140.txt  PASS  ones=140
+item 10  z(14,19;3,3)>=128  results/z33_14x19_128.txt  PASS  ones=128
+item 11  z(14,20;3,3)>=131  results/z33_14x20_131.txt  PASS  ones=131
+item 12  z(14,21;3,3)>=136  results/z33_14x21_136.txt  PASS  ones=136
+item 13  z(14,22;3,3)>=142  results/z33_14x22_142.txt  PASS  ones=142
+item 14  z(14,23;3,3)>=146  results/z33_14x23_146.txt  PASS  ones=146
+item 15  z(15,19;3,3)>=136  results/z33_15x19_136.txt  PASS  ones=136
+item 16  z(15,20;3,3)>=139  results/z33_15x20_139.txt  PASS  ones=139
+item 17  z(15,21;3,3)>=144  results/z33_15x21_144.txt  PASS  ones=144
+item 18  z(15,22;3,3)>=148  results/z33_15x22_148.txt  PASS  ones=148
+item 19  z(15,23;3,3)>=152  results/z33_15x23_152.txt  PASS  ones=152
+item 20  z(16,18;3,3)>=137  results/z33_16x18_137.txt  PASS  ones=137
+item 21  z(16,19;3,3)>=142  results/z33_16x19_142.txt  PASS  ones=142
+item 22  z(16,20;3,3)>=147  results/z33_16x20_147.txt  PASS  ones=147
+item 23  z(16,21;3,3)>=152  results/z33_16x21_152.txt  PASS  ones=152
+item 24  z(16,22;3,3)>=156  results/z33_16x22_156.txt  PASS  ones=156
+item 25  z(16,23;3,3)>=161  results/z33_16x23_161.txt  PASS  ones=161
+--- non-item (match-only) files ---
+non-item z(10,21;3,3)>=106  results/z33_10x21_106.txt  PASS  ones=106
+non-item z(10,22;3,3)>=110  results/z33_10x22_110.txt  PASS  ones=110
+non-item z(10,23;3,3)>=112  results/z33_10x23_112.txt  PASS  ones=112
+non-item z(11,20;3,3)>=111  results/z33_11x20_111.txt  PASS  ones=111
+non-item z(12,17;3,3)>=103  results/z33_12x17_103.txt  PASS  ones=103
+non-item z(12,19;3,3)>=114  results/z33_12x19_114.txt  PASS  ones=114
+non-item z(12,20;3,3)>=120  results/z33_12x20_120.txt  PASS  ones=120
+non-item z(12,21;3,3)>=126  results/z33_12x21_126.txt  PASS  ones=126
+non-item z(13,22;3,3)>=137  results/z33_13x22_137.txt  PASS  ones=137
+non-item z(16,17;3,3)>=132  results/z33_16x17_132.txt  PASS  ones=132
+non-item z(9,23;3,3)>=103  results/z33_9x23_103.txt  PASS  ones=103
+ALL 25 ITEMS PASS

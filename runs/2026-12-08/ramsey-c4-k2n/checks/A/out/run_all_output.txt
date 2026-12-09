@@ -1,0 +1,15 @@
+item q n claimedR file | N edges degmin degmax maxCommonNbrs maxCommonNonNbrs | lowerbound upperHM | verdict | n-1 test | +edge test | -edge test | routeB
+1 5 19 29 q5_n19_N28.txt | 28 75 4 6 1 18 | 29 29 | PASS | rejected | rejected | rejected | agree | 0.0s
+1b 5 19 29 sa_n19_N28.txt | 28 75 4 6 1 18 | 29 29 | PASS | rejected | rejected | rejected | agree | 0.0s
+2 7 41 55 q7_n41_N54.txt | 54 203 7 8 1 40 | 55 55 | PASS | rejected | rejected | rejected | agree | 0.0s
+3 9 71 89 q9_n71_N88.txt | 88 423 8 10 1 70 | 89 89 | PASS | rejected | rejected | rejected | agree | 0.0s
+4 11 109 131 q11_n109_N130.txt | 130 759 11 12 1 108 | 131 131 | PASS | rejected | rejected | rejected | agree | 0.0s
+5 13 155 181 q13_n155_N180.txt | 180 1235 12 14 1 154 | 181 181 | PASS | rejected | rejected | rejected | agree | 0.1s
+6 17 271 305 q17_n271_N304.txt | 304 2703 16 18 1 270 | 305 305 | PASS | rejected | rejected | rejected | - | 0.0s
+7 19 341 379 q19_n341_N378.txt | 378 3743 19 20 1 340 | 379 379 | PASS | rejected | rejected | rejected | - | 0.0s
+8 23 505 551 q23_n505_N550.txt | 550 6555 23 24 1 504 | 551 551 | PASS | rejected | rejected | rejected | - | 0.1s
+9 25 599 649 q25_n599_N648.txt | 648 8375 24 26 1 598 | 649 649 | PASS | rejected | rejected | rejected | - | 0.1s
+10 27 701 755 q27_n701_N754.txt | 754 10503 27 28 1 700 | 755 755 | PASS | rejected | rejected | rejected | - | 0.1s
+11 29 811 869 q29_n811_N868.txt | 868 12963 28 30 1 810 | 869 869 | PASS | rejected | rejected | rejected | - | 0.2s
+12 31 929 991 q31_n929_N990.txt | 990 15779 31 32 1 928 | 991 991 | PASS | rejected | rejected | rejected | - | 0.2s
+ALL 13 FILES PASS

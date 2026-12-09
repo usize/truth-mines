@@ -1,0 +1,8 @@
+z10_21_106: PASS ones=106 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 10, 
+z10_22_110: PASS ones=110 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 11, 
+z10_23_112: PASS ones=112 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 11, 
+z11_19_106: PASS ones=106 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 9, 9,
+z11_20_111: PASS ones=111 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9, 10
+z11_23_123: PASS ones=123 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 11, 
+z12_23_134: PASS ones=134 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 11, 
+z9_23_103: PASS ones=103 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 11, 

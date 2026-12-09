@@ -1,0 +1,127 @@
+tan_z33_3x3_8.txt PASS ones=8 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[2, 3,
+tan_z33_4x4_13.txt PASS ones=13 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[3, 3
+tan_z33_5x5_20.txt PASS ones=20 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[4, 4
+tan_z33_6x6_26.txt PASS ones=26 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[4, 4
+tan_z33_6x7_29.txt PASS ones=29 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[4, 4
+tan_z33_6x8_32.txt PASS ones=32 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_6x9_36.txt PASS ones=36 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_6x10_39.txt PASS ones=39 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_7x7_33.txt PASS ones=33 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[4, 4
+tan_z33_7x8_37.txt PASS ones=37 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_7x9_40.txt PASS ones=40 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_7x10_44.txt PASS ones=44 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_7x11_47.txt PASS ones=47 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_7x12_50.txt PASS ones=50 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_7x13_53.txt PASS ones=53 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_7x14_56.txt PASS ones=56 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_7x15_60.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_7x16_63.txt PASS ones=63 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_7x17_66.txt PASS ones=66 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_7x18_69.txt PASS ones=69 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 1
+tan_z33_7x19_72.txt PASS ones=72 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_7x20_75.txt PASS ones=75 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_7x21_78.txt PASS ones=78 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_7x22_81.txt PASS ones=81 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_8x8_42.txt PASS ones=42 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_8x9_45.txt PASS ones=45 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_8x10_50.txt PASS ones=50 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_8x11_53.txt PASS ones=53 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_8x12_57.txt PASS ones=57 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_8x13_60.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_8x14_64.txt PASS ones=64 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_8x15_67.txt PASS ones=67 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_8x16_70.txt PASS ones=70 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_8x17_74.txt PASS ones=74 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_8x18_77.txt PASS ones=77 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_8x19_81.txt PASS ones=81 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_8x20_84.txt PASS ones=84 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_8x21_87.txt PASS ones=87 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_8x22_90.txt PASS ones=90 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 
+tan_z33_8x23_94.txt PASS ones=94 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 
+tan_z33_8x24_97.txt PASS ones=97 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11, 
+tan_z33_8x25_100.txt PASS ones=100 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[12,
+tan_z33_8x26_104.txt PASS ones=104 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[13,
+tan_z33_8x27_108.txt PASS ones=108 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[13,
+tan_z33_9x9_49.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt1.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt2.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt3.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt4.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt5.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt6.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt7.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt8.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt9.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt10.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt11.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt12.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt13.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt14.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[4, 5
+tan_z33_9x9_49_alt15.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 5
+tan_z33_9x9_49_alt16.txt PASS ones=49 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[4, 5
+tan_z33_9x10_54.txt PASS ones=54 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_9x11_59.txt PASS ones=59 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_9x12_64.txt PASS ones=64 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_9x13_67.txt PASS ones=67 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_9x14_70.txt PASS ones=70 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_9x15_73.txt PASS ones=73 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_9x16_77.txt PASS ones=77 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_9x17_81.txt PASS ones=81 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_9x18_85.txt PASS ones=85 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_9x19_89.txt PASS ones=89 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_9x20_93.txt PASS ones=93 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_9x21_96.txt PASS ones=96 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[10, 
+tan_z33_9x22_100.txt PASS ones=100 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[11,
+tan_z33_10x10_60.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt1.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt2.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt3.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt4.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt5.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt6.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt7.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt8.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt9.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt10.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt11.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt12.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt13.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt14.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x10_60_alt15.txt PASS ones=60 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x11_64.txt PASS ones=64 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x12_68.txt PASS ones=68 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_10x13_73.txt PASS ones=73 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_10x14_77.txt PASS ones=77 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_10x15_81.txt PASS ones=81 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_10x16_85.txt PASS ones=85 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_10x17_90.txt PASS ones=90 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_10x18_94.txt PASS ones=94 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_10x19_98.txt PASS ones=98 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 9
+tan_z33_10x20_102.txt PASS ones=102 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[9, 
+tan_z33_11x11_69.txt PASS ones=69 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 6
+tan_z33_11x11_69_alt1.txt PASS ones=69 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 6
+tan_z33_11x11_69_alt2.txt PASS ones=69 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[5, 6
+tan_z33_11x12_74.txt PASS ones=74 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_11x13_80.txt PASS ones=80 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_11x14_84.txt PASS ones=84 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_11x15_88.txt PASS ones=88 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_11x16_92.txt PASS ones=92 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_11x17_96.txt PASS ones=96 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_11x18_101.txt PASS ones=101 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 
+tan_z33_12x12_80.txt PASS ones=80 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_12x12_80_alt1.txt PASS ones=80 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_12x13_86.txt PASS ones=86 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 7
+tan_z33_12x14_91.txt PASS ones=91 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_12x15_96.txt PASS ones=96 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_12x16_99.txt PASS ones=99 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 8
+tan_z33_13x13_92.txt PASS ones=92 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[6, 6
+tan_z33_13x14_98.txt PASS ones=98 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 7
+tan_z33_13x15_104.txt PASS ones=104 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 
+tan_z33_13x16_107.txt PASS ones=107 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 
+tan_z33_14x14_105.txt PASS ones=105 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[7, 
+tan_z33_14x15_112.txt PASS ones=112 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 
+tan_z33_14x16_115.txt PASS ones=115 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 
+tan_z33_15x15_120.txt PASS ones=120 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 
+tan_z33_15x16_123.txt PASS ones=123 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 
+tan_z33_16x16_128.txt PASS ones=128 maxcommon(row-triples)=2 maxcommon(col-triples)=2 rowdeg=[8, 
+decoded 126 witnesses; failures: 0

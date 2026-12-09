@@ -1,0 +1,7 @@
+Step A: degrees D with D-1 >= p-n-D : [6, 7, 8] ... so Delta >= 6
+Step B: degrees D compatible with 3D <= 28-D : [2, 3, 4, 5, 6, 7] ... so Delta <= 7
+Step C: impossible degrees among 1..9 : [5, 6]
+Step D: Delta = 7; each g_i >= 3 and sum <= 21  => all g_i = 3
+Step E: a pair with c_ij = 5 exists; (2) needs g_i+g_j >= 8 but g_i+g_j = 6  => contradiction: True
+        common red neighbours of that pair >= 20 >= n = 19
+=> no (C4,K_{2,19})-colouring of K_29 exists, i.e. R(C4,K_{2,19}) <= 29.

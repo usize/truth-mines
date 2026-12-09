@@ -1,0 +1,6 @@
+q=5 q5_n19_N28.txt: degree sequences equal: True; isomorphic to my ER_5 minus a triangle with 1 secant polar(s): True
+q=5 sa_n19_N28.txt: degree sequences equal: True; isomorphic to my ER_5 minus a triangle with 1 secant polar(s): True
+q=7 q7_n41_N54.txt: degree sequences equal: True; isomorphic to my ER_7 minus a triangle with 0 secant polar(s): True
+q=9 q9_n71_N88.txt: degree sequences equal: True; isomorphic to my ER_9 minus a triangle with 1 secant polar(s): True
+q=11 q11_n109_N130.txt: degree sequences equal: True; isomorphic to my ER_11 minus a triangle with 0 secant polar(s): True
+(q=13 and q=19 comparisons: networkx VF2 did not finish within the timeout; not determined)

@@ -1,0 +1,111 @@
+== DataCite: titles.title:(ramsey AND "K_{2,19}")
+   total 0
+== DataCite: descriptions.description:("K_{2,19}")
+   total 0
+== DataCite: descriptions.description:("K_{2,2}" AND "K_{2,19}")
+   total 0
+== DataCite: titles.title:(ramsey AND quadrilateral)
+   total 10
+   10.5281/zenodo.24994501 | 2026-12-09 | Kawane, Reid | Closed-Form Spectral Integrality Barriers, Jensen Pair-Counting Collapse, and Infinite Families of Star-Quadrilateral Ramsey Bound
+   10.5281/zenodo.24952192 | 2026-12-07 | Kawane, Reid | Closed-Form Spectral Integrality Barriers, Jensen Pair-Counting Collapse, and Infinite Families of Star-Quadrilateral Ramsey Bound
+   10.5281/zenodo.24952193 | 2026-12-07 | Kawane, Reid | Closed-Form Spectral Integrality Barriers, Jensen Pair-Counting Collapse, and Infinite Families of Star-Quadrilateral Ramsey Bound
+   10.5281/zenodo.24944411 | 2026-12-07 | Kawane, Reid | Closed-Form Spectral Integrality Barriers, Jensen Pair-Counting Collapse, and Infinite Families of Star-Quadrilateral Ramsey Bound
+   10.5281/zenodo.24944412 | 2026-12-07 | Kawane, Reid | Closed-Form Spectral Integrality Barriers, Jensen Pair-Counting Collapse, and Infinite Families of Star-Quadrilateral Ramsey Bound
+   10.5281/zenodo.22086491 | 2026-08-24 | Boza, Luis | On Quadrilateral–Book Ramsey Numbers
+   10.5281/zenodo.22086492 | 2026-08-24 | Boza, Luis | On Quadrilateral–Book Ramsey Numbers
+   10.48550/arxiv.2402.16816 | 2024-02-27 | Dybizbański, Janusz; Rowshan, Yaser | Multicolor, multipartite Ramsey numbers for quadrilateral
+   10.48550/arxiv.1303.5475 | 2022-03-11 | Dybizbański, Janusz; Dzido, Tomasz; Radz | On Some Zarankiewicz Numbers and Bipartite Ramsey Numbers for Quadrilateral
+   10.48550/arxiv.2108.11201 | 2022-02-21 | Li, Tianyu; Lin, Qizhong; Peng, Xing | Ramsey numbers of quadrilateral versus books
+== DataCite: titles.title:(ramsey AND "C_4" AND "K_{2,n}")
+   total 0
+== DataCite: titles.title:(ramsey AND C4 AND bipartite)
+   total 0
+== DataCite: descriptions.description:(ramsey AND "28/29")
+   total 23
+   10.5281/zenodo.24488118 | 2026-11-24 | Ma, Haobo; Zhang, Wenlin | A ZFC extension of Brandsma–van Hartskamp–van Mill's example for Feldman–Wilce's bounded-clique question
+   10.5281/zenodo.24488119 | 2026-11-24 | Ma, Haobo; Zhang, Wenlin | A ZFC extension of Brandsma–van Hartskamp–van Mill's example for Feldman–Wilce's bounded-clique question
+   10.5281/zenodo.18260777 | 2026-01-15 | Akin, Daniel R.; Jenkins, Robert E.; Arm | Moxostoma antelunare Akin, Jenkins & Armbruster, 2025, new species
+   10.5281/zenodo.18260776 | 2026-01-15 | Akin, Daniel R.; Jenkins, Robert E.; Arm | Moxostoma antelunare Akin, Jenkins & Armbruster, 2025, new species
+   10.15468/dl.x8cb7b | 2025-09-12 | GBIF.org User | Occurrence Download
+   10.5281/zenodo.14951345 | 2025-03-01 | Bergeron, Matthew D.; Marshall, Stephen  | Coproica mitchelli
+   10.5281/zenodo.14951346 | 2025-03-01 | Bergeron, Matthew D.; Marshall, Stephen  | Coproica mitchelli
+   10.5281/zenodo.14951315 | 2025-03-01 | Bergeron, Matthew D.; Marshall, Stephen  | Coproica ferruginata
+   10.5281/zenodo.14951316 | 2025-03-01 | Bergeron, Matthew D.; Marshall, Stephen  | Coproica ferruginata
+   10.5281/zenodo.14951308 | 2025-03-01 | Bergeron, Matthew D.; Marshall, Stephen  | Coproica acutangula
+   10.5281/zenodo.14951307 | 2025-03-01 | Bergeron, Matthew D.; Marshall, Stephen  | Coproica acutangula
+   10.5281/zenodo.13963319 | 2024-10-21 | Barney, Robert J. | Pachybrachis texanus Bowditch 1909
+   10.5281/zenodo.13963320 | 2024-10-21 | Barney, Robert J. | Pachybrachis texanus Bowditch 1909
+   10.5281/zenodo.13952573 | 2024-10-18 | Portman, Zachary M.; Arduser, Mike; Powl | Agapostemon (Agapostemon) subtilior Cockerell 1898, stat. rev.
+   10.5281/zenodo.13952572 | 2024-10-18 | Portman, Zachary M.; Arduser, Mike; Powl | Agapostemon (Agapostemon) subtilior Cockerell 1898, stat. rev.
+   10.5281/zenodo.13287138 | 2024-08-09 | Zatwarnicki, Tadeusz; Mathis, Wayne N. | Scatophila exilis Cresson
+   10.5281/zenodo.13287137 | 2024-08-09 | Zatwarnicki, Tadeusz; Mathis, Wayne N. | Scatophila exilis Cresson
+   10.5281/zenodo.8048722 | 2023-06-16 | Portman, Zachary M.; Gardner, Joel; Lane | Bombus (Bombias) nevadensis Cresson 1874
+   10.5281/zenodo.8048723 | 2023-06-16 | Portman, Zachary M.; Gardner, Joel; Lane | Bombus (Bombias) nevadensis Cresson 1874
+   10.5281/zenodo.5696357 | 2021-11-13 | Gibbs, Jason | Lasioglossum (Dialictus) tegulare Robertson, comb. n.
+   10.5281/zenodo.5696358 | 2021-11-13 | Gibbs, Jason | Lasioglossum (Dialictus) tegulare Robertson, comb. n.
+   10.5281/zenodo.5104951 | 2021-07-14 | Morales-Moran, Susana; Sánchez-García, E | Distribution of Triatoma (Meccus) phyllosoma and Triatoma (Meccus) longipennis as vectors of Trypanosoma cruzi in the state of Agu
+   10.5281/zenodo.5104952 | 2021-07-14 | Morales-Moran, Susana; Sánchez-García, E | Distribution of Triatoma (Meccus) phyllosoma and Triatoma (Meccus) longipennis as vectors of Trypanosoma cruzi in the state of Agu
+== DataCite: descriptions.description:(ramsey AND "R(C4" AND "K_{2")
+   total 0
+== DataCite: descriptions.description:(ramsey AND "C_4" AND "K_{2,n}") AND publicationYear:[2025 TO 2026]
+   total 0
+== DataCite: descriptions.description:(ramsey AND polarity AND "K_{2") AND publicationYear:[2020 TO 2026]
+   total 1
+   10.5281/zenodo.24141637 | 2026-11-11 | Maddumarachchi, Chinthaka; Maddumarachch | Chinthaka-Gemini Theory (CGT): Deterministic Quantitative Resolution of the Strong CP Problem, the Neutron Electric Dipole Moment 
+== DataCite: titles.title:(ramsey AND "complete bipartite") AND publicationYear:[2025 TO 2026]
+   total 6
+   10.48550/arxiv.2611.14160 | 2026-11-11 | Wang, Linlin; Wang, Guoqing | Zero-sum Ramsey numbers of forests, cycles and complete bipartite graphs
+   10.5281/zenodo.23910236 | 2026-11-03 | Murakami, Yuichi | New values of small Ramsey numbers for fans and complete bipartite graphs
+   10.5281/zenodo.23910235 | 2026-11-03 | Murakami, Yuichi | New values of small Ramsey numbers for fans and complete bipartite graphs
+   10.5281/zenodo.21878985 | 2026-08-10 | D'Ambrosio, Ian; Vergeres, Thomas | Five Exact Ramsey Numbers for Pairs of Complete Bipartite Graphs
+   10.5281/zenodo.21878986 | 2026-08-10 | D'Ambrosio, Ian; Vergeres, Thomas | Five Exact Ramsey Numbers for Pairs of Complete Bipartite Graphs
+   10.48550/arxiv.2606.29216 | 2026-06-30 | Chi, Cheng; He, Jialin | On Zero-sum Ramsey numbers of complete bipartite graphs
+== DataCite: titles.title:(ramsey AND "K_{2,n}")
+   total 2
+   10.48550/arxiv.2605.06253 | 2026-05-08 | Dewan, Abisek; Gupta, Sayan; Mishra, Raj | On Ramsey goodness of $K_{2,n}$ versus cycles
+   10.48550/arxiv.2604.02086 | 2026-04-03 | Dewan, Abisek; Gupta, Sayan; Mishra, Raj | On Ramsey number of $K_{2,n}$ versus even cycles
+== DataCite: titles.title:("ramsey numbers" AND (cells OR cell)) AND publicationYear:2026
+   total 3
+   10.5281/zenodo.23234619 | 2026-10-08 | alejandrozarco | ramsey-cells: computation records and Lean/Comparator certificates for small two-colour graph Ramsey numbers (unreviewed)
+   10.5281/zenodo.23196590 | 2026-10-06 | alejandrozarco | ramsey-cells: computation records and Lean/Comparator certificates for small two-colour graph Ramsey numbers (unreviewed)
+   10.5281/zenodo.23196591 | 2026-10-06 | alejandrozarco | ramsey-cells: computation records and Lean/Comparator certificates for small two-colour graph Ramsey numbers (unreviewed)
+== DataCite: descriptions.description:("R(K_{2,2}, K_{2,19})" OR "R(C_4, K_{2,19})" OR "R(C4, K_{2,19})" OR "r(C_4,K_{2,19})")
+   total 0
+== DataCite: descriptions.description:(ramsey AND "K_{2,19}")
+   total 0
+== DataCite: descriptions.description:(ramsey AND "Harborth" AND "Mengersen") AND publicationYear:[2024 TO 2026]
+   total 4
+   10.5281/zenodo.24996192 | 2026-12-09 | Mahmud, Adib | Three exact book and K2,n Ramsey numbers from recent strongly regular graphs
+   10.5281/zenodo.24996191 | 2026-12-09 | Mahmud, Adib | Three exact book and K2,n Ramsey numbers from recent strongly regular graphs
+   10.5281/zenodo.21878986 | 2026-08-10 | D'Ambrosio, Ian; Vergeres, Thomas | Five Exact Ramsey Numbers for Pairs of Complete Bipartite Graphs
+   10.5281/zenodo.21878985 | 2026-08-10 | D'Ambrosio, Ian; Vergeres, Thomas | Five Exact Ramsey Numbers for Pairs of Complete Bipartite Graphs
+== arXiv: all:"K_{2,19}"
+   hits shown 0 
+== arXiv: abs:Ramsey AND abs:"C_4" AND abs:"K_{2,n}"
+   hits shown 0 
+== arXiv: abs:Ramsey AND abs:quadrilateral AND abs:bipartite
+   hits shown 1 
+   1303.5475v2 | 2013-03-21 | On Some Zarankiewicz Numbers and Bipartite Ramsey Numbers for Quadrilateral
+== arXiv: ti:Ramsey AND ti:"K_{2,n}"
+   hits shown 2 
+   2605.06253v2 | 2026-05-07 | On Ramsey goodness of $K_{2,n}$ versus cycles
+   2604.02086v3 | 2026-04-02 | On Ramsey number of $K_{2,n}$ versus even cycles
+== arXiv: abs:Ramsey AND abs:"polarity graph" AND abs:"K_{2
+   hits shown 0 
+== arXiv: abs:Ramsey AND abs:"C_4" AND abs:"complete bipartite"
+   hits shown 2 
+   2605.08848v1 | 2026-05-09 | Ramsey-type $χ$-bounds for $χ$-bounded graph classes
+   2112.14960v2 | 2021-12-30 | The bipartite Ramsey number $br(C_{2n}, C_{2m})$
+== arXiv: abs:"Ramsey number" AND abs:quadrilateral AND abs:"K_{2
+   hits shown 1 
+   1303.5475v2 | 2013-03-21 | On Some Zarankiewicz Numbers and Bipartite Ramsey Numbers for Quadrilateral
+== arXiv: ti:Ramsey AND ti:quadrilateral
+   hits shown 3 
+   2402.16816v1 | 2024-02-26 | Multicolor, multipartite Ramsey numbers for quadrilateral
+   2108.11201v1 | 2021-08-25 | Ramsey numbers of quadrilateral versus books
+   1303.5475v2 | 2013-03-21 | On Some Zarankiewicz Numbers and Bipartite Ramsey Numbers for Quadrilateral
+== arXiv: abs:Ramsey AND abs:"4-cycle" AND abs:"K_{2,
+   hits shown 1 
+   2011.13715v1 | 2020-11-27 | Turán numbers and anti-Ramsey numbers for short cycles in complete $3$-partite graphs
+== arXiv: abs:"Ramsey numbers" AND abs:"Erd\H{o}s-R\'enyi" AND abs:"C_4"
+   hits shown 0 

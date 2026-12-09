@@ -1,0 +1,37 @@
+N=2 graphs=2 notC4free=0 m(N)=0 attained_by=2
+N=3 graphs=4 notC4free=0 m(N)=0 attained_by=2
+N=4 graphs=8 notC4free=0 m(N)=1 attained_by=5
+N=5 graphs=18 notC4free=0 m(N)=1 attained_by=2
+N=6 graphs=44 notC4free=0 m(N)=2 attained_by=5
+N=7 graphs=117 notC4free=0 m(N)=2 attained_by=1
+N=8 graphs=351 notC4free=0 m(N)=3 attained_by=2
+N=9 graphs=1230 notC4free=0 m(N)=4 attained_by=13
+N=10 graphs=5069 notC4free=0 m(N)=4 attained_by=1
+N=11 graphs=25181 notC4free=0 m(N)=5 attained_by=1
+N=12 graphs=152045 notC4free=0 m(N)=6 attained_by=14
+N=13 graphs=1116403 notC4free=0 m(N)=6 attained_by=1
+N=14 graphs=9899865 notC4free=0 m(N)=7 attained_by=2
+N=15 (three parts, nauty-geng -f 15 r/3):
+N=15 graphs=28646756 notC4free=0 m(N)=8 attained_by=4
+N=15 graphs=56423514 notC4free=0 m(N)=8 attained_by=2
+N=15 graphs=19910099 notC4free=0 m(N)=8 attained_by=5
+N=15 total graphs = 104980369
+
+Interpretation: R(C4,K_{2,n}) = 1 + max{N : m(N) <= n-1}.
+  m(N) for N=2..15: 0 0 1 1 2 2 3 4 4 5 6 6 7 8
+  n=2: N<=5  -> R=6   (DS1: 6)
+  n=3: N<=7  -> R=8   (DS1: 8)
+  n=4: N<=8  -> R=9   (DS1: 9)
+  n=5: N<=10 -> R=11  (DS1: 11)
+  n=6: N<=11 -> R=12  (DS1: 12)
+  n=7: N<=13 -> R=14  (DS1: 14)
+  n=8: N<=14 -> R=15  (DS1: 15)
+All seven agree with DS1 rev #18 Tables IVb/IVc, so the witness condition used by my checker
+(no pair with >=2 common neighbours; no pair with >=n common non-neighbours) is the published problem.
+
+N=16 (three parts, nauty-geng -f 16 r/3):
+N=16 graphs=321079562 notC4free=0 m(N)=9 attained_by=20
+N=16 graphs=514337451 notC4free=0 m(N)=9 attained_by=24
+N=16 graphs=482600536 notC4free=0 m(N)=9 attained_by=26
+N=16 total graphs = 1318017549
+  m(16) = 9, so n=9: N<=15 -> R=16 (DS1: 16); and R(C4,K_{2,10}) >= 17 (DS1: 17).

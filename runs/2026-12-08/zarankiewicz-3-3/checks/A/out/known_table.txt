@@ -1,0 +1,37 @@
+item cell   claimed | base LB (source) | LB implied by PAD/DEL closure (how) | base UB | closure UB | verdict
+ 1  10x20  102 | 102 (Tan2022 exact) | 102 (Tan2022 exact) | 102 (Tan2022 exact) | 102 (Tan2022 exact) | ALREADY PUBLISHED
+ 2  11x18  101 | 101 (Tan2022 exact) | 101 (Tan2022 exact) | 101 (Tan2022 exact) | 101 (Tan2022 exact) | ALREADY PUBLISHED
+ 3  11x19  106 | 102 (Bhan2026 Fig2) | 106 (DEL col from 11x20>=111 [Bhan2026 Fig2]) | 108 (Davies2024 T2) | 106 (DEL col from 11x18<=101 [Tan2022 exact]) | FOLLOWS by PAD/DEL
+ 4  11x23  123 | 118 (Bhan2026 Fig2) | 123 (PAD col from 11x22>=121 [Bhan2026 Fig2]) | 125 (Tan2022 (Roman bound)) | 125 (Tan2022 (Roman bound)) | FOLLOWS by PAD/DEL
+ 5  12x23  134 | 125 (Bhan2026 Fig2) | 134 (PAD col from 12x22>=132 [Bhan2026 Fig2]) | 136 (Tan2022 (Roman bound)) | 136 (Tan2022 (Roman bound)) | FOLLOWS by PAD/DEL
+ 6  13x19  120 | 118 (Saurabh2026) | 119 (DEL col from 13x20>=125 [DEL col from 13x21>=131 [DEL col from 13x22>=137 [Bhan2026 Fig2]]]) | 125 (Davies2024 T2) | 122 (DEL col from 13x18<=116 [Collins2016 T4]) | beats closure by 1
+ 7  13x20  125 | 119 (Bhan2026 Fig2) | 125 (DEL col from 13x21>=131 [DEL col from 13x22>=137 [Bhan2026 Fig2]]) | 130 (Davies2024 T2) | 128 (DEL col from 13x19<=122 [DEL col from 13x18<=116 [Collins2016 T4]]) | FOLLOWS by PAD/DEL
+ 8  13x21  131 | 127 (Bhan2026 Fig2) | 131 (DEL col from 13x22>=137 [Bhan2026 Fig2]) | 135 (Davies2024 T2) | 134 (DEL col from 13x20<=128 [DEL col from 13x19<=122 [DEL col from 13x18<=116 [Collins2016 T4]]]) | FOLLOWS by PAD/DEL
+ 9  13x23  140 | 135 (Bhan2026 Fig2) | 139 (PAD col from 13x22>=137 [Bhan2026 Fig2]) | 145 (Tan2022 (Roman bound)) | 143 (DEL col from 13x22<=137 [Afrasyab2026]) | beats closure by 1
+10  14x19  128 | 126 (Saurabh2026) | 126 (Saurabh2026) | 135 (Davies2024 T2) | 130 (DEL col from 14x18<=124 [Collins2016 T4]) | beats closure by 2
+11  14x20  131 | 126 (Saurabh2026) | 129 (DEL row from 15x20>=138 [Bhan2026 Fig2]) | 140 (Davies2024 T2) | 136 (DEL col from 14x19<=130 [DEL col from 14x18<=124 [Collins2016 T4]]) | beats closure by 2
+12  14x21  136 | 131 (Bhan2026 Fig2) | 133 (PAD row from 13x21>=131 [DEL col from 13x22>=137 [Bhan2026 Fig2]]) | 145 (Davies2024 T2) | 142 (DEL col from 14x20<=136 [DEL col from 14x19<=130 [DEL col from 14x18<=124 [Collins2016 T4]]]) | beats closure by 3
+13  14x22  142 | 137 (Bhan2026 Fig2) | 139 (PAD row from 13x22>=137 [Bhan2026 Fig2]) | 150 (Davies2024 T2) | 147 (DEL row from 13x22<=137 [Afrasyab2026]) | beats closure by 3
+14  14x23  146 | 138 (Bhan2026 Fig2) | 141 (PAD row from 13x23>=139 [PAD col from 13x22>=137 [Bhan2026 Fig2]]) | 155 (Tan2022 (Roman bound)) | 153 (DEL col from 14x22<=147 [DEL row from 13x22<=137 [Afrasyab2026]]) | beats closure by 5
+15  15x19  136 | 132 (Bhan2026 Fig2) | 134 (PAD col from 15x18>=132 [Bhan2026 Fig2]) | 143 (Davies2024 T2) | 139 (DEL col from 15x18<=132 [Collins2016 T4]) | beats closure by 2
+16  15x20  139 | 138 (Bhan2026 Fig2) | 138 (Bhan2026 Fig2) | 149 (Davies2024 T2) | 145 (DEL row from 14x20<=136 [DEL col from 14x19<=130 [DEL col from 14x18<=124 [Collins2016 T4]]]) | beats closure by 1
+17  15x21  144 | 139 (Bhan2026 Fig2) | 140 (PAD col from 15x20>=138 [Bhan2026 Fig2]) | 154 (Davies2024 T2) | 152 (DEL row from 14x21<=142 [DEL col from 14x20<=136 [DEL col from 14x19<=130 [DEL col from 14x18<=124 [Collins2016 T4]]]]) | beats closure by 4
+18  15x22  148 | 143 (Bhan2026 Fig2) | 143 (Bhan2026 Fig2) | 160 (Tan2022 (Roman bound)) | 157 (DEL row from 14x22<=147 [DEL row from 13x22<=137 [Afrasyab2026]]) | beats closure by 5
+19  15x23  152 | 149 (Bhan2026 Fig2) | 149 (Bhan2026 Fig2) | 165 (Davies2024 T2) | 163 (DEL row from 14x23<=153 [DEL col from 14x22<=147 [DEL row from 13x22<=137 [Afrasyab2026]]]) | beats closure by 3
+20  16x18  137 | 136 (Saurabh2026) | 136 (Saurabh2026) | 140 (Collins2016 T4) | 140 (Collins2016 T4) | beats closure by 1
+21  16x19  142 | 136 (Saurabh2026) | 139 (DEL col from 16x20>=146 [Bhan2026 Fig2]) | 152 (Davies2024 T2) | 147 (DEL col from 16x18<=140 [Collins2016 T4]) | beats closure by 3
+22  16x20  147 | 146 (Bhan2026 Fig2) | 146 (Bhan2026 Fig2) | 158 (Davies2024 T2) | 154 (DEL col from 16x19<=147 [DEL col from 16x18<=140 [Collins2016 T4]]) | beats closure by 1
+23  16x21  152 | 147 (Bhan2026 Fig2) | 148 (PAD col from 16x20>=146 [Bhan2026 Fig2]) | 164 (Davies2024 T2) | 161 (DEL col from 16x20<=154 [DEL col from 16x19<=147 [DEL col from 16x18<=140 [Collins2016 T4]]]) | beats closure by 4
+24  16x22  156 | 149 (Bhan2026 Fig2) | 152 (DEL col from 16x23>=158 [Bhan2026 Fig2]) | 169 (Davies2024 T2) | 167 (DEL row from 15x22<=157 [DEL row from 14x22<=147 [DEL row from 13x22<=137 [Afrasyab2026]]]) | beats closure by 4
+25  16x23  161 | 158 (Bhan2026 Fig2) | 158 (Bhan2026 Fig2) | 175 (Davies2024 T2) | 173 (DEL row from 15x23<=163 [DEL row from 14x23<=153 [DEL col from 14x22<=147 [DEL row from 13x22<=137 [Afrasyab2026]]]]) | beats closure by 3
+
+Grid 9..16 x 16..23:  closureLB/closureUB  (= if equal)
+            16        17        18        19        20        21        22        23
+   9       =77       =81       =85       =89       =93       =96      =100   103/104
+  10       =85       =90       =94       =98      =102      =106   110/111   112/115
+  11       =92       =96      =101      =106      =111      =116      =121   123/125
+  12       =99      =103      =108      =114      =120      =126      =132   134/136
+  13      =107      =110      =116   119/122   125/128   131/134      =137   139/143
+  14      =115      =118      =124   126/130   129/136   133/142   139/147   141/153
+  15      =123      =126      =132   134/139   138/145   140/152   143/157   149/163
+  16      =128   132/133   136/140   139/147   146/154   148/161   152/167   158/173

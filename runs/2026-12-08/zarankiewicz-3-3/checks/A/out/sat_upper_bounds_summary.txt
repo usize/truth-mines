@@ -1,0 +1,16 @@
+== 10x20 with 103 ones, no borrowed inputs: 5 profiles
+profile 0 (7, 6, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4): UNSAT in 1.8s (17722 clauses, 9121 vars)
+profile 1 (7, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5): UNSAT in 0.9s (17784 clauses, 9134 vars)
+profile 2 (6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4): UNSAT in 12.9s (17776 clauses, 9130 vars)
+profile 3 (6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4): UNSAT in 11.8s (17784 clauses, 9134 vars)
+profile 4 (6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5): UNSAT in 12.3s (17846 clauses, 9147 vars)
+
+== 11x18 with 102 ones, no borrowed inputs: 51 profiles (last lines)
+profile 48 (6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 5, 4, 4): UNSAT in 17.4s (20894 clauses, 10830 vars)
+profile 49 (6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 4): UNSAT in 65.8s (20902 clauses, 10834 vars)
+profile 50 (6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5): UNSAT in 368.4s (20970 clauses, 10848 vars)
+RESULT z(11,18;3,3) <= 101  [colmin=0 rowmin=0, 51 profiles]
+
+== 10x20 with 102 ones (sanity: must be SAT somewhere)
+profile 13 (6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4): SAT in 2.6s (17772 clauses, 9128 vars)
+RESULT z(10,20;3,3) >= 102  [colmin=0 rowmin=0, 18 profiles]

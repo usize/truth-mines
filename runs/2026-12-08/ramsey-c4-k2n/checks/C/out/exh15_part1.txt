@@ -1,0 +1,1 @@
+N=15 graphs=56423514 notC4free=0 m(N)=8 attained_by=2

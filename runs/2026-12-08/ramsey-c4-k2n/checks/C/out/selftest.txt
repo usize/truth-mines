@@ -1,0 +1,71 @@
+== published examples that should PASS ==
+file: work/tests/c5.txt
+  N = 5 vertices, 5 edges, degree multiset: 2^5
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,2}: NONE (max common non-neighbours of a pair = 1)
+  ACCEPT: witness for R(C4,K_{2,2}) >= 6
+  [test OK: C5 shows R(C4,C4) >= 6 (value 6, Chvatal-Harary)]
+
+file: work/tests/petersen.txt
+  N = 10 vertices, 15 edges, degree multiset: 3^10
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,5}: NONE (max common non-neighbours of a pair = 4)
+  ACCEPT: witness for R(C4,K_{2,5}) >= 11
+  [test OK: Petersen shows R(C4,K_{2,5}) >= 11 (DS1 value 11)]
+
+file: work/tests/er5.txt
+  N = 31 vertices, 90 edges, degree multiset: 5^6 6^25
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,21}: NONE (max common non-neighbours of a pair = 20)
+  ACCEPT: witness for R(C4,K_{2,21}) >= 32
+  [test OK: ER_5 shows R(C4,K_{2,21}) >= 32 (DS1 value 32; Harborth-Mengersen graph)]
+
+== cases that MUST FAIL because the Ramsey number is known to be smaller ==
+file: work/tests/c5.txt
+  N = 5 vertices, 5 edges, degree multiset: 2^5
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,1}: FOUND with 2-side (0,1) (max common non-neighbours of a pair = 1)
+  REJECT: not a witness for R(C4,K_{2,1}) >= 6
+  [test OK: C5 complement contains K_{2,1}=path]
+
+file: work/tests/petersen.txt
+  N = 10 vertices, 15 edges, degree multiset: 3^10
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,4}: FOUND with 2-side (0,7) (max common non-neighbours of a pair = 4)
+  REJECT: not a witness for R(C4,K_{2,4}) >= 11
+  [test OK: R(C4,K_{2,4}) = 9 <= 10]
+
+file: work/tests/er5.txt
+  N = 31 vertices, 90 edges, degree multiset: 5^6 6^25
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,20}: FOUND with 2-side (0,1) (max common non-neighbours of a pair = 20)
+  REJECT: not a witness for R(C4,K_{2,20}) >= 32
+  [test OK: R(C4,K_{2,20}) = 30 <= 31]
+
+== damaged copies of the claim's q5 file, n=19 ==
+file: work/tests/claim_plus_edge.txt
+  N = 28 vertices, 76 edges, degree multiset: 4^2 5^13 6^12 7^1
+  red C4: FOUND (0, 1, 6, 2) (max common neighbours of a pair = 2)
+  blue K_{2,19}: NONE (max common non-neighbours of a pair = 18)
+  REJECT: not a witness for R(C4,K_{2,19}) >= 29
+  [test OK: one edge added]
+
+file: work/tests/claim_minus_edge.txt
+  N = 28 vertices, 74 edges, degree multiset: 4^3 5^14 6^11
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,19}: FOUND with 2-side (0,10) (max common non-neighbours of a pair = 19)
+  REJECT: not a witness for R(C4,K_{2,19}) >= 29
+  [test OK: one edge removed]
+
+file: work/tests/claim_asym.txt
+  REJECT (malformed): not symmetric at (0,2)
+  [test OK: asymmetric]
+
+file: work/tests/claim_loop.txt
+  REJECT (malformed): non-zero diagonal at 3
+  [test OK: loop]
+
+file: work/tests/claim_trunc.txt
+  REJECT (malformed): row 5 has length 27, expected 28
+  [test OK: truncated row]
+

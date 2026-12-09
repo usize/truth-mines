@@ -1,0 +1,11 @@
+ok   A: published_saurabh: 3/3 published matrices pass
+ok   A: published_tan: 126/126 published matrices pass
+ok   A: published_dfield: 8/8 published matrices pass
+ok   A: published_amaro: 72/72 published matrices pass
+ok   B: exhaustive 3x3: max ones accepted by checker = 8 (published z = 8), checker agrees with naive search on all matrices with >= 8 ones
+ok   B: exhaustive 3x4: max ones accepted by checker = 10 (published z = 10), checker agrees with naive search on all matrices with >= 10 ones
+ok   B: exhaustive 4x4: max ones accepted by checker = 13 (published z = 13), checker agrees with naive search on all matrices with >= 13 ones
+ok   B: exhaustive 4x5: max ones accepted by checker = 16 (published z = 16), checker agrees with naive search on all matrices with >= 16 ones
+ok   C1: 216 single 0->1 flips of claim matrices tested against naive search (checker rejected 216 as K33; the rest are genuine improvements-or-not per naive search and agree)
+ok   C2-C5: count mismatch, removed one, planted K33 with same count, short row, extra row, missing row, bad char, space, transposed: all rejected for all 36 claim files (any miss would print BAD above)
+TESTS FAILED: 0

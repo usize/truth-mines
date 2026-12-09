@@ -1,0 +1,72 @@
+ 8x16 repo ones= 70 PASS header=['# Z(8,16,3,3) >= 70']
+ 8x17 repo ones= 74 PASS header=['# Z(8,17,3,3) >= 74']
+ 8x18 repo ones= 77 PASS header=['# Z(8,18,3,3) >= 77']
+ 8x19 repo ones= 81 PASS header=['# Z(8,19,3,3) >= 81']
+ 8x20 repo ones= 84 PASS header=['# Z(8,20,3,3) >= 84']
+ 8x21 repo ones= 87 PASS header=['# Z(8,21,3,3) >= 87']
+ 8x22 repo ones= 90 PASS header=['# Z(8,22,3,3) >= 90']
+ 8x23 repo ones= 94 PASS header=['# Z(8,23,3,3) >= 94']
+ 9x16 repo ones= 77 PASS header=['# Z(9,16,3,3) >= 77']
+ 9x17 repo ones= 81 PASS header=['# Z(9,17,3,3) >= 81']
+ 9x18 repo ones= 85 PASS header=['# Z(9,18,3,3) >= 85']
+ 9x19 repo ones= 89 PASS header=['# Z(9,19,3,3) >= 89']
+ 9x20 repo ones= 93 PASS header=['# Z(9,20,3,3) >= 93']
+ 9x21 repo ones= 96 PASS header=['# Z(9,21,3,3) >= 96']
+ 9x22 repo ones=100 PASS header=['# Z(9,22,3,3) >= 100']
+ 9x23 repo ones=103 PASS header=['# Z(9,23,3,3) >= 103'] | claim has 103 (z33_9x23_103.txt) -> repo = claim; same invariants (possibly isomorphic)
+10x16 repo ones= 85 PASS header=['# Z(10,16,3,3) >= 85']
+10x17 repo ones= 90 PASS header=['# Z(10,17,3,3) >= 90']
+10x18 repo ones= 94 PASS header=['# Z(10,18,3,3) >= 94']
+10x19 repo ones= 98 PASS header=['# Z(10,19,3,3) >= 98']
+10x20 repo ones=102 PASS header=['# Z(10,20,3,3) >= 102'] | claim has 102 (z33_10x20_102.txt) -> repo = claim; same invariants (possibly isomorphic)
+10x21 repo ones=106 PASS header=['# Z(10,21,3,3) >= 106'] | claim has 106 (z33_10x21_106.txt) -> repo = claim; same invariants (possibly isomorphic)
+10x22 repo ones=110 PASS header=['# Z(10,22,3,3) >= 110'] | claim has 110 (z33_10x22_110.txt) -> repo = claim; same invariants (possibly isomorphic)
+10x23 repo ones=112 PASS header=['# Z(10,23,3,3) >= 112'] | claim has 112 (z33_10x23_112.txt) -> repo = claim; different matrix
+11x16 repo ones= 92 PASS header=['# Z(11,16,3,3) >= 92']
+11x17 repo ones= 96 PASS header=['# Z(11,17,3,3) >= 96']
+11x18 repo ones=101 PASS header=['# Z(11,18,3,3) >= 101'] | claim has 101 (z33_11x18_101.txt) -> repo = claim; same invariants (possibly isomorphic)
+11x19 repo ones=106 PASS header=['# Z(11,19,3,3) >= 106'] | claim has 106 (z33_11x19_106.txt) -> repo = claim; different matrix
+11x20 repo ones=111 PASS header=['# Z(11,20,3,3) >= 111'] | claim has 111 (z33_11x20_111.txt) -> repo = claim; same invariants (possibly isomorphic)
+11x21 repo ones=116 PASS header=['# Z(11,21,3,3) >= 116']
+11x22 repo ones=121 PASS header=['# Z(11,22,3,3) >= 121']
+11x23 repo ones=123 PASS header=['# Z(11,23,3,3) >= 123'] | claim has 123 (z33_11x23_123.txt) -> repo = claim; different matrix
+12x16 repo ones= 99 PASS header=['# Z(12,16,3,3) >= 99']
+12x17 repo ones=103 PASS header=['# Z(12,17,3,3) >= 103'] | claim has 103 (z33_12x17_103.txt) -> repo = claim; same invariants (possibly isomorphic)
+12x18 repo ones=108 PASS header=['# Z(12,18,3,3) >= 108']
+12x19 repo ones=114 PASS header=['# Z(12,19,3,3) >= 114'] | claim has 114 (z33_12x19_114.txt) -> repo = claim; different matrix
+12x20 repo ones=120 PASS header=['# Z(12,20,3,3) >= 120'] | claim has 120 (z33_12x20_120.txt) -> repo = claim; same invariants (possibly isomorphic)
+12x21 repo ones=126 PASS header=['# Z(12,21,3,3) >= 126'] | claim has 126 (z33_12x21_126.txt) -> repo = claim; same invariants (possibly isomorphic)
+12x22 repo ones=132 PASS header=['# Z(12,22,3,3) >= 132']
+12x23 repo ones=134 PASS header=['# Z(12,23,3,3) >= 134'] | claim has 134 (z33_12x23_134.txt) -> repo = claim; different matrix
+13x16 repo ones=107 PASS header=['# Z(13,16,3,3) >= 107']
+13x17 repo ones=110 PASS header=['# Z(13,17,3,3) >= 110']
+13x18 repo ones=116 PASS header=['# Z(13,18,3,3) >= 116']
+13x19 repo ones=120 PASS header=['# Z(13,19,3,3) >= 120'] | claim has 120 (z33_13x19_120.txt) -> repo = claim; different matrix
+13x20 repo ones=125 PASS header=['# Z(13,20,3,3) >= 125'] | claim has 125 (z33_13x20_125.txt) -> repo = claim; same invariants (possibly isomorphic)
+13x21 repo ones=131 PASS header=['# Z(13,21,3,3) >= 131'] | claim has 131 (z33_13x21_131.txt) -> repo = claim; same invariants (possibly isomorphic)
+13x22 repo ones=137 PASS header=['# Z(13,22,3,3) >= 137'] | claim has 137 (z33_13x22_137.txt) -> repo = claim; same invariants (possibly isomorphic)
+13x23 repo ones=140 PASS header=['# Z(13,23,3,3) >= 140'] | claim has 140 (z33_13x23_140.txt) -> repo = claim; different matrix
+14x16 repo ones=115 PASS header=['# Z(14,16,3,3) >= 115']
+14x17 repo ones=118 PASS header=['# Z(14,17,3,3) >= 118']
+14x18 repo ones=124 PASS header=['# Z(14,18,3,3) >= 124']
+14x19 repo ones=128 PASS header=['# Z(14,19,3,3) >= 128'] | claim has 128 (z33_14x19_128.txt) -> repo = claim; same invariants (possibly isomorphic)
+14x20 repo ones=131 PASS header=['# Z(14,20,3,3) >= 131'] | claim has 131 (z33_14x20_131.txt) -> repo = claim; different matrix
+14x21 repo ones=136 PASS header=['# Z(14,21,3,3) >= 136'] | claim has 136 (z33_14x21_136.txt) -> repo = claim; different matrix
+14x22 repo ones=142 PASS header=['# Z(14,22,3,3) >= 142'] | claim has 142 (z33_14x22_142.txt) -> repo = claim; different matrix
+14x23 repo ones=146 PASS header=['# Z(14,23,3,3) >= 146'] | claim has 146 (z33_14x23_146.txt) -> repo = claim; different matrix
+15x16 repo ones=123 PASS header=['# Z(15,16,3,3) >= 123']
+15x17 repo ones=126 PASS header=['# Z(15,17,3,3) >= 126']
+15x18 repo ones=132 PASS header=['# Z(15,18,3,3) >= 132']
+15x19 repo ones=136 PASS header=['# Z(15,19,3,3) >= 136'] | claim has 136 (z33_15x19_136.txt) -> repo = claim; same invariants (possibly isomorphic)
+15x20 repo ones=139 PASS header=['# Z(15,20,3,3) >= 139'] | claim has 139 (z33_15x20_139.txt) -> repo = claim; different matrix
+15x21 repo ones=144 PASS header=['# Z(15,21,3,3) >= 144'] | claim has 144 (z33_15x21_144.txt) -> repo = claim; different matrix
+15x22 repo ones=150 PASS header=['# Z(15,22,3,3) >= 150'] | claim has 148 (z33_15x22_148.txt) -> repo > claim; different matrix
+15x23 repo ones=156 PASS header=['# Z(15,23,3,3) >= 156'] | claim has 152 (z33_15x23_152.txt) -> repo > claim; different matrix
+16x16 repo ones=128 PASS header=['# Z(16,16,3,3) >= 128']
+16x17 repo ones=132 PASS header=['# Z(16,17,3,3) >= 132'] | claim has 132 (z33_16x17_132.txt) -> repo = claim; different matrix
+16x18 repo ones=137 PASS header=['# Z(16,18,3,3) >= 137'] | claim has 137 (z33_16x18_137.txt) -> repo = claim; different matrix
+16x19 repo ones=142 PASS header=['# Z(16,19,3,3) >= 142'] | claim has 142 (z33_16x19_142.txt) -> repo = claim; different matrix
+16x20 repo ones=147 PASS header=['# Z(16,20,3,3) >= 147'] | claim has 147 (z33_16x20_147.txt) -> repo = claim; same invariants (possibly isomorphic)
+16x21 repo ones=152 PASS header=['# Z(16,21,3,3) >= 152'] | claim has 152 (z33_16x21_152.txt) -> repo = claim; different matrix
+16x22 repo ones=158 PASS header=['# Z(16,22,3,3) >= 158'] | claim has 156 (z33_16x22_156.txt) -> repo > claim; different matrix
+16x23 repo ones=163 PASS header=['# Z(16,23,3,3) >= 163'] | claim has 161 (z33_16x23_161.txt) -> repo > claim; different matrix

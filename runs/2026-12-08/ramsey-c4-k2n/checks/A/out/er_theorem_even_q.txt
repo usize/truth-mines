@@ -1,0 +1,2 @@
+q=  4 (q mod 4 = 0) N0=21 n=11: triangles tested=10 (ALL); by #secant polars -> [witness, not witness]: {3: [0, 10]}   [0s]
+q=  8 (q mod 4 = 0) N0=73 n=55: triangles tested=84 (ALL); by #secant polars -> [witness, not witness]: {3: [0, 84]}   [0s]

@@ -1,0 +1,7 @@
+file: ../out/zenodo_v1.1_k2x19_color1.txt
+  N = 28 vertices, 75 edges, degree multiset: 4^2 5^14 6^12
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,19}: NONE (max common non-neighbours of a pair = 18)
+  ACCEPT: witness for R(C4,K_{2,19}) >= 29
+exit=0
+zenodo matrix identical to github matrix

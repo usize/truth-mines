@@ -1,0 +1,7 @@
+q=5: claim file q5_n19_N28 vs my ER_q-(triangle with one secant polar): isomorphic = True
+q=7: claim file q7_n41_N54 vs LLP graph ER_q-{e1,e2,e3}: isomorphic = True
+q=9: claim file q9_n71_N88 vs my ER_q-(triangle with one secant polar): isomorphic = True
+q=11: claim file q11_n109_N130 vs LLP graph ER_q-{e1,e2,e3}: isomorphic = True
+q=13: claim file q13_n155_N180 vs my ER_q-(triangle with one secant polar): isomorphic = True
+q=17: claim file q17_n271_N304 vs my ER_q-(triangle with one secant polar): isomorphic = timeout(300s)
+q=19: claim file q19_n341_N378 vs LLP graph ER_q-{e1,e2,e3}: isomorphic = timeout(300s)

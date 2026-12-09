@@ -1,0 +1,7 @@
+z(3,3;3,3) exhaustive = 8, Tan table = 8  ok
+z(3,4;3,3) exhaustive = 10, Tan table = 10  ok
+z(3,5;3,3) exhaustive = 12, Tan table = 12  ok
+z(3,6;3,3) exhaustive = 14, Tan table = 14  ok
+z(4,4;3,3) exhaustive = 13, Tan table = 13  ok
+z(4,5;3,3) exhaustive = 16, Tan table = 16  ok
+SMALL EXHAUSTIVE ALL MATCH

@@ -1,0 +1,9 @@
+/Users/Shared/eight-hours/c1209-e092b4/check/checker/llp_graph_test.py:5: SyntaxWarning: "\ " is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\ "? A raw string is also an option.
+  Their graph: G* = ER_q \ {<0,0,1>, w_q, w_{q+1}}, where N(<0,0,1>) = {w_1..w_{q+1}} and
+q=5 (mod 4 = 1): LLP deletion = path: e3 + its two absolute neighbours; 1 choice(s); N=28, n=19; witness for K_(2,n): 0/1; max common non-nbrs=[19] (need <= 18); min degree=[5]; no B_(q^2-q-2) in complement (their claim): True
+q=7 (mod 4 = 3): LLP deletion = triangle {e3, w, w'} (w~w'); 4 choice(s); N=54, n=41; witness for K_(2,n): 2/4; max common non-nbrs=[40, 41] (need <= 40); min degree=[6, 7]; no B_(q^2-q-2) in complement (their claim): False
+q=9 (mod 4 = 1): LLP deletion = path: e3 + its two absolute neighbours; 1 choice(s); N=88, n=71; witness for K_(2,n): 0/1; max common non-nbrs=[71] (need <= 70); min degree=[9]; no B_(q^2-q-2) in complement (their claim): True
+q=11 (mod 4 = 3): LLP deletion = triangle {e3, w, w'} (w~w'); 6 choice(s); N=130, n=109; witness for K_(2,n): 3/6; max common non-nbrs=[108, 109] (need <= 108); min degree=[10, 11]; no B_(q^2-q-2) in complement (their claim): False
+q=13 (mod 4 = 1): LLP deletion = path: e3 + its two absolute neighbours; 1 choice(s); N=180, n=155; witness for K_(2,n): 0/1; max common non-nbrs=[155] (need <= 154); min degree=[13]; no B_(q^2-q-2) in complement (their claim): True
+q=17 (mod 4 = 1): LLP deletion = path: e3 + its two absolute neighbours; 1 choice(s); N=304, n=271; witness for K_(2,n): 0/1; max common non-nbrs=[271] (need <= 270); min degree=[17]; no B_(q^2-q-2) in complement (their claim): True
+q=19 (mod 4 = 3): LLP deletion = triangle {e3, w, w'} (w~w'); 10 choice(s); N=378, n=341; witness for K_(2,n): 5/10; max common non-nbrs=[340, 341] (need <= 340); min degree=[18, 19]; no B_(q^2-q-2) in complement (their claim): False

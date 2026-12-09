@@ -1,0 +1,26 @@
+item  cell     claim  cited-papers-LB  closure-LB  how                               verdict
+   1  (10,20)    102              102         102  Tan 2022 (exact)                  IMPLIED by cited papers
+   2  (11,18)    101              101         101  Tan 2022 (exact)                  IMPLIED by cited papers
+   3  (11,19)    106              102         106  R2 from (11,20)>=111              IMPLIED by cited papers
+   4  (11,23)    123              118         123  R1 from (11,22)>=121              IMPLIED by cited papers
+   5  (12,23)    134              125         134  R1 from (12,22)>=132              IMPLIED by cited papers
+   6  (13,19)    120              118         119  R2 from (13,20)>=125              
+   7  (13,20)    125              119         125  R2 from (13,21)>=131              IMPLIED by cited papers
+   8  (13,21)    131              127         131  R2 from (13,22)>=137              IMPLIED by cited papers
+   9  (13,23)    140              135         139  R1 from (13,22)>=137              
+  10  (14,19)    128              126         126  Saurabh                           
+  11  (14,20)    131              126         129  R2 from (15,20)>=138              
+  12  (14,21)    136              131         133  R1 from (13,21)>=131              
+  13  (14,22)    142              137         139  R1 from (13,22)>=137              
+  14  (14,23)    146              138         141  R1 from (13,23)>=139              
+  15  (15,19)    136              132         134  R1 from (15,18)>=132              
+  16  (15,20)    139              138         138  Bhan Fig.2                        
+  17  (15,21)    144              139         140  R1 from (15,20)>=138              
+  18  (15,22)    148              143         143  Bhan Fig.2                        
+  19  (15,23)    152              149         149  Bhan Fig.2                        
+  20  (16,18)    137              136         136  Saurabh                           
+  21  (16,19)    142              136         139  R2 from (16,20)>=146              
+  22  (16,20)    147              146         146  Bhan Fig.2                        
+  23  (16,21)    152              147         148  R1 from (16,20)>=146              
+  24  (16,22)    156              149         152  R2 from (16,23)>=158              
+  25  (16,23)    161              158         158  Bhan Fig.2                        

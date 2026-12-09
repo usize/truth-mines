@@ -1,0 +1,26 @@
+item,valid,new,note
+1,valid,already known,"Lower bound: valid (matrix passes my checker). Exact value: valid given the published upper bound, which I confirmed at the source. Neither is new: Tan arXiv:2203.02283v2 Table 3 (2022): 102 printed as exact; 102-one matrix in Parcly-Taxel/Kyoto since 2022-03-03. Verified matrix also in joaoamaro70/zarankiewicz (matrices committed 2026-10-24)."
+2,valid,already known,"Lower bound: valid (matrix passes my checker). Exact value: valid given the published upper bound, which I confirmed at the source. Neither is new: Tan arXiv:2203.02283v2 Table 3 (2022): 101 printed as exact; 101-one matrix in Parcly-Taxel/Kyoto since 2022-01-30. Verified matrix also in joaoamaro70/zarankiewicz (matrices committed 2026-10-24)."
+3,valid,already known,"Matrix passes my checker. Already known: dfield/finite-zarankiewicz-closures (July 2026): Z(11,19)=106 exact with matrix; also one line from z(11,20)>=111 in arXiv:2605.01120 by deleting a lightest column. Verified matrix also in joaoamaro70/zarankiewicz (matrices committed 2026-10-24)."
+4,valid,already known,"Matrix passes my checker. Already known: dfield/finite-zarankiewicz-closures (July 2026): Z(11,23)=123 exact with matrix; also z(11,22)=121 (arXiv:2605.01120) plus a column with two ones. Verified matrix also in joaoamaro70/zarankiewicz (matrices committed 2026-10-24)."
+5,valid,already known,"Matrix passes my checker. Already known: dfield/finite-zarankiewicz-closures (July 2026): Z(12,23)=134 exact with matrix; also z(12,22)=132 plus a column with two ones. Verified matrix also in joaoamaro70/zarankiewicz (matrices committed 2026-10-24)."
+6,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+7,valid,already known,"Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified. Also follows from z(13,22)>=137 in arXiv:2605.01120 by deleting lightest columns."
+8,valid,already known,"Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified. Also follows from z(13,22)>=137 in arXiv:2605.01120 by deleting lightest columns."
+9,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+10,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+11,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+12,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+13,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+14,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+15,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+16,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+17,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+18,valid,already known,Matrix passes my checker. Already beaten before the claim: joaoamaro70/zarankiewicz (matrices committed 2026-10-24) has a matrix with 150 ones for this cell; I verified it.
+19,valid,already known,Matrix passes my checker. Already beaten before the claim: joaoamaro70/zarankiewicz (matrices committed 2026-10-24) has a matrix with 156 ones for this cell; I verified it.
+20,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+21,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+22,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+23,valid,already known,Matrix passes my checker. Same value already in joaoamaro70/zarankiewicz (matrices committed 2026-10-24) with a matrix that I verified.
+24,valid,already known,Matrix passes my checker. Already beaten before the claim: joaoamaro70/zarankiewicz (matrices committed 2026-10-24) has a matrix with 158 ones for this cell; I verified it.
+25,valid,already known,Matrix passes my checker. Already beaten before the claim: joaoamaro70/zarankiewicz (matrices committed 2026-10-24) has a matrix with 163 ones for this cell; I verified it.

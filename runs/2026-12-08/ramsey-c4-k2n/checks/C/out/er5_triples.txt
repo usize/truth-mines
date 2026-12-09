@@ -1,0 +1,14 @@
+ER_5: 31 vertices, 6 absolute points
+deleted triple: (induced subgraph, #absolute points) -> witnesses / total
+  independent  abs=0 :    0 / 1140
+  independent  abs=1 :    0 /  900
+  independent  abs=2 :    0 /  240
+  independent  abs=3 :    0 /   20
+  one edge     abs=0 :    0 /  960
+  one edge     abs=1 :    0 /  720
+  one edge     abs=2 :    0 /  120
+  path         abs=0 :    0 /  180
+  path         abs=1 :    0 /  180
+  path         abs=2 :    0 /   15
+  triangle     abs=0 :   15 /   20
+  claim file isomorphic to ER_5 minus triangle (abs=0) example [(0, 0, 1), (1, 1, 0), (1, 4, 0)]: True

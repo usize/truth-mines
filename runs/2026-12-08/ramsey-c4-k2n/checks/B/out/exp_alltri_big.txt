@@ -1,0 +1,7 @@
+q=17: triangles=816; (n_abs,n_secant)->[works,fails]: {(0, 1): [612, 0], (0, 3): [0, 204]}; criterion mismatches=0
+q=19: triangles=1140; (n_abs,n_secant)->[works,fails]: {(0, 0): [285, 0], (0, 2): [0, 855]}; criterion mismatches=0
+q=23: triangles=2024; (n_abs,n_secant)->[works,fails]: {(0, 0): [506, 0], (0, 2): [0, 1518]}; criterion mismatches=0
+q=25: triangles=2600; (n_abs,n_secant)->[works,fails]: {(0, 1): [1950, 0], (0, 3): [0, 650]}; criterion mismatches=0
+q=27: triangles=3276; (n_abs,n_secant)->[works,fails]: {(0, 0): [819, 0], (0, 2): [0, 2457]}; criterion mismatches=0
+q=29: triangles=4060; (n_abs,n_secant)->[works,fails]: {(0, 1): [3045, 0], (0, 3): [0, 1015]}; criterion mismatches=0
+q=31: triangles=4960; (n_abs,n_secant)->[works,fails]: {(0, 0): [1240, 0], (0, 2): [0, 3720]}; criterion mismatches=0

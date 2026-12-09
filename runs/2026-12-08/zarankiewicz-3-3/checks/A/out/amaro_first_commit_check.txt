@@ -1,0 +1,20 @@
+13x19 repo ones=120 PASS | claim has 120 (z33_13x19_120.txt) -> repo = claim; different matrix
+13x20 repo ones=125 PASS | claim has 125 (z33_13x20_125.txt) -> repo = claim; same invariants (possibly isomorphic)
+13x21 repo ones=131 PASS | claim has 131 (z33_13x21_131.txt) -> repo = claim; same invariants (possibly isomorphic)
+13x23 repo ones=140 PASS | claim has 140 (z33_13x23_140.txt) -> repo = claim; different matrix
+14x19 repo ones=128 PASS | claim has 128 (z33_14x19_128.txt) -> repo = claim; same invariants (possibly isomorphic)
+14x20 repo ones=131 PASS | claim has 131 (z33_14x20_131.txt) -> repo = claim; different matrix
+14x21 repo ones=136 PASS | claim has 136 (z33_14x21_136.txt) -> repo = claim; different matrix
+14x22 repo ones=142 PASS | claim has 142 (z33_14x22_142.txt) -> repo = claim; different matrix
+14x23 repo ones=146 PASS | claim has 146 (z33_14x23_146.txt) -> repo = claim; different matrix
+15x19 repo ones=136 PASS | claim has 136 (z33_15x19_136.txt) -> repo = claim; same invariants (possibly isomorphic)
+15x20 repo ones=139 PASS | claim has 139 (z33_15x20_139.txt) -> repo = claim; different matrix
+15x21 repo ones=144 PASS | claim has 144 (z33_15x21_144.txt) -> repo = claim; different matrix
+15x22 repo ones=150 PASS | claim has 148 (z33_15x22_148.txt) -> repo > claim; different matrix
+15x23 repo ones=156 PASS | claim has 152 (z33_15x23_152.txt) -> repo > claim; different matrix
+16x18 repo ones=137 PASS | claim has 137 (z33_16x18_137.txt) -> repo = claim; different matrix
+16x19 repo ones=142 PASS | claim has 142 (z33_16x19_142.txt) -> repo = claim; different matrix
+16x20 repo ones=147 PASS | claim has 147 (z33_16x20_147.txt) -> repo = claim; same invariants (possibly isomorphic)
+16x21 repo ones=152 PASS | claim has 152 (z33_16x21_152.txt) -> repo = claim; different matrix
+16x22 repo ones=158 PASS | claim has 156 (z33_16x22_156.txt) -> repo > claim; different matrix
+16x23 repo ones=163 PASS | claim has 161 (z33_16x23_161.txt) -> repo > claim; different matrix

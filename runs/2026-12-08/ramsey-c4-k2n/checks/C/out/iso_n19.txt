@@ -1,0 +1,5 @@
+ISOMORPHIC: ../claim/graphs/q5_n19_N28.txt ~ out/ramseycells_k2x19_color1.txt
+  verified vertex map (0-based) i -> m[i]: [0, 16, 6, 21, 27, 11, 13, 5, 23, 22, 4, 7, 24, 14, 10, 26, 3, 2, 1, 20, 18, 17, 25, 12, 8, 15, 19, 9]
+ISOMORPHIC: ../claim/graphs/q5_n19_N28.txt ~ ../claim/graphs/sa_n19_N28.txt
+  verified vertex map (0-based) i -> m[i]: [0, 21, 15, 18, 22, 16, 3, 10, 11, 23, 13, 2, 7, 19, 5, 14, 6, 26, 20, 1, 17, 24, 4, 8, 9, 27, 25, 12]
+NOT isomorphic: ../claim/graphs/q5_n19_N28.txt vs work/tests/claim_minus_edge.txt

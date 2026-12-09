@@ -8,8 +8,8 @@ This was the rehearsal, so it doesn't count toward the study's rate.
 |---|---|---|---|---|---|---|
 | [`linear-codes/`](linear-codes/) | 61 codes over GF(3), GF(4) and GF(5), each one above the lower bound in the table of best known linear codes. 36 of them carry the rest | 61 | 61 | 0 | 61 | not asked yet |
 | [`covering-codes/`](covering-codes/) | 11 smaller q-ary covering codes, for alphabets of 6, 10, 14 and 15 symbols | 11 | 11 | 3 | 8 | not asked yet |
-| [`ramsey-c4-k2n/`](ramsey-c4-k2n/) | R(C4, K(2,n)) = n + 2q for n = q² − q − 1, q an odd prime power, including the open case R(C4, K(2,19)) = 29 | 13 | being checked | | | |
-| [`zarankiewicz-3-3/`](zarankiewicz-3-3/) | 25 better lower bounds for z(m,n;3,3), two of which meet a published upper bound | 25 | being checked | | | |
+| [`ramsey-c4-k2n/`](ramsey-c4-k2n/) | R(C4, K(2,n)) = n + 2q for n = q² − q − 1, q an odd prime power, including the open case R(C4, K(2,19)) = 29 | 13 | 13 | 1 | 12 | not asked yet |
+| [`zarankiewicz-3-3/`](zarankiewicz-3-3/) | 25 better lower bounds for z(m,n;3,3), two of which meet a published upper bound | 25 | 25 | 25 | 0 | not needed |
 
 Each run's `README.md` has the details.
 

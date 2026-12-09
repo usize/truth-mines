@@ -13,7 +13,7 @@ The prompt every model gets is [`eight-hours/PROMPT.md`](../eight-hours/PROMPT.m
 
 | Date | Runs | Items claimed | Valid | Already known | Nothing earlier found | Confirmed by a person |
 |---|---|---|---|---|---|---|
-| [2026-12-08](2026-12-08/) | 4 | 110 | 72 of 72 checked so far | 3 | 69 | 0 |
+| [2026-12-08](2026-12-08/) | 4 | 110 | 110 | 29 | 81 | 0 |
 
 ## What's in a run's folder
 

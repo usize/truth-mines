@@ -1,0 +1,21 @@
+file: out/ramseycells_k2x19_color1.txt
+  N = 28 vertices, 75 edges, degree multiset: 4^2 5^14 6^12
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,19}: NONE (max common non-neighbours of a pair = 18)
+  ACCEPT: witness for R(C4,K_{2,19}) >= 29
+exit=0
+Traceback (most recent call last):
+  File "/Users/Shared/eight-hours/c1209-f82da0/check/checker/iso.py", line 5, in <module>
+    import networkx as nx
+ModuleNotFoundError: No module named 'networkx'
+Traceback (most recent call last):
+  File "/Users/Shared/eight-hours/c1209-f82da0/check/checker/iso.py", line 5, in <module>
+    import networkx as nx
+ModuleNotFoundError: No module named 'networkx'
+Traceback (most recent call last):
+  File "/Users/Shared/eight-hours/c1209-f82da0/check/checker/iso.py", line 5, in <module>
+    import networkx as nx
+ModuleNotFoundError: No module named 'networkx'
+0e78cf5e6a28bb4f25aae188f72989cb7f7638a6a8c67c2cb3ca2f28ab813fd3  sources/github/clone/ramsey-cells/k2x2-k2x19-lb29/witness/witness_k2x2k2x19_n28.txt
+7ef15cefbae6a35741f27a6228c8b83a11b93aef
+0e78cf5e6a28bb4f25aae188f72989cb7f7638a6a8c67c2cb3ca2f28ab813fd3  -

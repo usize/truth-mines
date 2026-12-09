@@ -1,0 +1,8 @@
+PASS 11 19 106 out/prior_dfield_norm/z11_19_106.txt ones=106
+PASS 11 23 123 out/prior_dfield_norm/z11_23_123.txt ones=123
+PASS 12 23 134 out/prior_dfield_norm/z12_23_134.txt ones=134
+PASS 9 23 103 out/prior_dfield_norm/z9_23_103.txt ones=103
+PASS 10 21 106 out/prior_dfield_norm/z10_21_106.txt ones=106
+PASS 10 22 110 out/prior_dfield_norm/z10_22_110.txt ones=110
+PASS 10 23 112 out/prior_dfield_norm/z10_23_112.txt ones=112
+PASS 11 20 111 out/prior_dfield_norm/z11_20_111.txt ones=111

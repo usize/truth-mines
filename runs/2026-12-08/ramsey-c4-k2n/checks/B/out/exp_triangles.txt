@@ -1,0 +1,10 @@
+q=3 |V|=13 ER_q: maxcommon=1 maxcommon-non=6 (q^2-q=6); triangles=4; (n_abs,n_secant)->[works,fails]: {(0, 0): [1, 0], (0, 2): [0, 3]}; criterion mismatches=0
+q=5 |V|=31 ER_q: maxcommon=1 maxcommon-non=20 (q^2-q=20); triangles=20; (n_abs,n_secant)->[works,fails]: {(0, 1): [15, 0], (0, 3): [0, 5]}; criterion mismatches=0
+q=7 |V|=57 ER_q: maxcommon=1 maxcommon-non=42 (q^2-q=42); triangles=56; (n_abs,n_secant)->[works,fails]: {(0, 0): [14, 0], (0, 2): [0, 42]}; criterion mismatches=0
+q=9 |V|=91 ER_q: maxcommon=1 maxcommon-non=72 (q^2-q=72); triangles=120; (n_abs,n_secant)->[works,fails]: {(0, 1): [90, 0], (0, 3): [0, 30]}; criterion mismatches=0
+q=11 |V|=133 ER_q: maxcommon=1 maxcommon-non=110 (q^2-q=110); triangles=220; (n_abs,n_secant)->[works,fails]: {(0, 0): [55, 0], (0, 2): [0, 165]}; criterion mismatches=0
+q=13 |V|=183 ER_q: maxcommon=1 maxcommon-non=156 (q^2-q=156); triangles=364; (n_abs,n_secant)->[works,fails]: {(0, 1): [273, 0], (0, 3): [0, 91]}; criterion mismatches=0
+
+real	0m3.075s
+user	0m3.071s
+sys	0m0.004s

@@ -1,0 +1,38 @@
+C5 (R(C4,K_{2,2})=6): n=2 N=5 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=1 problems=None slow_c4=None slow_k2n=None
+C5 with n=1 (R(C4,K_{2,1})=4, must fail): n=1 N=5 -> REJECT (as expected); maxcommon=1 maxcommon-non=1 problems=None slow_c4=None slow_k2n=(0, 1, 1)
+Petersen (HM: R(C4,K_{2,5})=11): n=5 N=10 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=4 problems=None slow_c4=None slow_k2n=None
+Petersen with n=4 (R(C4,K_{2,4})=9, must fail): n=4 N=10 -> REJECT (as expected); maxcommon=1 maxcommon-non=4 problems=None slow_c4=None slow_k2n=(0, 7, 4)
+ER(2) full (HM (13): R(C4,K_2,3) = 8): n=3 N=7 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=2 problems=None slow_c4=None slow_k2n=None
+ER(2) full with n one smaller (must fail): n=2 N=7 -> REJECT (as expected); maxcommon=1 maxcommon-non=2 problems=None slow_c4=None slow_k2n=(0, 4, 2)
+ER(2) - u - v (HM (13): R(C4,K_2,2) = 6): n=2 N=5 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=1 problems=None slow_c4=None slow_k2n=None
+ER(3) full (HM (13): R(C4,K_2,7) = 14): n=7 N=13 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=6 problems=None slow_c4=None slow_k2n=None
+ER(3) full with n one smaller (must fail): n=6 N=13 -> REJECT (as expected); maxcommon=1 maxcommon-non=6 problems=None slow_c4=None slow_k2n=(0, 9, 6)
+ER(3) - u - v (HM (13): R(C4,K_2,6) = 12): n=6 N=11 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=5 problems=None slow_c4=None slow_k2n=None
+ER(3) - u - 3 nbrs (HM (14): R(C4,K_2,5) >= 10): n=5 N=9 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=4 problems=None slow_c4=None slow_k2n=None
+ER(4) full (HM (13): R(C4,K_2,13) = 22): n=13 N=21 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=12 problems=None slow_c4=None slow_k2n=None
+ER(4) full with n one smaller (must fail): n=12 N=21 -> REJECT (as expected); maxcommon=1 maxcommon-non=12 problems=None slow_c4=None slow_k2n=(0, 16, 12)
+ER(4) - u - v (HM (13): R(C4,K_2,12) = 20): n=12 N=19 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=11 problems=None slow_c4=None slow_k2n=None
+ER(4) - u - 3 nbrs (HM (14): R(C4,K_2,11) >= 18): n=11 N=17 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=10 problems=None slow_c4=None slow_k2n=None
+ER(5) full (HM (13): R(C4,K_2,21) = 32): n=21 N=31 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=20 problems=None slow_c4=None slow_k2n=None
+ER(5) full with n one smaller (must fail): n=20 N=31 -> REJECT (as expected); maxcommon=1 maxcommon-non=20 problems=None slow_c4=None slow_k2n=(0, 25, 20)
+ER(5) - u - v (HM (13): R(C4,K_2,20) = 30): n=20 N=29 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=19 problems=None slow_c4=None slow_k2n=None
+ER(5) - u - 3 nbrs (HM (14): R(C4,K_2,19) >= 28): n=19 N=27 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=18 problems=None slow_c4=None slow_k2n=None
+ER(7) full (HM (13): R(C4,K_2,43) = 58): n=43 N=57 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=42 problems=None slow_c4=None slow_k2n=None
+ER(7) full with n one smaller (must fail): n=42 N=57 -> REJECT (as expected); maxcommon=1 maxcommon-non=42 problems=None slow_c4=None slow_k2n=(0, 49, 42)
+ER(7) - u - v (HM (13): R(C4,K_2,42) = 56): n=42 N=55 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=41 problems=None slow_c4=None slow_k2n=None
+ER(7) - u - 3 nbrs (HM (14): R(C4,K_2,41) >= 54): n=41 N=53 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=40 problems=None slow_c4=None slow_k2n=None
+ER(8) full (HM (13): R(C4,K_2,57) = 74): n=57 N=73 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=56 problems=None slow_c4=None slow_k2n=None
+ER(8) full with n one smaller (must fail): n=56 N=73 -> REJECT (as expected); maxcommon=1 maxcommon-non=56 problems=None slow_c4=None slow_k2n=None
+ER(8) - u - v (HM (13): R(C4,K_2,56) = 72): n=56 N=71 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=55 problems=None slow_c4=None slow_k2n=None
+ER(8) - u - 3 nbrs (HM (14): R(C4,K_2,55) >= 70): n=55 N=69 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=54 problems=None slow_c4=None slow_k2n=None
+ER(9) full (HM (13): R(C4,K_2,73) = 92): n=73 N=91 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=72 problems=None slow_c4=None slow_k2n=None
+ER(9) full with n one smaller (must fail): n=72 N=91 -> REJECT (as expected); maxcommon=1 maxcommon-non=72 problems=None slow_c4=None slow_k2n=None
+ER(9) - u - v (HM (13): R(C4,K_2,72) = 90): n=72 N=89 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=71 problems=None slow_c4=None slow_k2n=None
+ER(9) - u - 3 nbrs (HM (14): R(C4,K_2,71) >= 88): n=71 N=87 -> ACCEPT (as expected); maxcommon=1 maxcommon-non=70 problems=None slow_c4=None slow_k2n=None
+q5 file, single-edge damage: 0/303 edge-additions still pass, 0/75 edge-deletions still pass
+damaged: q5 file with edge 0-2 added: n=19 N=28 -> REJECT (as expected); maxcommon=2 maxcommon-non=18 problems=None slow_c4=(0, 1, 6, 2) slow_k2n=None
+damaged: q5 file with edge 0-1 removed: n=19 N=28 -> REJECT (as expected); maxcommon=1 maxcommon-non=19 problems=None slow_c4=None slow_k2n=(0, 10, 19)
+damaged: asymmetric entry: n=19 N=28 -> REJECT (as expected); maxcommon=None maxcommon-non=None problems=['asymmetric at 3,7'] slow_c4=None slow_k2n=None
+damaged: last row missing: n=19 N=27 -> REJECT (as expected); maxcommon=None maxcommon-non=None problems=['row 0 has length 28 != 27', 'row 1 has length 28 != 27', 'row 2 has length 28 != 27', 'row 3 has length 28 != 27', 'row 4 has length 28 != 27'] slow_c4=None slow_k2n=None
+damaged: loop: n=19 N=28 -> REJECT (as expected); maxcommon=None maxcommon-non=None problems=['loop at 5'] slow_c4=None slow_k2n=None
+ALL TESTS AS EXPECTED

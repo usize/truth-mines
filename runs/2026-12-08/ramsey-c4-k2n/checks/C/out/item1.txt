@@ -1,0 +1,20 @@
+file: ../claim/graphs/q5_n19_N28.txt
+  N = 28 vertices, 75 edges, degree multiset: 4^2 5^14 6^12
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,19}: NONE (max common non-neighbours of a pair = 18)
+  ACCEPT: witness for R(C4,K_{2,19}) >= 29
+exit=0
+file: ../claim/graphs/q5_n19_N28.txt
+  N = 28 vertices, 75 edges, degree multiset: 4^2 5^14 6^12
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,18}: FOUND with 2-side (0,1) (max common non-neighbours of a pair = 18)
+  REJECT: not a witness for R(C4,K_{2,18}) >= 29
+exit=1 (n=18 must reject: R(C4,K_{2,18})=27)
+file: ../claim/graphs/sa_n19_N28.txt
+  N = 28 vertices, 75 edges, degree multiset: 4^2 5^14 6^12
+  red C4: NONE (max common neighbours of a pair = 1)
+  blue K_{2,19}: NONE (max common non-neighbours of a pair = 18)
+  ACCEPT: witness for R(C4,K_{2,19}) >= 29
+exit=0
+116276e54ce3f7e799db359bce52c4c7d65b2f36013c74052e291a1976c675bc  ../claim/graphs/q5_n19_N28.txt
+09bad82bfb7c4e962d786af20f40237fc4f3ed8f6b68f2dbfc24b1ae95d1c582  ../claim/graphs/sa_n19_N28.txt

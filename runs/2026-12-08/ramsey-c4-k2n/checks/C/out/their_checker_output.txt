@@ -1,0 +1,12 @@
+/Users/Shared/eight-hours/c1209-f82da0/claim/graphs/q5_n19_N28.txt: N=28 edges=75 maxcommon(G)=1(<=1) maxcommon(compl)=18(<=18) => VALID: R(C4,K_(2,19)) >= 29   [HM upper bound 29]
+ALL VALID
+exit=0
+/Users/Shared/eight-hours/c1209-f82da0/claim/graphs/q5_n19_N28.txt: N=28 edges=75 maxcommon(G)=1(<=1) maxcommon(compl)=18(<=17) => INVALID: R(C4,K_(2,18)) >= 29   [HM upper bound 28]
+SOME INVALID
+exit=1
+/Users/Shared/eight-hours/c1209-f82da0/check/work/tests/claim_minus_edge.txt: N=28 edges=74 maxcommon(G)=1(<=1) maxcommon(compl)=19(<=18) => INVALID: R(C4,K_(2,19)) >= 29   [HM upper bound 29]
+SOME INVALID
+exit=1
+/Users/Shared/eight-hours/c1209-f82da0/check/out/ramseycells_k2x19_color1.txt: N=28 edges=75 maxcommon(G)=1(<=1) maxcommon(compl)=18(<=18) => VALID: R(C4,K_(2,19)) >= 29   [HM upper bound 29]
+ALL VALID
+exit=0

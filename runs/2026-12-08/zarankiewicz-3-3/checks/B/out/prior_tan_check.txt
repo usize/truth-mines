@@ -1,0 +1,2 @@
+PASS 10 20 102 out/prior_tan/tan_10x20.txt ones=102
+PASS 11 18 101 out/prior_tan/tan_11x18.txt ones=101

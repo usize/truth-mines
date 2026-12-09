@@ -1,0 +1,36 @@
+ 9x23 103  published_amaro: ISOMORPHIC ; published_dfield: not isomorphic
+10x20 102  published_amaro: ISOMORPHIC ; published_tan: ISOMORPHIC
+10x21 106  published_amaro: ISOMORPHIC ; published_dfield: ISOMORPHIC
+10x22 110  published_amaro: ISOMORPHIC ; published_dfield: ISOMORPHIC
+10x23 112  published_amaro: not isomorphic ; published_dfield: not isomorphic
+11x18 101  published_amaro: ISOMORPHIC ; published_tan: not isomorphic
+11x19 106  published_amaro: not isomorphic ; published_dfield: ISOMORPHIC
+11x20 111  published_amaro: ISOMORPHIC ; published_dfield: ISOMORPHIC
+11x23 123  published_amaro: not isomorphic ; published_dfield: not isomorphic
+12x17 103  published_amaro: ISOMORPHIC
+12x19 114  published_amaro: not isomorphic
+12x20 120  published_amaro: ISOMORPHIC
+12x21 126  published_amaro: ISOMORPHIC
+12x23 134  published_amaro: not isomorphic ; published_dfield: not isomorphic
+13x19 120  published_amaro: not isomorphic
+13x20 125  published_amaro: not isomorphic
+13x21 131  published_amaro: not isomorphic
+13x22 137  published_amaro: ISOMORPHIC
+13x23 140  published_amaro: not isomorphic
+14x19 128  published_amaro: ISOMORPHIC
+14x20 131  published_amaro: not isomorphic
+14x21 136  published_amaro: not isomorphic
+14x22 142  published_amaro: not isomorphic
+14x23 146  published_amaro: not isomorphic
+15x19 136  published_amaro: ISOMORPHIC
+15x20 139  published_amaro: not isomorphic
+15x21 144  published_amaro: not isomorphic
+15x22 148  published_amaro: other has 150 ones
+15x23 152  published_amaro: other has 156 ones
+16x17 132  published_amaro: not isomorphic
+16x18 137  published_amaro: not isomorphic
+16x19 142  published_amaro: not isomorphic
+16x20 147  published_amaro: ISOMORPHIC
+16x21 152  published_amaro: not isomorphic
+16x22 156  published_amaro: other has 158 ones
+16x23 161  published_amaro: other has 163 ones

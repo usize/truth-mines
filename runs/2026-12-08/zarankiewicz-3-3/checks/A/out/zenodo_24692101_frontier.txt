@@ -1,0 +1,23 @@
+Zenodo 10.5281/zenodo.24692101 (published 2026-11-30), frontier_results.json: cell, prev_lb, new_lb, ub
+12,17 prev_lb=102 (BNL2026) new_lb=103 ub=104
+13,19 prev_lb=118 (Saurabh2026) new_lb=120 ub=122
+13,20 prev_lb=120 (ext(13,19)) new_lb=125 ub=128
+13,21 prev_lb=127 (BNL2026) new_lb=131 ub=133
+13,23 prev_lb=139 (dfield2026) new_lb=140 ub=143
+14,19 prev_lb=126 (Saurabh2026) new_lb=128 ub=130
+14,20 prev_lb=128 (dfield2026) new_lb=131 ub=136
+14,21 prev_lb=131 (BNL2026) new_lb=136 ub=141
+14,22 prev_lb=139 (dfield2026) new_lb=142 ub=146
+14,23 prev_lb=141 (dfield2026) new_lb=146 ub=151
+15,19 prev_lb=134 (dfield2026) new_lb=136 ub=139
+15,20 prev_lb=138 (BNL2026) new_lb=139 ub=144
+15,21 prev_lb=140 (dfield2026) new_lb=144 ub=149
+15,22 prev_lb=143 (BNL2026) new_lb=150 ub=155
+15,23 prev_lb=149 (BNL2026) new_lb=156 ub=160
+16,17 prev_lb=132 (Afrasyab2026) new_lb=132 ub=133
+16,18 prev_lb=136 (Saurabh2026) new_lb=137 ub=140
+16,19 prev_lb=138 (ext(16,18)) new_lb=142 ub=146
+16,20 prev_lb=146 (BNL2026) new_lb=147 ub=152
+16,21 prev_lb=148 (dfield2026) new_lb=152 ub=157
+16,22 prev_lb=150 (dfield2026) new_lb=158 ub=163
+16,23 prev_lb=158 (BNL2026) new_lb=163 ub=168

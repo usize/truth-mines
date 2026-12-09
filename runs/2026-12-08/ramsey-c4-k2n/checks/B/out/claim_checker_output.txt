@@ -1,0 +1,18 @@
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q11_n109_N130.txt: N=130 edges=759 maxcommon(G)=1(<=1) maxcommon(compl)=108(<=108) => VALID: R(C4,K_(2,109)) >= 131   [HM upper bound 131]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q13_n155_N180.txt: N=180 edges=1235 maxcommon(G)=1(<=1) maxcommon(compl)=154(<=154) => VALID: R(C4,K_(2,155)) >= 181   [HM upper bound 181]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q17_n271_N304.txt: N=304 edges=2703 maxcommon(G)=1(<=1) maxcommon(compl)=270(<=270) => VALID: R(C4,K_(2,271)) >= 305   [HM upper bound 305]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q19_n341_N378.txt: N=378 edges=3743 maxcommon(G)=1(<=1) maxcommon(compl)=340(<=340) => VALID: R(C4,K_(2,341)) >= 379   [HM upper bound 379]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q23_n505_N550.txt: N=550 edges=6555 maxcommon(G)=1(<=1) maxcommon(compl)=504(<=504) => VALID: R(C4,K_(2,505)) >= 551   [HM upper bound 551]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q25_n599_N648.txt: N=648 edges=8375 maxcommon(G)=1(<=1) maxcommon(compl)=598(<=598) => VALID: R(C4,K_(2,599)) >= 649   [HM upper bound 649]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q27_n701_N754.txt: N=754 edges=10503 maxcommon(G)=1(<=1) maxcommon(compl)=700(<=700) => VALID: R(C4,K_(2,701)) >= 755   [HM upper bound 755]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q29_n811_N868.txt: N=868 edges=12963 maxcommon(G)=1(<=1) maxcommon(compl)=810(<=810) => VALID: R(C4,K_(2,811)) >= 869   [HM upper bound 869]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q31_n929_N990.txt: N=990 edges=15779 maxcommon(G)=1(<=1) maxcommon(compl)=928(<=928) => VALID: R(C4,K_(2,929)) >= 991   [HM upper bound 991]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q5_n19_N28.txt: N=28 edges=75 maxcommon(G)=1(<=1) maxcommon(compl)=18(<=18) => VALID: R(C4,K_(2,19)) >= 29   [HM upper bound 29]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q7_n41_N54.txt: N=54 edges=203 maxcommon(G)=1(<=1) maxcommon(compl)=40(<=40) => VALID: R(C4,K_(2,41)) >= 55   [HM upper bound 55]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/q9_n71_N88.txt: N=88 edges=423 maxcommon(G)=1(<=1) maxcommon(compl)=70(<=70) => VALID: R(C4,K_(2,71)) >= 89   [HM upper bound 89]
+/Users/Shared/eight-hours/c1209-9a475e/claim/graphs/sa_n19_N28.txt: N=28 edges=75 maxcommon(G)=1(<=1) maxcommon(compl)=18(<=18) => VALID: R(C4,K_(2,19)) >= 29   [HM upper bound 29]
+ALL VALID
+
+real	0m1.584s
+user	0m1.580s
+sys	0m0.004s
